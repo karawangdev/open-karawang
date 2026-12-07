@@ -1,0 +1,306 @@
+{
+  "source": "Dapodik Kemendikdasmen (dapo.kemendikdasmen.go.id)",
+  "count": 30,
+  "data": [
+    {
+      "No.": 1,
+      "Kecamatan": "Kec. Pangkalan",
+      "Jumlah Sekolah": 67,
+      "Jumlah PD": 8742,
+      "Jumlah GTK": 589,
+      "Sudah Sinkronisasi": 67,
+      "Belum Sinkronisasi": 0,
+      "Persentase (%)": 100
+    },
+    {
+      "No.": 2,
+      "Kecamatan": "Kec. Jatisari",
+      "Jumlah Sekolah": 88,
+      "Jumlah PD": 16084,
+      "Jumlah GTK": 934,
+      "Sudah Sinkronisasi": 88,
+      "Belum Sinkronisasi": 0,
+      "Persentase (%)": 100
+    },
+    {
+      "No.": 3,
+      "Kecamatan": "Kec. Lemahabang",
+      "Jumlah Sekolah": 88,
+      "Jumlah PD": 12163,
+      "Jumlah GTK": 701,
+      "Sudah Sinkronisasi": 88,
+      "Belum Sinkronisasi": 0,
+      "Persentase (%)": 100
+    },
+    {
+      "No.": 4,
+      "Kecamatan": "Kec. Telagasari",
+      "Jumlah Sekolah": 96,
+      "Jumlah PD": 15542,
+      "Jumlah GTK": 947,
+      "Sudah Sinkronisasi": 96,
+      "Belum Sinkronisasi": 0,
+      "Persentase (%)": 100
+    },
+    {
+      "No.": 5,
+      "Kecamatan": "Kec. Cibuaya",
+      "Jumlah Sekolah": 69,
+      "Jumlah PD": 9173,
+      "Jumlah GTK": 542,
+      "Sudah Sinkronisasi": 69,
+      "Belum Sinkronisasi": 0,
+      "Persentase (%)": 100
+    },
+    {
+      "No.": 6,
+      "Kecamatan": "Kec. Tirtajaya",
+      "Jumlah Sekolah": 77,
+      "Jumlah PD": 14228,
+      "Jumlah GTK": 723,
+      "Sudah Sinkronisasi": 77,
+      "Belum Sinkronisasi": 0,
+      "Persentase (%)": 100
+    },
+    {
+      "No.": 7,
+      "Kecamatan": "Kec. Cilamaya Kulon",
+      "Jumlah Sekolah": 71,
+      "Jumlah PD": 9690,
+      "Jumlah GTK": 605,
+      "Sudah Sinkronisasi": 71,
+      "Belum Sinkronisasi": 0,
+      "Persentase (%)": 100
+    },
+    {
+      "No.": 8,
+      "Kecamatan": "Kec. Purwasari",
+      "Jumlah Sekolah": 93,
+      "Jumlah PD": 17747,
+      "Jumlah GTK": 942,
+      "Sudah Sinkronisasi": 93,
+      "Belum Sinkronisasi": 0,
+      "Persentase (%)": 100
+    },
+    {
+      "No.": 9,
+      "Kecamatan": "Kec. Teluk Jambe Barat",
+      "Jumlah Sekolah": 72,
+      "Jumlah PD": 10822,
+      "Jumlah GTK": 593,
+      "Sudah Sinkronisasi": 72,
+      "Belum Sinkronisasi": 0,
+      "Persentase (%)": 100
+    },
+    {
+      "No.": 10,
+      "Kecamatan": "Kec. Tegalwaru",
+      "Jumlah Sekolah": 76,
+      "Jumlah PD": 7836,
+      "Jumlah GTK": 525,
+      "Sudah Sinkronisasi": 76,
+      "Belum Sinkronisasi": 0,
+      "Persentase (%)": 100
+    },
+    {
+      "No.": 11,
+      "Kecamatan": "Kec. Batujaya",
+      "Jumlah Sekolah": 124,
+      "Jumlah PD": 16260,
+      "Jumlah GTK": 1083,
+      "Sudah Sinkronisasi": 123,
+      "Belum Sinkronisasi": 1,
+      "Persentase (%)": "99.2"
+    },
+    {
+      "No.": 12,
+      "Kecamatan": "Kec. Kotabaru",
+      "Jumlah Sekolah": 129,
+      "Jumlah PD": 29299,
+      "Jumlah GTK": 1553,
+      "Sudah Sinkronisasi": 128,
+      "Belum Sinkronisasi": 1,
+      "Persentase (%)": "99.2"
+    },
+    {
+      "No.": 13,
+      "Kecamatan": "Kec. Klari",
+      "Jumlah Sekolah": 198,
+      "Jumlah PD": 42088,
+      "Jumlah GTK": 2133,
+      "Sudah Sinkronisasi": 196,
+      "Belum Sinkronisasi": 2,
+      "Persentase (%)": 99
+    },
+    {
+      "No.": 14,
+      "Kecamatan": "Kec. Pedes",
+      "Jumlah Sekolah": 97,
+      "Jumlah PD": 14305,
+      "Jumlah GTK": 796,
+      "Sudah Sinkronisasi": 96,
+      "Belum Sinkronisasi": 1,
+      "Persentase (%)": 99
+    },
+    {
+      "No.": 15,
+      "Kecamatan": "Kec. Jayakerta",
+      "Jumlah Sekolah": 81,
+      "Jumlah PD": 13174,
+      "Jumlah GTK": 765,
+      "Sudah Sinkronisasi": 80,
+      "Belum Sinkronisasi": 1,
+      "Persentase (%)": "98.8"
+    },
+    {
+      "No.": 16,
+      "Kecamatan": "Kec. Rawamerta",
+      "Jumlah Sekolah": 75,
+      "Jumlah PD": 12294,
+      "Jumlah GTK": 712,
+      "Sudah Sinkronisasi": 74,
+      "Belum Sinkronisasi": 1,
+      "Persentase (%)": "98.7"
+    },
+    {
+      "No.": 17,
+      "Kecamatan": "Kec. Banyusari",
+      "Jumlah Sekolah": 65,
+      "Jumlah PD": 8536,
+      "Jumlah GTK": 526,
+      "Sudah Sinkronisasi": 64,
+      "Belum Sinkronisasi": 1,
+      "Persentase (%)": "98.5"
+    },
+    {
+      "No.": 18,
+      "Kecamatan": "Kec. Cilebar",
+      "Jumlah Sekolah": 57,
+      "Jumlah PD": 7327,
+      "Jumlah GTK": 434,
+      "Sudah Sinkronisasi": 56,
+      "Belum Sinkronisasi": 1,
+      "Persentase (%)": "98.2"
+    },
+    {
+      "No.": 19,
+      "Kecamatan": "Kec. Tempuran",
+      "Jumlah Sekolah": 93,
+      "Jumlah PD": 13215,
+      "Jumlah GTK": 766,
+      "Sudah Sinkronisasi": 91,
+      "Belum Sinkronisasi": 2,
+      "Persentase (%)": "97.8"
+    },
+    {
+      "No.": 20,
+      "Kecamatan": "Kec. Rengasdengklok",
+      "Jumlah Sekolah": 128,
+      "Jumlah PD": 22856,
+      "Jumlah GTK": 1228,
+      "Sudah Sinkronisasi": 125,
+      "Belum Sinkronisasi": 3,
+      "Persentase (%)": "97.7"
+    },
+    {
+      "No.": 21,
+      "Kecamatan": "Kec. Majalaya",
+      "Jumlah Sekolah": 86,
+      "Jumlah PD": 20212,
+      "Jumlah GTK": 998,
+      "Sudah Sinkronisasi": 84,
+      "Belum Sinkronisasi": 2,
+      "Persentase (%)": "97.7"
+    },
+    {
+      "No.": 22,
+      "Kecamatan": "Kec. Karawang Barat",
+      "Jumlah Sekolah": 202,
+      "Jumlah PD": 52831,
+      "Jumlah GTK": 2877,
+      "Sudah Sinkronisasi": 197,
+      "Belum Sinkronisasi": 5,
+      "Persentase (%)": "97.5"
+    },
+    {
+      "No.": 23,
+      "Kecamatan": "Kec. Cikampek",
+      "Jumlah Sekolah": 116,
+      "Jumlah PD": 25546,
+      "Jumlah GTK": 1385,
+      "Sudah Sinkronisasi": 113,
+      "Belum Sinkronisasi": 3,
+      "Persentase (%)": "97.4"
+    },
+    {
+      "No.": 24,
+      "Kecamatan": "Kec. Tirtamulya",
+      "Jumlah Sekolah": 72,
+      "Jumlah PD": 11266,
+      "Jumlah GTK": 585,
+      "Sudah Sinkronisasi": 70,
+      "Belum Sinkronisasi": 2,
+      "Persentase (%)": "97.2"
+    },
+    {
+      "No.": 25,
+      "Kecamatan": "Kec. Pakisjaya",
+      "Jumlah Sekolah": 64,
+      "Jumlah PD": 8588,
+      "Jumlah GTK": 572,
+      "Sudah Sinkronisasi": 62,
+      "Belum Sinkronisasi": 2,
+      "Persentase (%)": "96.9"
+    },
+    {
+      "No.": 26,
+      "Kecamatan": "Kec. Cilamaya Wetan",
+      "Jumlah Sekolah": 98,
+      "Jumlah PD": 17442,
+      "Jumlah GTK": 1005,
+      "Sudah Sinkronisasi": 95,
+      "Belum Sinkronisasi": 3,
+      "Persentase (%)": "96.9"
+    },
+    {
+      "No.": 27,
+      "Kecamatan": "Kec. Ciampel",
+      "Jumlah Sekolah": 51,
+      "Jumlah PD": 9522,
+      "Jumlah GTK": 483,
+      "Sudah Sinkronisasi": 49,
+      "Belum Sinkronisasi": 2,
+      "Persentase (%)": "96.1"
+    },
+    {
+      "No.": 28,
+      "Kecamatan": "Kec. Karawang Timur",
+      "Jumlah Sekolah": 149,
+      "Jumlah PD": 34622,
+      "Jumlah GTK": 1861,
+      "Sudah Sinkronisasi": 143,
+      "Belum Sinkronisasi": 6,
+      "Persentase (%)": 96
+    },
+    {
+      "No.": 29,
+      "Kecamatan": "Kec. Teluk Jambe Timur",
+      "Jumlah Sekolah": 166,
+      "Jumlah PD": 29962,
+      "Jumlah GTK": 1941,
+      "Sudah Sinkronisasi": 159,
+      "Belum Sinkronisasi": 7,
+      "Persentase (%)": "95.8"
+    },
+    {
+      "No.": 30,
+      "Kecamatan": "Kec. Kutawaluya",
+      "Jumlah Sekolah": 80,
+      "Jumlah PD": 13436,
+      "Jumlah GTK": 755,
+      "Sudah Sinkronisasi": 76,
+      "Belum Sinkronisasi": 4,
+      "Persentase (%)": 95
+    }
+  ]
+}

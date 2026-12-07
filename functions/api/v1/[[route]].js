@@ -9,6 +9,7 @@ const DATA_MAP = {
   trade: '/data/economy/trade-facilities-2025.json',
   schools: '/data/education/schools-2025.json',
   'schools-directory': '/data/education/schools-directory.json',
+  'dapodik-progres': '/data/education/dapodik-progres.json',
   health: '/data/civic/health-summary-2025.json',
   disasters: '/data/civic/disasters-2025.json',
   ikk: '/data/civic/lppd-ikk-2023.json',
