@@ -7,7 +7,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <style>
     :root {
       --bg: #050507;
@@ -21,10 +20,6 @@
       --emerald: #10b981;
       --emerald-bright: #34d399;
       --emerald-soft: rgba(16, 185, 129, 0.12);
-      --blue: #3b82f6;
-      --blue-soft: rgba(59, 130, 246, 0.12);
-      --red: #ef4444;
-      --red-soft: rgba(239, 68, 68, 0.12);
       --radius: 14px;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -32,7 +27,7 @@
       font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.55;
+      line-height: 1.6;
       -webkit-font-smoothing: antialiased;
     }
     .mono { font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; }
@@ -48,7 +43,7 @@
       border-bottom: 1px solid var(--border);
     }
     .nav-inner {
-      max-width: 1240px;
+      max-width: 1080px;
       margin: 0 auto;
       padding: 0.75rem 1.5rem;
       display: flex;
@@ -77,7 +72,7 @@
       font-size: 0.8rem;
       font-weight: 600;
     }
-    .nav-links { display: flex; align-items: center; gap: 1.25rem; }
+    .nav-links { display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; }
     .nav-links a {
       font-size: 0.875rem;
       font-weight: 500;
@@ -96,499 +91,196 @@
     }
     .btn-gh:hover { background: var(--emerald-bright); transform: translateY(-1px); }
 
-    /* Container */
-    .container { max-width: 1240px; margin: 0 auto; padding: 2rem 1.5rem; }
-
     /* Hero */
-    .hero-section {
-      position: relative;
+    .hero {
       background: radial-gradient(ellipse 80% 60% at 50% -10%, rgba(16, 185, 129, 0.14), transparent 70%), var(--surface-solid);
       border-bottom: 1px solid var(--border);
-      padding: 3rem 1.5rem;
+      padding: 4rem 1.5rem 3.5rem;
     }
-    .hero-grid {
-      max-width: 1240px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1.25fr 1fr;
-      gap: 2rem;
-      align-items: center;
-    }
-    @media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; } }
+    .hero-inner { max-width: 1080px; margin: 0 auto; }
     .kicker {
       display: inline-block;
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.75rem;
-      font-weight: 500;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
       color: var(--emerald-bright);
       background: var(--emerald-soft);
-      border: 1px solid rgba(16, 185, 129, 0.3);
+      border: 1px solid rgba(16, 185, 129, 0.25);
       padding: 0.25rem 0.7rem;
       border-radius: 999px;
-      margin-bottom: 0.85rem;
+      margin-bottom: 1rem;
     }
-    .hero-section h1 {
-      font-size: 2.15rem;
+    h1 {
+      font-size: clamp(1.9rem, 4vw, 2.75rem);
       font-weight: 700;
       letter-spacing: -0.025em;
       line-height: 1.2;
-      margin-bottom: 0.75rem;
+      max-width: 720px;
+      margin-bottom: 1rem;
     }
-    .hero-section p { color: var(--muted); font-size: 0.98rem; max-width: 580px; margin-bottom: 1.25rem; }
-    .cli-card {
-      background: #0F172A;
-      color: #E2E8F0;
-      border-radius: var(--radius);
-      padding: 1rem 1.25rem;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.8rem;
+    .hero-desc {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 640px;
+      margin-bottom: 1.75rem;
     }
-    .cli-top {
-      color: #94A3B8;
-      font-size: 0.72rem;
-      margin-bottom: 0.6rem;
-      padding-bottom: 0.4rem;
-      border-bottom: 1px solid #1E293B;
-      display: flex;
-      justify-content: space-between;
-    }
-
-    /* Macro Strip */
-    .section-title {
-      font-size: 1.1rem;
-      font-weight: 700;
-      margin-bottom: 0.85rem;
-      display: flex;
-      justify-content: space-between;
+    .cta-row { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+    .btn-primary {
+      display: inline-flex;
       align-items: center;
+      gap: 0.4rem;
+      background: var(--emerald);
+      color: #050507;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 0.65rem 1.2rem;
+      border-radius: 10px;
+      text-decoration: none;
     }
-    .section-sub { font-size: 0.82rem; font-weight: 400; color: var(--subtle); }
-    .macro-grid {
+    .btn-primary:hover { background: var(--emerald-bright); }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      font-weight: 500;
+      font-size: 0.9rem;
+      padding: 0.65rem 1.2rem;
+      border-radius: 10px;
+      text-decoration: none;
+    }
+    .btn-secondary:hover { border-color: var(--border-hover); }
+
+    /* Sections */
+    .container { max-width: 1080px; margin: 0 auto; padding: 3rem 1.5rem; }
+    .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 1rem;
-      margin-bottom: 2rem;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
     }
+    @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 1.15rem 1.25rem;
+      padding: 1.5rem;
     }
-    .macro-label { font-size: 0.8rem; color: var(--muted); font-weight: 500; }
-    .macro-val { font-size: 1.6rem; font-weight: 700; margin-top: 0.25rem; letter-spacing: -0.02em; }
-    .macro-note { font-size: 0.75rem; color: var(--emerald); margin-top: 0.2rem; font-weight: 500; }
-
-    /* Coverage Progress */
-    .progress-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1rem;
-      margin-bottom: 2rem;
-    }
-    .stat-top { display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem; font-weight: 600; }
-    .stat-pct { font-family: 'JetBrains Mono', monospace; color: var(--emerald); font-size: 0.82rem; }
-    .stat-nums { font-size: 1.35rem; font-weight: 700; margin-top: 0.35rem; }
-    .stat-nums span { font-size: 0.85rem; font-weight: 500; color: var(--subtle); }
-    .track { width: 100%; height: 6px; background: #E2E8F0; border-radius: 999px; overflow: hidden; margin: 0.6rem 0 0.4rem; }
-    .fill { height: 100%; background: var(--emerald); width: 0%; transition: width 0.4s ease; }
-    .stat-path { font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--subtle); }
-
-    /* Table */
-    .table-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-      margin-bottom: 2rem;
-    }
-    .table-toolbar {
-      padding: 1rem 1.25rem;
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-    }
-    .search-input {
-      font-family: inherit;
-      font-size: 0.85rem;
-      padding: 0.45rem 0.75rem;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      width: 260px;
-      outline: none;
-    }
-    .search-input:focus { border-color: var(--blue); }
-    .table-wrap { overflow-x: auto; max-height: 420px; }
-    table { width: 100%; border-collapse: collapse; font-size: 0.84rem; text-align: left; }
-    th {
-      position: sticky;
-      top: 0;
-      background: #F1F5F9;
-      padding: 0.65rem 1rem;
+    .card h2 {
+      font-size: 1.05rem;
       font-weight: 600;
+      margin-bottom: 0.65rem;
+      color: var(--text);
+    }
+    .card p, .card li {
+      font-size: 0.92rem;
       color: var(--muted);
-      border-bottom: 1px solid var(--border);
-      white-space: nowrap;
     }
-    td { padding: 0.6rem 1rem; border-bottom: 1px solid var(--border); white-space: nowrap; }
-    tr:hover td { background: #F8FAFC; }
-    .badge-red {
-      background: var(--red-soft);
-      color: var(--red);
-      padding: 0.15rem 0.45rem;
-      border-radius: 4px;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.75rem;
-    }
-
-    /* Map & Explorer */
-    .workspace {
+    .card ol, .card ul {
+      padding-left: 1.15rem;
       display: grid;
-      grid-template-columns: 1.15fr 1fr;
-      gap: 1.5rem;
-      align-items: start;
+      gap: 0.45rem;
     }
-    @media (max-width: 960px) { .workspace { grid-template-columns: 1fr; } }
-    .panel {
-      background: var(--surface);
+    .code-box {
+      margin-top: 2rem;
+      background: var(--surface-solid);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      overflow: hidden;
+      padding: 1.25rem 1.5rem;
     }
-    .panel-header {
-      padding: 0.9rem 1.25rem;
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 0.5rem;
+    .code-box-title {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--emerald-bright);
+      margin-bottom: 0.6rem;
     }
-    .panel-body { padding: 1.15rem; }
-    #map { height: 420px; width: 100%; border-radius: 8px; border: 1px solid var(--border); }
-    .tabs { display: flex; gap: 0.35rem; flex-wrap: wrap; }
-    .tab {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.72rem;
-      padding: 0.3rem 0.6rem;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      color: var(--muted);
-      border-radius: 5px;
-      cursor: pointer;
-    }
-    .tab.active { background: var(--emerald); color: #050507; border-color: var(--emerald); font-weight: 600; }
-    .json-box {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.76rem;
-      background: #09090b;
-      color: #e4e4e7;
-      border: 1px solid var(--border);
-      padding: 1rem;
-      border-radius: 10px;
-      overflow: auto;
-      height: 375px;
-      line-height: 1.5;
-    }
-    .btn-sm {
-      font-family: inherit;
-      font-size: 0.75rem;
-      font-weight: 500;
-      padding: 0.32rem 0.7rem;
-      border: 1px solid var(--border);
-      background: rgba(255, 255, 255, 0.04);
-      color: var(--text);
-      border-radius: 6px;
-      cursor: pointer;
-      transition: border-color 0.15s ease, background 0.15s ease;
-    }
-    .btn-sm:hover { background: rgba(16, 185, 129, 0.12); border-color: var(--border-hover); }
-
-    footer {
-      text-align: center;
-      padding: 2rem 1.5rem;
-      color: var(--subtle);
+    pre {
+      overflow-x: auto;
       font-size: 0.82rem;
-      border-top: 1px solid var(--border);
-      margin-top: 2.5rem;
+      color: #d4d4d8;
+      line-height: 1.55;
     }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.75rem 1.5rem;
+      text-align: center;
+      color: var(--subtle);
+      font-size: 0.85rem;
+    }
+    footer a { color: var(--muted); text-decoration: none; }
+    footer a:hover { color: var(--text); }
   </style>
 </head>
 <body>
-  <nav class="navbar">
+  <header class="navbar">
     <div class="nav-inner">
-      <a href="#" class="brand">
+      <a class="brand" href="/">
         <span class="brand-mark">OK</span>
         <span>Open Karawang</span>
       </a>
-      <div class="nav-links">
-        <a href="./">Home</a>
-        <a href="./datasets.html">Datasets</a>
-        <a href="./progress.html">Progress</a>
-        <a href="./docs.html">API Docs</a>
-        <a href="https://karawangdev.com/profile" class="btn-sm" style="text-decoration:none;border-color:rgba(16,185,129,0.4);color:#34d399">API Key</a>
-        <a href="https://karawangdev.com" class="btn-sm" style="text-decoration:none">&larr; KarawangDev</a>
-        <a href="https://github.com/Karawang-Dev/open-karawang" target="_blank" aria-label="GitHub" style="display:inline-flex;align-items:center;color:var(--text)"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg></a>
-      </div>
+      <nav class="nav-links">
+        <a href="/datasets.html">Datasets</a>
+        <a href="/docs.html">API Docs</a>
+        <a href="/progress.html">Progress</a>
+        <a class="btn-gh" href="https://github.com/Karawang-Dev/open-karawang" target="_blank" rel="noopener">GitHub</a>
+      </nav>
     </div>
-  </nav>
+  </header>
 
-  <section class="hero-section">
-    <div class="hero-grid">
-      <div>
-        <span class="kicker">BPS Karawang 2026 &middot; Open Civic Data</span>
-        <h1>Infrastruktur Data Terbuka Kabupaten Karawang</h1>
-        <p>
-          Dataset terstruktur untuk 30 Kecamatan, kawasan industri, pendidikan, kesehatan, kebencanaan, dan pariwisata Karawang dalam format JSON siap pakai.
-        </p>
-      </div>
-      <div class="cli-card">
-        <div class="cli-top">
-          <span>Quick Start</span>
-          <span>bash</span>
-        </div>
-        <div><span style="color:#34D399">$</span> git clone https://github.com/Karawang-Dev/open-karawang.git</div>
-        <div style="margin-top:0.35rem"><span style="color:#34D399">$</span> cd open-karawang &amp;&amp; npm run validate</div>
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="kicker">Open Data &amp; Civic API</span>
+      <h1>Data Terbuka Kabupaten Karawang untuk Developer &amp; Riset</h1>
+      <p class="hero-desc">
+        Kumpulan dataset terstruktur dan REST API gratis mengenai wilayah administrasi (30 kecamatan, 309 desa/kelurahan, GeoJSON), kawasan industri, ekonomi, pendidikan, kesehatan, dan pariwisata di Karawang.
+      </p>
+      <div class="cta-row">
+        <a class="btn-primary" href="/datasets.html">Jelajahi Datasets</a>
+        <a class="btn-secondary" href="/docs.html">Dokumentasi API</a>
       </div>
     </div>
   </section>
 
-  <div class="container">
-    <div class="section-title" id="macro">
-      <span>Statistik Kunci Karawang (2025)</span>
-      <span class="section-sub">Sumber: BPS Kabupaten Karawang Dalam Angka 2026</span>
+  <main class="container">
+    <div class="grid">
+      <section class="card">
+        <h2>Tujuan</h2>
+        <p>
+          Menyediakan satu sumber data publik Karawang yang bersih, konsisten, dan mudah diakses dalam format JSON &amp; GeoJSON agar developer, mahasiswa, dan komunitas bisa membangun aplikasi tanpa perlu scraping ulang.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Cara Penggunaan</h2>
+        <ol>
+          <li>Buat API key member di <span class="mono">karawangdev.com/profile</span>.</li>
+          <li>Panggil endpoint <span class="mono">/api/v1/*</span> dengan header <span class="mono">X-API-Key</span>.</li>
+          <li>Atau unduh file JSON/GeoJSON langsung dari halaman <a href="/datasets.html" style="color:var(--emerald-bright);text-decoration:none;">Datasets</a>.</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>Cara Kontribusi</h2>
+        <ol>
+          <li>Fork repositori <a href="https://github.com/Karawang-Dev/open-karawang" target="_blank" rel="noopener" style="color:var(--emerald-bright);text-decoration:none;">Karawang-Dev/open-karawang</a>.</li>
+          <li>Tambah atau perbarui dataset di folder <span class="mono">data/</span>.</li>
+          <li>Jalankan <span class="mono">node scripts/validate.mjs</span> lalu kirim Pull Request.</li>
+        </ol>
+      </section>
     </div>
-    <section class="macro-grid">
-      <div class="card">
-        <div class="macro-label">Total Penduduk</div>
-        <div class="macro-val mono" id="m-pop">-</div>
-        <div class="macro-note" id="m-pop-growth">-</div>
-      </div>
-      <div class="card">
-        <div class="macro-label">PDRB Harga Berlaku</div>
-        <div class="macro-val mono" id="m-pdrb">-</div>
-        <div class="macro-note" id="m-econ-growth">-</div>
-      </div>
-      <div class="card">
-        <div class="macro-label">Indeks Pembangunan Manusia</div>
-        <div class="macro-val mono" id="m-hdi">-</div>
-        <div class="macro-note" id="m-life">-</div>
-      </div>
-      <div class="card">
-        <div class="macro-label">Tingkat Pengangguran (TPT)</div>
-        <div class="macro-val mono" id="m-unemp">-</div>
-        <div class="macro-note" id="m-pov">-</div>
-      </div>
-    </section>
 
-    <div class="section-title">
-      <span>Progres Cakupan Dataset</span>
-      <span class="section-sub">Terhitung otomatis dari folder data/</span>
+    <div class="code-box">
+      <div class="code-box-title mono">Contoh Request API</div>
+      <pre class="mono">curl "https://open.karawangdev.com/api/v1/districts?q=telukjambe&amp;limit=5" \
+  -H "X-API-Key: karawangdev_your_key"</pre>
     </div>
-    <section class="progress-grid">
-      <div class="card">
-        <div class="stat-top"><span>Kecamatan</span><span class="stat-pct" id="pct-districts">0%</span></div>
-        <div class="stat-nums"><span id="stat-districts" style="color:var(--text);font-size:1.35rem;font-weight:700">-</span> <span>/ 30</span></div>
-        <div class="track"><div class="fill" id="bar-districts"></div></div>
-        <div class="stat-path">data/administrative/districts.json</div>
-      </div>
-      <div class="card">
-        <div class="stat-top"><span>Desa / Kelurahan</span><span class="stat-pct" id="pct-villages">0%</span></div>
-        <div class="stat-nums"><span id="stat-villages" style="color:var(--text);font-size:1.35rem;font-weight:700">-</span> <span>/ 309</span></div>
-        <div class="track"><div class="fill" id="bar-villages"></div></div>
-        <div class="stat-path">data/administrative/villages.json</div>
-      </div>
-      <div class="card">
-        <div class="stat-top"><span>Kawasan Industri</span><span class="stat-pct" id="pct-estates">0%</span></div>
-        <div class="stat-nums"><span id="stat-estates" style="color:var(--text);font-size:1.35rem;font-weight:700">-</span> <span>/ 10</span></div>
-        <div class="track"><div class="fill" id="bar-estates"></div></div>
-        <div class="stat-path">data/industrial/estates.json</div>
-      </div>
-    </section>
-
-    <section class="table-card" id="directory">
-      <div class="table-toolbar">
-        <div>
-          <div class="panel-title">Direktori 30 Kecamatan Kabupaten Karawang</div>
-          <div class="section-sub">Gabungan data administrasi, populasi, sekolah, kebencanaan, dan ritel (2025)</div>
-        </div>
-        <input type="text" id="search-district" class="search-input" placeholder="Cari kecamatan atau ibukota..." oninput="filterTable()" />
-      </div>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Kode</th>
-              <th>Kecamatan</th>
-              <th>Ibukota</th>
-              <th>Luas (km2)</th>
-              <th>Populasi 2025</th>
-              <th>Total Sekolah</th>
-              <th>Desa Banjir</th>
-              <th>Toko Modern</th>
-            </tr>
-          </thead>
-          <tbody id="district-tbody">
-            <tr><td colspan="8" style="text-align:center;color:var(--subtle)">Memuat data...</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <section class="workspace" id="explorer">
-      <div class="panel">
-        <div class="panel-header">
-          <span class="panel-title">Peta Kawasan Industri Karawang</span>
-          <span class="section-sub mono">Leaflet &middot; OSM</span>
-        </div>
-        <div class="panel-body">
-          <div id="map"></div>
-        </div>
-      </div>
-
-      <div class="panel">
-        <div class="panel-header">
-          <div class="tabs">
-            <button class="tab active" onclick="showData('districts', this)">districts</button>
-            <button class="tab" onclick="showData('schools', this)">schools</button>
-            <button class="tab" onclick="showData('disasters', this)">disasters</button>
-            <button class="tab" onclick="showData('health', this)">health</button>
-            <button class="tab" onclick="showData('attractions', this)">tourism</button>
-            <button class="tab" onclick="showData('trade', this)">trade</button>
-            <button class="tab" onclick="showData('estates', this)">estates</button>
-            <button class="tab" onclick="showData('economy', this)">economy</button>
-          </div>
-          <button class="btn-sm" onclick="copyJson(this)">Copy JSON</button>
-        </div>
-        <div class="panel-body">
-          <pre class="json-box" id="json-preview">Memuat data...</pre>
-        </div>
-      </div>
-    </section>
-  </div>
+  </main>
 
   <footer>
-    Open Karawang &mdash; Dikelola oleh komunitas <strong>KarawangDev</strong>.
+    Dikelola oleh komunitas <a href="https://karawangdev.com" target="_blank" rel="noopener">KarawangDev</a> · Data terbuka berlisensi MIT
   </footer>
-
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script>
-    const datasets = {};
-    let mergedDistricts = [];
-    let currentKey = 'districts';
-
-    const map = L.map('map').setView([-6.365, 107.305], 12);
-    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      attribution: '&copy; OpenStreetMap contributors'
-    }).addTo(map);
-
-    function updateStat(key, count, target) {
-      const pct = Math.min(100, Math.round((count / target) * 100));
-      document.getElementById(`stat-${key}`).textContent = count;
-      document.getElementById(`pct-${key}`).textContent = `${pct}%`;
-      document.getElementById(`bar-${key}`).style.width = `${pct}%`;
-    }
-
-    function renderTable(rows) {
-      const tbody = document.getElementById('district-tbody');
-      if (!rows.length) {
-        tbody.innerHTML = '<tr><td colspan="8" style="text-align:center;color:var(--subtle)">Tidak ada hasil.</td></tr>';
-        return;
-      }
-      tbody.innerHTML = rows.map(r => `
-        <tr>
-          <td class="mono">${r.code}</td>
-          <td><strong>${r.name}</strong></td>
-          <td>${r.capital}</td>
-          <td class="mono">${r.area_km2.toFixed(2)}</td>
-          <td class="mono">${r.population_2025.toLocaleString('id-ID')}</td>
-          <td class="mono">${r.total_schools}</td>
-          <td>${r.flood_villages > 0 ? `<span class="badge-red">${r.flood_villages} desa</span>` : '<span style="color:var(--subtle)">0</span>'}</td>
-          <td class="mono">${r.modern_shops}</td>
-        </tr>
-      `).join('');
-    }
-
-    function filterTable() {
-      const q = document.getElementById('search-district').value.toLowerCase();
-      const filtered = mergedDistricts.filter(d =>
-        d.name.toLowerCase().includes(q) || d.capital.toLowerCase().includes(q) || d.code.includes(q)
-      );
-      renderTable(filtered);
-    }
-
-    async function loadAll() {
-      const [districts, villages, estates, disasters, health, economy, schools, attractions, trade] = await Promise.all([
-        fetch('../data/administrative/districts.json').then(r => r.json()),
-        fetch('../data/administrative/villages.json').then(r => r.json()),
-        fetch('../data/industrial/estates.json').then(r => r.json()),
-        fetch('../data/civic/disasters-2025.json').then(r => r.json()),
-        fetch('../data/civic/health-summary-2025.json').then(r => r.json()),
-        fetch('../data/economy/key-statistics.json').then(r => r.json()),
-        fetch('../data/education/schools-2025.json').then(r => r.json()),
-        fetch('../data/tourism/attractions.json').then(r => r.json()),
-        fetch('../data/economy/trade-facilities-2025.json').then(r => r.json())
-      ]);
-
-      Object.assign(datasets, { districts, villages, estates, disasters, health, economy, schools, attractions, trade });
-
-      // Macro stats
-      const y25 = economy.years['2025'];
-      document.getElementById('m-pop').textContent = y25.population.toLocaleString('id-ID');
-      document.getElementById('m-pop-growth').textContent = `Pertumbuhan +${y25.population_growth_pct}% / tahun`;
-      document.getElementById('m-pdrb').textContent = `Rp ${y25.grdp_current_trillion_idr} T`;
-      document.getElementById('m-econ-growth').textContent = `Pertumbuhan ekonomi +${y25.economic_growth_pct}%`;
-      document.getElementById('m-hdi').textContent = y25.hdi;
-      document.getElementById('m-life').textContent = `Harapan hidup ${y25.life_expectancy_years} tahun`;
-      document.getElementById('m-unemp').textContent = `${y25.unemployment_rate_pct}%`;
-      document.getElementById('m-pov').textContent = `Kemiskinan ${y25.poverty_rate_pct}%`;
-
-      // Progress
-      updateStat('districts', districts.length, 30);
-      updateStat('villages', villages.length, 309);
-      updateStat('estates', estates.length, 10);
-
-      // Merge district directory
-      mergedDistricts = districts.map(d => {
-        const sc = schools.find(s => s.district === d.name) || {};
-        const dis = disasters.find(x => x.district === d.name) || {};
-        const tr = trade.find(t => t.district === d.name) || {};
-        const total_schools = (sc.tk||0)+(sc.ra||0)+(sc.sd||0)+(sc.mi||0)+(sc.smp||0)+(sc.mts||0)+(sc.sma||0)+(sc.smk||0)+(sc.ma||0);
-        return { ...d, total_schools, flood_villages: dis.flood_villages || 0, modern_shops: tr.modern_shops || 0 };
-      });
-      renderTable(mergedDistricts);
-
-      // Map markers
-      estates.forEach(e => {
-        L.circleMarker([e.lat, e.lng], {
-          radius: 9, fillColor: '#2563EB', color: '#FFFFFF', weight: 2, opacity: 1, fillOpacity: 0.9
-        }).addTo(map).bindPopup(`<strong>${e.name}</strong><br/>Luas: ${e.area_ha} ha`);
-      });
-
-      document.getElementById('json-preview').textContent = JSON.stringify(districts, null, 2);
-    }
-
-    function showData(key, btn) {
-      currentKey = key;
-      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
-      btn.classList.add('active');
-      document.getElementById('json-preview').textContent = JSON.stringify(datasets[key], null, 2);
-    }
-
-    function copyJson(btn) {
-      navigator.clipboard.writeText(JSON.stringify(datasets[currentKey], null, 2)).then(() => {
-        const orig = btn.textContent;
-        btn.textContent = 'Copied!';
-        setTimeout(() => { btn.textContent = orig; }, 1500);
-      });
-    }
-
-    loadAll().catch(err => {
-      document.getElementById('json-preview').textContent = 'Gagal memuat data: ' + err.message;
-    });
-  </script>
 </body>
 </html>
