@@ -1,0 +1,23 @@
+# Open Karawang
+
+> Portal data terbuka dan Civic REST API resmi dari komunitas KarawangDev untuk Kabupaten Karawang, Jawa Barat, Indonesia.
+
+- Website: https://open.karawangdev.com/
+- Katalog Dataset: https://open.karawangdev.com/datasets
+- Dokumentasi API: https://open.karawangdev.com/docs
+- Progress Cakupan: https://open.karawangdev.com/progress
+- Sitemap: https://open.karawangdev.com/sitemap.xml
+- GitHub Repository: https://github.com/karawangdev/open-karawang (MIT License)
+- Parent Ecosystem: https://karawangdev.com/
+
+## Cakupan Dataset Publik (JSON, CSV, GeoJSON EPSG:4326)
+- Administrasi: 30 Kecamatan (`/api/v1/districts`), 309 Desa & Kelurahan (`/api/v1/villages`), batas poligon GeoJSON kabupaten/kecamatan/desa (`/api/v1/boundary`, `/api/v1/districts-geojson`, `/api/v1/villages-geojson`).
+- Kawasan Industri & Ekonomi: 12 kawasan industri utama seperti KIIC, Suryacipta, KIM, KNIC (`/api/v1/estates`), statistik makro BPS 2025 (`/api/v1/stats`), fasilitas perdagangan (`/api/v1/trade`), pasar Pemda (`/api/v1/markets`), UMKM (`/api/v1/umkm`), koperasi (`/api/v1/cooperatives`).
+- Pendidikan: rekap sekolah 2025 (`/api/v1/schools`), 475 direktori sekolah SIMDIK (`/api/v1/schools-directory`), progres Dapodik (`/api/v1/dapodik-progres`).
+- Kesehatan, Kebencanaan & Pemerintahan: 26 rumah sakit (`/api/v1/hospitals`), fasilitas kesehatan (`/api/v1/health`), kejadian bencana (`/api/v1/disasters`), 81 indikator LPPD (`/api/v1/ikk`), kondisi jalan kabupaten (`/api/v1/roads-condition`), 541 database jembatan (`/api/v1/bridges`).
+- Pariwisata & Budaya: sarana seni budaya (`/api/v1/cultural-facilities`) dan destinasi wisata (`/api/v1/tourism`).
+
+## Autentikasi API
+- Gunakan header `X-API-Key: <karawangdev_api_key>` untuk endpoint `/api/v1/*`.
+- API key gratis dapat dibuat oleh member di https://karawangdev.com/profile.
+- File mentah JSON/GeoJSON juga dapat diakses dan diunduh langsung pada `/data/*`.

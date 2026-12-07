@@ -3,7 +3,64 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Open Karawang — Portal Data Terbuka &amp; Civic API</title>
+  <title>Open Karawang — Portal Data Terbuka &amp; Civic API Karawang</title>
+  <meta name="description" content="Portal data terbuka Kabupaten Karawang: 30 kecamatan, 309 desa GeoJSON, kawasan industri, dan REST API JSON gratis untuk developer &amp; riset." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="geo.region" content="ID-JB" />
+  <meta name="geo.placename" content="Karawang, Jawa Barat, Indonesia" />
+  <meta name="geo.position" content="-6.3066;107.3000" />
+  <meta name="ICBM" content="-6.3066, 107.3000" />
+  <link rel="canonical" href="https://open.karawangdev.com/" />
+  <link rel="alternate" type="text/plain" title="Open Karawang LLMs Context" href="https://open.karawangdev.com/llms.txt" />
+  <link rel="icon" type="image/png" sizes="512x512" href="https://karawangdev.com/logo-square.png" />
+  <link rel="apple-touch-icon" sizes="512x512" href="https://karawangdev.com/logo-square.png" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:site_name" content="Open Karawang — KarawangDev" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://open.karawangdev.com/" />
+  <meta property="og:title" content="Open Karawang — Portal Data Terbuka &amp; Civic API Karawang" />
+  <meta property="og:description" content="Kumpulan dataset JSON, CSV, GeoJSON Kabupaten Karawang (30 kecamatan, 309 desa, kawasan industri, BPS 2025) beserta REST API publik gratis." />
+  <meta property="og:image" content="https://karawangdev.com/og-cover.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Open Karawang — Portal Data Terbuka &amp; Civic API Karawang" />
+  <meta name="twitter:description" content="Dataset JSON &amp; GeoJSON Kabupaten Karawang (kecamatan, desa, kawasan industri, BPS) dan Civic REST API gratis oleh KarawangDev." />
+  <meta name="twitter:image" content="https://karawangdev.com/og-cover.png" />
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Open Karawang",
+      "alternateName": "Karawang Open Data & Civic API",
+      "url": "https://open.karawangdev.com/",
+      "inLanguage": "id-ID",
+      "publisher": {
+        "@type": "Organization",
+        "name": "KarawangDev",
+        "url": "https://karawangdev.com/"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "DataCatalog",
+      "name": "Open Karawang Open Data Catalog",
+      "description": "Katalog dataset terstruktur Kabupaten Karawang meliputi wilayah administrasi (30 kecamatan, 309 desa/kelurahan, GeoJSON EPSG:4326), kawasan industri, statistik makro BPS, pendidikan, kesehatan, infrastruktur, kebencanaan, dan pariwisata.",
+      "url": "https://open.karawangdev.com/datasets",
+      "license": "https://opensource.org/licenses/MIT",
+      "spatialCoverage": {
+        "@type": "Place",
+        "name": "Kabupaten Karawang, Jawa Barat, Indonesia"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "KarawangDev",
+        "url": "https://karawangdev.com/"
+      }
+    }
+  ]
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -255,9 +312,9 @@
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
       </button>
       <nav class="nav-links" id="nav-links">
-        <a href="/datasets.html">Datasets</a>
-        <a href="/docs.html">API Docs</a>
-        <a href="/progress.html">Progress</a>
+        <a href="/datasets">Datasets</a>
+        <a href="/docs">API Docs</a>
+        <a href="/progress">Progress</a>
         <a href="https://karawangdev.com/profile" style="border:1px solid rgba(16,185,129,0.4);color:#34d399;padding:0.35rem 0.7rem;border-radius:8px;font-size:0.8rem">API Key</a>
         <a href="https://karawangdev.com" style="border:1px solid var(--border);padding:0.35rem 0.7rem;border-radius:8px;font-size:0.8rem">&larr; KarawangDev</a>
         <a class="btn-gh" href="https://github.com/karawangdev/open-karawang" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub" style="display:inline-flex;align-items:center;justify-content:center;padding:0.42rem 0.6rem;">
@@ -275,8 +332,8 @@
         Kumpulan dataset terstruktur dan REST API gratis mengenai wilayah administrasi (30 kecamatan, 309 desa/kelurahan, GeoJSON), kawasan industri, ekonomi, pendidikan, kesehatan, dan pariwisata di Karawang.
       </p>
       <div class="cta-row">
-        <a class="btn-primary" href="/datasets.html">Jelajahi Datasets</a>
-        <a class="btn-secondary" href="/docs.html">Dokumentasi API</a>
+        <a class="btn-primary" href="/datasets">Jelajahi Datasets</a>
+        <a class="btn-secondary" href="/docs">Dokumentasi API</a>
       </div>
     </div>
   </section>
@@ -295,7 +352,7 @@
         <ol>
           <li>Buat API key member di <span class="mono">karawangdev.com/profile</span>.</li>
           <li>Panggil endpoint <span class="mono">/api/v1/*</span> dengan header <span class="mono">X-API-Key</span>.</li>
-          <li>Atau unduh file JSON/GeoJSON langsung dari halaman <a href="/datasets.html" style="color:var(--emerald-bright);text-decoration:none;">Datasets</a>.</li>
+          <li>Atau unduh file JSON/GeoJSON langsung dari halaman <a href="/datasets" style="color:var(--emerald-bright);text-decoration:none;">Datasets</a>.</li>
         </ol>
       </section>
 
@@ -318,7 +375,7 @@
   </main>
 
   <footer>
-    Dikelola oleh komunitas <a href="https://karawangdev.com" target="_blank" rel="noopener">KarawangDev</a> · Data terbuka berlisensi MIT
+    Dikelola oleh komunitas <a href="https://karawangdev.com" target="_blank" rel="noopener">KarawangDev</a> · <a href="https://karawangdev.com/manifesto" target="_blank" rel="noopener">Manifesto</a> · <a href="https://ai.karawangdev.com" target="_blank" rel="noopener">Kara AI</a> · Data terbuka berlisensi MIT
   </footer>
 </body>
 </html>
