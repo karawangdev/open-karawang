@@ -1,0 +1,412 @@
+{
+  "year": 2023,
+  "source": "LPPD Kabupaten Karawang Tahun 2023",
+  "count": 81,
+  "indicators": [
+    {
+      "indicator": "2.2.2 Indikator Kinerja Kunci Hasil Tabel 2.3 Indikator Kinerja Kunci Hasil 1 Pendidikan Tingkat partisipasi warga negara usia 5-6 tahun yang berpartisipasi dalam PAUD",
+      "value": 65.97,
+      "source": "Disdikpora Kabupaten"
+    },
+    {
+      "indicator": "Karawang, Kemenag dan Disdukcatpil Kabupaten Karawang Tingkat partisipasi warga negara usia 7-12 tahun yang berpartisipasi dalam pendidikan dasar",
+      "value": 98.05,
+      "source": "Disdikpora Kabupaten"
+    },
+    {
+      "indicator": "Karawang dan Disdukcatpil Kabupaten Karawang Tingkat partisipasi warga negara usia 13-15 tahun yang berpartisipasi dalam pendidikan menengah pertama",
+      "value": 88.18,
+      "source": "Disdikpora Kabupaten"
+    },
+    {
+      "indicator": "Karawang, Kemenag dan Disdukcatpil Kabupaten Karawang Tingkat partisipasi warga negara usia 7-18 tahun yang belum menyelesaikan pendidikan dasar dan menengah yang berpartisipasi dalam pendidikan kesetaraan",
+      "value": 38.27,
+      "source": "Disdikpora Kabupaten"
+    },
+    {
+      "indicator": "Karawang dan Disdukcatpil Kabupaten Karawang 2 Kesehatan Rasio Daya Tampung Rumah Sakit Rujukan",
+      "value": 1.32,
+      "source": "Subkoor Jaminan Kesehatan dan"
+    },
+    {
+      "indicator": "Rujukan Dinas Kesehatan Kabupaten Karawang Persentase RS Rujukan Tingkat kabupaten/kota yang terakreditasi",
+      "value": 100,
+      "source": "Dinas Kesehatan Kabupaten"
+    },
+    {
+      "indicator": "Karawang Persentase ibu hamil mendapatkan pelayanan kesehatan ibu hamil",
+      "value": 90.55,
+      "source": "Subkoor Kesga Dinas Kesehatan"
+    },
+    {
+      "indicator": "berasal dari Puskesmas dan Jejaring nya (RS, Klinik, PMB) Persentase ibu bersalin mendapatkan pelayanan persalinan 99,05 Puskesmas dan Jejaring nya (RS, Klinik, PMB) Persentase bayi baru lahir mendapatkan pelayanan kesehatan bayi baru lahir 98,92 Puskesmas dan Jejaring nya (RS, Klinik, PMB) Cakupan pelayanan kesehatan balita sesuai standar 90,75 Puskesmas dan Jejaring nya (RS, Klinik, PMB) Persentase anak usia pendidikan dasar yang mendapatkan pelayanan kesehatan sesuai standar",
+      "value": 81.21,
+      "source": "Disdikpora Kabupaten"
+    },
+    {
+      "indicator": "Karawang dan Dinas Kesehatan Kabupaten Karawang Persentase orang usia 15-59 tahun mendapatkan skrining kesehatan sesuai standar",
+      "value": 57.47,
+      "source": "Disdikpora Kabupaten"
+    },
+    {
+      "indicator": "karawang dan Disdukcatpil Kabupaten Karawang Persentase warga negara usia 60 tahun ke atas mendapatkan skrining kesehatan sesuai standar",
+      "value": 84.99,
+      "source": "Subkoor Kesga Dinas Kesehatan"
+    },
+    {
+      "indicator": "berasal dari Puskesmas dan Jejaring nya (RS, Klinik, PMB) Persentase penderita hipertensi yang mendapatkan pelayanan kesehatan sesuai standar",
+      "value": 83.47,
+      "source": "Sub Bagian P2PPMPTM Dinas"
+    },
+    {
+      "indicator": "Kesehatan Kabupaten Karawang dan Kementrian Kesehatan Persentase penderita DM yang mendapatkan pelayanan kesehatan sesuai standar",
+      "value": 93.34,
+      "source": "Sub Bagian P2PPMPTM Dinas"
+    },
+    {
+      "indicator": "Kesehatan Kabupaten Karawang dan Kementrian Kesehatan Persentase ODGJ berat yang mendapatkan pelayanan kesehatan jiwa sesuai standar",
+      "value": 81.46,
+      "source": "Sub Bagian P2PPMPTM Dinas"
+    },
+    {
+      "indicator": "Kesehatan Kabupaten Karawang dan Kementrian Kesehatan Persentase orang terduga TBC mendapatkan pelayanan TBC sesuai standar",
+      "value": 92.5,
+      "source": "Sub Bagian P2PPMPTM Dinas"
+    },
+    {
+      "indicator": "Kesehatan Kabupaten Karawang dan Data Sasaran Rill TBC  di Kabupaten Karawang Persentase orang dengan risiko terinfeksi HIV mendapatkan pelayanan deteksi dini HIV sesuai standar",
+      "value": 91.23,
+      "source": "Sub Bagian P2PPMPTM Dinas"
+    },
+    {
+      "indicator": "Kesehatan Kabupaten Karawang dan Data Sasaran Rill Jumlah Kasus HIV + Ibu Hamil di Kabupaten Karawang 3 Pekerjaan Umum dan Penataan Ruang Rasio luas kawasan permukiman rawan banjir yang terlindungi oleh infrastruktur pengendalian banjir di WS Kewenangan Kab/Kota",
+      "value": 0,
+      "source": "Dinas Pekerjaan Umum dan"
+    },
+    {
+      "indicator": "Penataan Ruang Kabupaten Karawang Rasio luas kawasan permukiman sepanjang pantai rawan abrasi, erosi, dan akresi yang terlindungi oleh infrastruktur pengaman pantai di WS Kewenangan Kab/Kota",
+      "value": 0,
+      "source": "Dinas Pekerjaan Umum dan"
+    },
+    {
+      "indicator": "Penataan Ruang Kabupaten Karawang Rasio luas daerah irigasi kewenangan kabupaten/kota yang dilayani oleh jaringan irigasi 100 Keputusan Menteri Pekerjaan Umum Nomor : 293/KPTS/M/2014 Persentase jumlah rumah tangga yang mendapatkan akses terhadap air minum melalui SPAM jaringan perpipaan dan bukan jaringan perpipaan terlindungi terhadap rumah tangga di seluruh kabupaten/kota",
+      "value": 74.51,
+      "source": "Gabungan Data Kesling Dinas"
+    },
+    {
+      "indicator": "Kesehatan s.d Tahun 2022 , Capaian PDAM Tahun 2023, Capaian Dinas Tahun 2023 dan Disdukcatpil Kabupaten Karawang Semester II Persentase jumlah rumah tangga yang memperoleh layanan pengolahan air limbah domestik",
+      "value": 0,
+      "source": "Pendataan Dinas PRKP Tahun"
+    },
+    {
+      "indicator": "Rasio kepatuhan IMB kab/ kota",
+      "value": 67.59,
+      "source": "DPMPTSP Kabupaten Karawang"
+    },
+    {
+      "indicator": "dan Bidang Penataan bangunan DPUPR Kabupaten Karawang Tingkat Kemantapan Jalan kabupaten/kota",
+      "value": 81.14,
+      "source": "Dinas Pekerjaan Umum dan"
+    },
+    {
+      "indicator": "Penataan Ruang Kabupaten Karawang Rasio tenaga operator/teknisi/analisis yang memiliki sertifikat kompetensi",
+      "value": 70,
+      "source": "Bidang Jasa Kontruksi DPUPR"
+    },
+    {
+      "indicator": "Kabupaten Karawang Rasio proyek yang menjadi kewenangan pengawasannya tanpa kecelakaan konstruksi",
+      "value": 100,
+      "source": "Bidang Jasa Kontruksi DPUPR"
+    },
+    {
+      "indicator": "Kabupaten Karawang 4 Perumahan Rakyat dan Kawasan Permukiman Penyediaan dan rehabilitasi rumah layak huni bagi korban bencana kabupaten/kota",
+      "value": 100,
+      "source": "Capaian Bidang Bidang"
+    },
+    {
+      "indicator": "Perumahan Dinas PRKP Fasilitasi penyediaan rumah layak huni bagi masyarakat terdampak relokasi program",
+      "value": 0,
+      "source": "Dinas PRKP Kabupaten"
+    },
+    {
+      "indicator": "Karawang Persentase kawasan permukiman kumuh dibawah 10 ha di kab/ kota yang ditangani",
+      "value": 32.0,
+      "source": "Capaian Pembangunan Bidang"
+    },
+    {
+      "indicator": "Permukiman Dinas PRKP dan Keputusan Bupati Karawang Nomor 765/Kep.217-Huk/2019 Berkurangnya jumlah unit RTLH (Rumah Tidak Layak Huni)",
+      "value": 72.97,
+      "source": "Capaian Pembangunan Bidang"
+    },
+    {
+      "indicator": "Bidang Perumahan Dinas PRKP dan Target RPJMD 2021-2026 Jumlah perumahan yang sudah dilengkapi PSU (Prasarana, Sarana dan Utilitas Umum)",
+      "value": 10.52,
+      "source": "Capaian Pembangunan Bidang"
+    },
+    {
+      "indicator": "PSU Dinas PRKP dan Database Bidang PSU 5 Ketentraman, Ketertiban Umum, dan Perlindungan Masyarakat Persentase Gangguan Trantibum yang dapat diselesaikan 100 SATPOL PP Kabupaten Karawang Persentase Perda dan Perkada yang ditegakkan 100 JDIH Kabupaten Karawang dan Bidang PPUD Jumlah warga negara yang memperoleh layanan informasi rawan bencana",
+      "value": 68.65,
+      "source": "Bidang Pencegahan dan"
+    },
+    {
+      "indicator": "Kesiapsiagaan BPBD Kabupaten Karawang dan Disdukcatpil Kabupaten Karawang Jumlah warga negara yang memperoleh layanan pencegahan dan kesiapsiagaan terhadap bencana",
+      "value": 59.98,
+      "source": "BPBD Kabupaten Karawang dan"
+    },
+    {
+      "indicator": "Disdukcatpil Kabupaten Karawang Jumlah warga negara yang memperoleh layanan penyelamatan dan evakuasi korban bencana",
+      "value": 100,
+      "source": "BPBD Kabupaten karawang"
+    },
+    {
+      "indicator": "Persentase pelayanan penyelamatan dan evakuasi korban kebakaran 69,06 Laporan kejadian Kebakaran Bidang Pemadam Kebakaran dan Penyelamatan Waktu tanggap (response time) penanganan kebakaran 17,07 Laporan kejadian Kebakaran Bidang Pemadam Kebakaran dan Penyelamatan 6 Sosial Persentase penyandang disabilitas terlantar, anak terlantar, lanjut usia terlantar, dan gelandangan pengemis yang terpenuhi kebutuhan dasarnya di luar panti (indikator SPM) 83,39 DTKS Kabupaten Karawang Tahun 2023 Persentase korban bencana alam dan sosial yang terpenuhi kebutuhan dasarnya pada saat dan setelah tanggap darurat bencana daerah kabupaten/kota",
+      "value": 0,
+      "source": "Dinas Sosial kabupaten"
+    },
+    {
+      "indicator": "Karawang 7 Tenaga Kerja Persentase kegiatan yang dilaksanakan yang mengacu ke rencana tenaga kerja",
+      "value": 3.62,
+      "source": "Dinas Tenaga Kerja dan"
+    },
+    {
+      "indicator": "Transmigrasi Kabupaten karawang dan BPKAD Kabupaten karawang Persentase Tenaga Kerja Bersertifikat Kompetensi",
+      "value": 21.18,
+      "source": "Dinas Pendidikan Provinsi Jawa"
+    },
+    {
+      "indicator": "Barat , Bidang Bina Pelatihan dan Produktivitas , UPTD Balai Latihan Kerja , Pusat Data dan Teknologi Informasi Ketenagakerjaan Kemnaker RI Tingkat Produktivitas Tenaga Kerja",
+      "value": 16.738,
+      "source": "BPS Kabupaten karawang"
+    },
+    {
+      "indicator": "Persentase Perusahaan yang menerapkan tata kelola kerja yang layak (PP/PKB, LKS Bipartit, Struktur Skala Upah, dan terdaftar peserta BPJS Ketenagakerjaan) 85,05 BPJS Ketenagakerjaan , WLKP Disnakertrans Provinsi Jawa Barat Persentase Tenaga Kerja Yang Ditempatkan (Dalam Dan Luar Negeri) Melalui Mekanisme Layanan Antar Kerja Dalam Wilayah Kabupaten/Kota kabupaten/kota dalam 1 (satu) daerah provinsi kabupaten/kota dalam 1 (satu) daerah provinsi",
+      "value": 40.33,
+      "source": "Dinas Tenaga Kerja dan"
+    },
+    {
+      "indicator": "Transmigrasi Kabupaten Karawang 8 Pemberdayaan Perempuan dan Perlindungan Anak Persentase ARG pada belanja langsung APBD 2,14 OPD Kabupaten Karawang dan Perbup Nomor 2 Tahun 2023 Tentang Penjabaran Anggaran Pendapatan dan Belanja Daerah Tahun Anggaran 2023 Persentase anak korban kekerasan yang ditangani instansi terkait Kabupaten/Kota 100 P2TP2A Kabupaten Karawang Rasio kekerasan terhadap perempuan, termasuk TPPO (per 100.000 penduduk perempuan) 3,81 P2TP2A Kabupaten Karawang dan DISDUKCATPIL Kabupaten Karawang 9 Pangan Persentase ketersediaan pangan (Tersedianya cadangan beras/ jagung sesuai kebutuhan) 96,36 Peraturan Menteri Pertanian Nomor 11 Tahun 2018 , Dinas Pertanian dan Ketahanan Pangan , Perbup Nomor 67 Tahun 2022 10  Pertanahan Persentase pemanfaatan tanah yang sesuai dengan peruntukkan tanahnya diatas izin lokasidibandingkan dengan luas izin lokasi yang diterbitkan",
+      "value": 93.42,
+      "source": "Bidang Penataan Ruang DPUPR"
+    },
+    {
+      "indicator": "Kabupaten Karawang Persentase Penetapan Tanah Untuk Pembangunan Fasilitas Umum",
+      "value": 100,
+      "source": "Bidang Aset BPKAD Kabupaten"
+    },
+    {
+      "indicator": "Karawang Tersedianya Lokasi Pembangunan Dalam Rangka Penanaman Modal",
+      "value": 100,
+      "source": "Bidang Penataan Ruang DPUPR"
+    },
+    {
+      "indicator": "Kabupaten Karawang Tersedianya Tanah Obyek Landreform (TOL) yang siap diredistribusikan yang berasal dari Tanah Kelebihan Maksimum dan Tanah Absentee",
+      "value": 0,
+      "source": "DPRKP Kabupaten Karawang"
+    },
+    {
+      "indicator": "Tersedianya tanah untuk masyarakat",
+      "value": 0,
+      "source": "DPRKP Kabupaten Karawang"
+    },
+    {
+      "indicator": "Penanganan sengketa tanah garapan yang dilakukan melalui mediasi",
+      "value": 0,
+      "source": "DPRKP Kabupaten Karawang"
+    },
+    {
+      "indicator": "Lingkungan Hidup Indeks Kualitas Lingkungan Hidup (IKLH) Kabupaten/ Kota 51,4 Kementrian LHK Tahun 2023 , Profil Indeks Kualitas Lingkungan Hidup Kabupaten Karawang Terlaksananya Pengelolaan Sampah di Wilayah Kab/Kota",
+      "value": 64.36,
+      "source": "Bidang Kebersihan Dinas"
+    },
+    {
+      "indicator": "Lingkungan Hidup Kabupaten Karawang Ketaatan penanggung jawab usaha dan/atau kegiatan terhadap izin lingkungan, izin PPLH dan PUU LH yang diterbitkan oleh Pemerintah Daerah Kab/Kota",
+      "value": 13.11,
+      "source": "Bidang PPL Dinas Lingkungan"
+    },
+    {
+      "indicator": "Hidup Kabupaten Karawang 12 Administrasi Kependudukan dan Catatan Sipil Perekaman KTP Elektronik 99,99 Bidang Pemanfaatan Data dan Inovasi Pelayanan DISDUKCATPIL Kabupaten Karawang Persentase anak usia 01-7 tahun kurang 1 (satu) hari yang memiliki KIA",
+      "value": 53.08,
+      "source": "Bidang Pemanfaatan Data dan"
+    },
+    {
+      "indicator": "Inovasi Pelayanan DISDUKCATPIL Kabupaten Karawang Kepemilikan akta kelahiran 95,16 Bidang Pemanfaatan Data dan Inovasi Pelayanan DISDUKCATPIL Kabupaten Karawang Jumlah OPD yang telah memanfaatkan data kependudukan berdasarkan perjanjian kerja sama",
+      "value": 22.58,
+      "source": "Bidang Pemanfaatan Data dan"
+    },
+    {
+      "indicator": "Inovasi Pelayanan DISDUKCATPIL Kabupaten Karawang 13 Pemberdayaan Masyarakat dan Desa Persentase Pengentasan Desa Tertinggal 0 Idm.kemendesa.go.id Persentase Peningkatan Status Desa Mandiri 77,77 Idm.kemendesa.go.id 14 Pengendalian Penduduk dan Keluarga Berencana TFR (Angka Kelahiran Total) 2,05 Long Form (LF)  Sensus Penduduk (SP) , Proyeksi Penduduk Kabupaten Karawang Tahun 2011-2023 Persentase pemakaian kontrasepsi Modern (Modern Contraceptive Prevalence Rate/mCPR) 83,88  Siga.bkkbn.go.id Persentase kesertaan KB di Kabupaten dan Kota dengan kesertaan rendah 11,75 Siga.bkkbn.go.id 15 Perhubungan Rasio konektivitas Kabupaten/Kota 0,515 Dinas Perhubungan Kabupaten Karawang V/C Ratio di Jalan Kabupaten/Kota 0,63 Kajian V/C Ratio Kabupaten Karawang Tahun 2023 (PT.Pelita Sarana Indotama) 16 Komunikasi dan Informatika Persentase Organisasi Perangkat Daerah (OPD) yang terhubung dengan akses internet yang disediakan oleh Dinas Kominfo",
+      "value": 100,
+      "source": "Bidang Aptika Dinas"
+    },
+    {
+      "indicator": "Komunikasi dan Informatika kabupaten Karawang Persentase Layanan Publik yang diselenggarakan secara online dan terintegrasi",
+      "value": 78.78,
+      "source": "Bidang Aplikasi dan Informatika"
+    },
+    {
+      "indicator": "Dinas Komunikasi dan Informasi Kabupaten karawang Persentase Masyarakat Yang Menjadi Sasaran Penyebaran Informasi Publik,Mengetahui Kebijakan Dan Program Prioritas Pemerintah Dan Pemerintah Daerah Kabupaten/Kota 100 DISDUKCATPIL Kabupaten Karawang Data Semester II 17  Koperasi, Usaha Kecil dan Menengah Meningkatnya Koperasi yang berkualitas",
+      "value": 33.01,
+      "source": "Data Bidang Pengawasan dan"
+    },
+    {
+      "indicator": "Pemeriksaan koperasi Meningkatnya Usaha Mikro yang menjadi wirausaha",
+      "value": 10.63,
+      "source": "Data Bidang Pemberdayaan"
+    },
+    {
+      "indicator": "Usaha Mikro Dinas Koperasi, Usaha Kecil dan Menengah 18 Penanaman Modal Persentase peningkatan investasi di Kabupaten /Kota",
+      "value": 23.31,
+      "source": "DPMPTSP Provinsi Jawa Barat"
+    },
+    {
+      "indicator": "Kepemudaan dan OlahRaga Tingkat partisipasi pemuda dalam kegiatan ekonomi mandiri",
+      "value": 4.63,
+      "source": "Disdikpora, Dinkop,"
+    },
+    {
+      "indicator": "Disnakertrans, Disperindag, Disdukcatpil Kabupaten Karawang Tingkat partisipasi pemuda dalam organisasi kepemudaan dan organisasi sosial kemasyarakatan",
+      "value": 23.08,
+      "source": "Disdikpora, Kesbangpol dan"
+    },
+    {
+      "indicator": "Disdukcatpil Kabupaten Karawang Peningkatan prestasi olahraga 73 Disdikpora Kabupaten Karawang 20 Statistik Persentase Organisasi Perangkat Daerah (OPD) yang menggunakan data statistik dalam menyusun perencanaan pembangunan daerah",
+      "value": 100,
+      "source": "Bidang Statistik Dinas"
+    },
+    {
+      "indicator": "Komunikasi dan Informasi Kabupaten Karawang Persentase perangkat daerah yang menggunakan data statistik dalam melakukan evaluasi pembangunan daerah",
+      "value": 100,
+      "source": "Bidang Statistik Dinas"
+    },
+    {
+      "indicator": "Komunikasi dan Informasi Kabupaten Karawang 21 Persandian Tingkat keamanan informasi pemerintah 92,71 Hasil Verifikasi Instrumen Penilaian Indeks KAMI, Badan Siber dan Sandi Negara 22 Kebudayaan Terlestarikannya Cagar Budaya",
+      "value": 96.97,
+      "source": "Bidang Kebudayaan dan Sk"
+    },
+    {
+      "indicator": "Bupati  Karawang 23 Perpustakaan Nilai tingkat kegemaran membaca masyarakat",
+      "value": 53.3,
+      "source": "Bidang Perpustakaan pada"
+    },
+    {
+      "indicator": "Dinas Arsip dan Perpustakaan Kabupaten Karawang Indeks Pembangunan Literasi Masyarakat",
+      "value": 21.015,
+      "source": "Bidang Perpustakaan pada"
+    },
+    {
+      "indicator": "Dinas Arsip dan Perpustakaan Kabupaten Karawang 24 Kearsipan Tingkat ketersediaan arsip sebagai bahan akuntabilitas kinerja, alat bukti yang sah dan pertanggungjawaban nasional) Pasal 40 dan Pasal 59 Undang- Undang Nomor 43 Tahun 2009 tentang Kearsipan 62,7 Bidang Arsip Dinas Arsip dan Perpustakaan Kabupaten Karawang Tingkat keberadaan dan keutuhan arsip sebagai bahan pertanggungjawaban setiap aspek kehidupan berbangsa dan bernegara untuk kepentingan negara, pemerintahan, pelayanan publik dan kesejahteraan rakyat",
+      "value": 58.8,
+      "source": "Bidang Arsip Dinas Arsip dan"
+    },
+    {
+      "indicator": "Perpustakaan Kabupaten Karawang 25 Kelautan dan Perikanan Jumlah Total Produksi Perikanan (Tangkap dan Budidaya) kabupaten/kota (sumber data: one data KKP)",
+      "value": 100.137,
+      "source": "One Data KKP dan Dinas"
+    },
+    {
+      "indicator": "Perikanan Kabupaten Karawang 26 Pariwisata Persentase pertumbuhan jumlah wisatawan mancanegara per kebangsaan -37,43 Bidang Pemasaran Dinas Pariwisata dan Kebudayaan Kabupaten Karawaang Persentase peningkatan perjalanan wisatawan nusantara yang datang ke Kabupaten/Kota",
+      "value": 23.37,
+      "source": "Bidang Pemasaran Dinas"
+    },
+    {
+      "indicator": "Pariwisata dan Kebudayaan Kabupaten Karawaang Tingkat hunian akomodasi 69,13 Bidang Pemasaran Dinas Pariwisata dan Kebudayaan Kabupaten Karawaang Kontribusi sektor pariwisata terhadap PDRB harga berlaku",
+      "value": 1.12,
+      "source": "BPS Kabupaten Karawang"
+    },
+    {
+      "indicator": "Kontribusi sektor pariwisata terhadap PAD 10,17 LRA Karawang Tahun 2023 dan Retribusi dari bidang Destinasi Pariwisata 27 Pertanian Produktivitas  pertanian per hektar per tahunProduktivitas  pertanian per tahun",
+      "value": 720.102,
+      "source": "Dinas Pertanian dan Ketahanan"
+    },
+    {
+      "indicator": "Pangan Kabupaten Karawang Persentase Penurunan kejadian dan jumlah kasus penyakit hewan menularPersentase kasus zoonosis kab/ kota",
+      "value": 0,
+      "source": "Dinas Pertanian dan Ketahanan"
+    },
+    {
+      "indicator": "Pangan Kabupaten Karawang 28 Kehutanan 1. Tersedianya dokumen rencana pengelolaan Tahura 2. Pemberdayaan masyarakat di daerah penyangga 3. Pemulihan ekosistem pada Tahura 4. Menurunnya gangguan kawasan T ..........",
+      "value": 1,
+      "source": "Dinas Pertanian dan Ketahanan"
+    },
+    {
+      "indicator": "Pangan Kabupaten Karawang 29 Energi dan Sumber Daya Mineral Persentase perusahaan pemanfaatan panas bumi yang memiliki ijin di kab/kota",
+      "value": 0,
+      "source": "Dinas Perindustrian dan"
+    },
+    {
+      "indicator": "Perdagangan Kabupaten Karawang 30 Perdagangan Persentase pelaku usaha yang memperoleh izin sesuai dengan ketentuan (IUPP/SIUP Pusat Perbelanjaan dan IUTM/IUTS/SIUP Toko Swalayan)",
+      "value": 100,
+      "source": "Bidang Pengendalian"
+    },
+    {
+      "indicator": "Perdagangan Dinas Perindustrian dan Perdagangan Kabupaten Karawang Persentase kinerja realisasi pupuk",
+      "value": 87.91,
+      "source": "Dinas Pertanian dan Ketahanan"
+    },
+    {
+      "indicator": "Pangan Kabupaten Karawang Persentase alat – alat ukur, takar, timbang dan perlengkap annya (UTTP) bertanda tera sah yang berlaku",
+      "value": 93.24,
+      "source": "UPTD Metrologi Legal Dinas"
+    },
+    {
+      "indicator": "Perindustrian dan Perdagangan Kabupaten Karawang 31 Perindustrian Pertambahan jumlah industri kecil dan menengah di kab/kota",
+      "value": 1.24,
+      "source": "Bidang Industri Dinas"
+    },
+    {
+      "indicator": "Perindustrian dan Perdagangan Kabupaten Karawang Persentase pencapaian sasaran pembangunan industri termasuk turunan indikator pembangunan industri dalam RIPIN yang ditetapkan dalam RPIP",
+      "value": 0,
+      "source": "Bidang Industri Dinas"
+    },
+    {
+      "indicator": "Perindustrian dan Perdagangan Kabupaten Karawang Persentase jumlah hasil pemantauan dan pengawasan dengan jumlah Izin Usaha Industri (IUI) Kecil dan Industri Menengah yang dikeluarkan oleh instansi terkait",
+      "value": 100,
+      "source": "Bidang Industri Dinas"
+    },
+    {
+      "indicator": "Perindustrian dan Perdagangan Kabupaten Karawang Persentase jumlah hasil pemantauan dan pengawasan dengan jumlah Izin Perluasan Industri (IPUI) Kecil dan Industri Menengah yang dikeluarkan oleh instansi terkait",
+      "value": 0,
+      "source": "Bidang Industri Dinas"
+    },
+    {
+      "indicator": "Perindustrian dan Perdagangan Kabupaten Karawang Persentase jumlah hasil pemantauan dan pengawasan dengan jumlah Izin Usaha Kawasan Industri (IUKI) dan Izin Perluasan Kawasan Industri (IPKI) yang lokasinya di Daerah kabupaten/kota",
+      "value": 0,
+      "source": "Bidang Industri Dinas"
+    },
+    {
+      "indicator": "Perindustrian dan Perdagangan Kabupaten Karawang Tersedianya informasi industri secara lengkap dan terkini",
+      "value": 90,
+      "source": "Bidang Industri Dinas"
+    },
+    {
+      "indicator": "Perindustrian dan Perdagangan Kabupaten Karawang 32 Transmigrasi",
+      "value": 0,
+      "source": "Dinas Tenaga Kerja dan"
+    },
+    {
+      "indicator": "Transmigrasi Kabupaten Karawang 2.2.3 Indikator Kinerja Kunci untuk Fungsi Penunjang  Urusan Pemerintahan Tabel 2.4 Indikator Kinerja Kunci Untuk Fungsi Penunjang Urusan Pemerintahan NO FUNGSI PENUNJANG  INDIKATOR KINERJA KUNCI CAPAIAN 1 Penunjang UrusanPemerintahan (Fungsi Perencanaan dan Fungsi Lainnya) Rasio Belanja Pegawai Di Luar Guru dan Tenaga Kesehatan 17,40  LRA Unaudited 2023 Rasio PAD 34,18  LRA Unaudited 2023 Maturitas Sistem Pengendalian Intern Pemerintah (SPIP) 3 Hasil Evaluasi BPKP Peningkatan Kapabilitas Aparat Pengawasan Intern Pemerintah (APIP) 2,6 Hasil Evaluasi BPKP Rasio Belanja Urusan Pemerintahan Umum (dikurangi transfer expenditures) 60,66 LRA Unaudited 2023 Opini Laporan Keuangan 8  LKPD Unaudited 2023 2 Fungsi Penunjang Urusan Pemerintahan (Pengadaan) Persentase jumlah total proyek konstruksi yang dibawa ke tahun berikutnya yang ditandatangani pada kuartal pertama",
+      "value": 0,
+      "source": "Bagian Barang dan Jasa"
+    },
+    {
+      "indicator": "Sekretariat Daerah Kabupaten Karawang Persentase Jumlah Pengadaan yang Dilakukan Dengan Metode Kompetitif",
+      "value": 0.17,
+      "source": "Bagian Barang dan Jasa"
+    },
+    {
+      "indicator": "Sekretariat Daerah Kabupaten Karawang Rasio nilai belanja yang dilakukan melalui pengadaan",
+      "value": 67.83,
+      "source": "Bagian Barang dan Jasa"
+    },
+    {
+      "indicator": "Sekretariat Daerah Kabupaten Karawang Peningkatan Penggunaan Produk Dalam Negeri Dan Produk Usaha Mikro, Usaha Kecil, Dan Koperasi Pada Pelaksanaan Pengadaan Barang/Jasa Pemerintah Daerah",
+      "value": 446.1,
+      "source": "Bagian Barang dan Jasa"
+    },
+    {
+      "indicator": "Sekretariat Daerah Kabupaten Karawang 3 Penunjang Urusan Pemerintahan (Fungsi Kepegawaian) Rasio Pegawai Pendidikan Tinggi dan Menengah/ Dasar (%) (PNS tidak termasuk guru dan tenaga kesehatan) 69,71 Data Rekapitulasi Jumlah ASN Pemerintah Kabupaten Karawang Tahun 2023 Rasio pegawai Fungsional (%) (PNS tidak termasuk guru dan tenaga kesehatan) 31,02 Data Rekapitulasi Jumlah ASN Pemerintah Kabupaten Karawang Tahun 2023 Rasio Jabatan Fungsional bersertifikat Kompetensi (%) (PNS tidak termasuk guru dan tenaga kesehatan)",
+      "value": 24.09,
+      "source": "BKPSDM Kabupaten Karawang"
+    }
+  ]
+}

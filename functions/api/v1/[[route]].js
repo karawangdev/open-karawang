@@ -10,6 +10,7 @@ const DATA_MAP = {
   schools: '/data/education/schools-2025.json',
   health: '/data/civic/health-summary-2025.json',
   disasters: '/data/civic/disasters-2025.json',
+  ikk: '/data/civic/lppd-ikk-2023.json',
   tourism: '/data/tourism/attractions.json',
 };
 
