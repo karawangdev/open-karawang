@@ -31,24 +31,60 @@ function jsonResponse(data, status = 200) {
   });
 }
 
+async function hashApiKey(rawKey) {
+  const bytes = new TextEncoder().encode(rawKey);
+  const digest = await crypto.subtle.digest('SHA-256', bytes);
+  return Array.from(new Uint8Array(digest), (b) => b.toString(16).padStart(2, '0')).join('');
+}
+
+function hasRequiredScope(scopesRaw, requiredScope) {
+  try {
+    const parsed = JSON.parse(scopesRaw || '["all"]');
+    return Array.isArray(parsed) && (parsed.includes('all') || parsed.includes(requiredScope));
+  } catch {
+    return false;
+  }
+}
+
 async function verifyApiKey(request, env) {
   if (env.REQUIRE_API_KEY !== 'true') return { valid: true };
 
   const authHeader = request.headers.get('Authorization') || '';
   const bearer = authHeader.startsWith('Bearer ') ? authHeader.slice(7).trim() : '';
-  const apiKey = request.headers.get('X-API-Key') || bearer;
+  const apiKey = (request.headers.get('X-API-Key') || bearer).trim();
 
   if (!apiKey) {
-    return { valid: false, error: 'Missing API key. Dapatkan API key di https://karawangdev.com/profile' };
+    return {
+      valid: false,
+      status: 401,
+      error: 'Missing API key. Buat API key di https://karawangdev.com/profile',
+    };
   }
 
   if (env.DB) {
+    const keyHash = await hashApiKey(apiKey);
     const record = await env.DB.prepare(
-      'SELECT id, github_username FROM api_keys WHERE api_key = ? AND is_active = 1 LIMIT 1'
+      'SELECT id, github_username, scopes, expires_at FROM api_keys WHERE key_hash = ? AND is_active = 1 LIMIT 1'
     )
-      .bind(apiKey)
+      .bind(keyHash)
       .first();
+
     if (record) {
+      if (record.expires_at) {
+        const expMs = Date.parse(record.expires_at.includes('T') ? record.expires_at : `${record.expires_at.replace(' ', 'T')}Z`);
+        if (Number.isFinite(expMs) && expMs <= Date.now()) {
+          return { valid: false, status: 401, error: 'API key sudah kedaluwarsa.' };
+        }
+      }
+
+      if (!hasRequiredScope(record.scopes, 'open-karawang:read')) {
+        return {
+          valid: false,
+          status: 403,
+          error: "API key ini tidak memiliki scope 'open-karawang:read'.",
+        };
+      }
+
       env.DB.prepare("UPDATE api_keys SET last_used_at = datetime('now') WHERE id = ?")
         .bind(record.id)
         .run()
@@ -57,7 +93,7 @@ async function verifyApiKey(request, env) {
     }
   }
 
-  return { valid: false, error: 'Invalid or inactive API key.' };
+  return { valid: false, status: 401, error: 'Invalid or revoked API key.' };
 }
 
 export async function onRequest(context) {
@@ -73,7 +109,7 @@ export async function onRequest(context) {
 
   const auth = await verifyApiKey(request, env);
   if (!auth.valid) {
-    return jsonResponse({ error: auth.error }, 401);
+    return jsonResponse({ error: auth.error }, auth.status || 401);
   }
 
   const routeParts = params.route || [];
