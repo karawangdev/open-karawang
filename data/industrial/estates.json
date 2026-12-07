@@ -2,7 +2,9 @@
   {
     "id": "kiic",
     "name": "Karawang International Industrial City (KIIC)",
-    "district_code": "321503",
+    "district_code": "321505",
+    "address": "Margakaya, Kecamatan Telukjambe Barat, Kabupaten Karawang",
+    "developer": "Itochu & Sinarmas Group",
     "area_ha": 1400,
     "lat": -6.3667,
     "lng": 107.2833
@@ -11,6 +13,8 @@
     "id": "suryacipta",
     "name": "Suryacipta City of Industry",
     "district_code": "321503",
+    "address": "Kutanegara, Kecamatan Ciampel, Kabupaten Karawang",
+    "developer": "PT Suryacipta Swadaya",
     "area_ha": 1400,
     "lat": -6.3889,
     "lng": 107.3333
@@ -19,6 +23,9 @@
     "id": "kim",
     "name": "Kawasan Industri Mitra Karawang (KIM)",
     "district_code": "321503",
+    "address": "Jl. Raya Peruri, Parungmulya, Kecamatan Ciampel, Kabupaten Karawang",
+    "developer": "PT Mitra Karawang Jaya",
+    "established_year": 1989,
     "area_ha": 500,
     "lat": -6.3958,
     "lng": 107.3417
@@ -26,9 +33,84 @@
   {
     "id": "knic",
     "name": "Karawang New Industry City (KNIC)",
-    "district_code": "321503",
+    "district_code": "321505",
+    "address": "Jl. Raya Trans Heksa, Wanajaya, Kecamatan Telukjambe Barat, Kabupaten Karawang",
+    "developer": "China Fortune Land Development (CFLD International) & PT CFLD Indonesia Real Estate Development",
     "area_ha": 205,
     "lat": -6.3750,
     "lng": 107.2667
+  },
+  {
+    "id": "indotaisei",
+    "name": "Kawasan Industri Indotaisei",
+    "district_code": "321507",
+    "address": "Jl. Kawasan Industri, Kalihurip, Kecamatan Cikampek, Kabupaten Karawang",
+    "developer": "PT Indotaisei Indah Development (IID) (PT Besland Pertiwi & Taisei Corporation)",
+    "lat": -6.4167,
+    "lng": 107.4167
+  },
+  {
+    "id": "kikc",
+    "name": "Kawasan Industri Kujang Cikampek (KIKC)",
+    "district_code": "321507",
+    "address": "Jl. Kawasan Industri, Kawasan Kujang, Kalihurip, Kecamatan Cikampek, Kabupaten Karawang",
+    "developer": "PT Kawasan Industri Kujang Cikampek",
+    "lat": -6.4111,
+    "lng": 107.4250
+  },
+  {
+    "id": "mandalapratama",
+    "name": "Mandalapratama Permai Industrial Estate",
+    "district_code": "321507",
+    "address": "Kecamatan Cikampek, Kabupaten Karawang",
+    "developer": "PT Mandala Pratama Permai",
+    "lat": -6.4050,
+    "lng": 107.4300
+  },
+  {
+    "id": "podomoro-industrial-park",
+    "name": "Podomoro Industrial Park",
+    "district_code": "321519",
+    "address": "Kecamatan Karawang Barat, Kabupaten Karawang",
+    "developer": "PT Agung Podomoro Land Tbk (PT Sumber AirMas Pratama)",
+    "area_ha": 542,
+    "lat": -6.3150,
+    "lng": 107.2850
+  },
+  {
+    "id": "artha-industrial-hill",
+    "name": "Kawasan Industri Artha Industrial Hill",
+    "district_code": "321505",
+    "address": "Trans Heksa, Wanajaya, Kecamatan Telukjambe Barat, Kabupaten Karawang",
+    "developer": "PT Bumi Anugerah Makmur",
+    "lat": -6.3820,
+    "lng": 107.2600
+  },
+  {
+    "id": "gt-tech-park",
+    "name": "Kawasan Industri GT Tech Park",
+    "district_code": "321505",
+    "address": "Wanasari, Kecamatan Telukjambe Barat, Kabupaten Karawang",
+    "developer": "PT Bintang Puspita Dwikarya",
+    "lat": -6.3550,
+    "lng": 107.2550
+  },
+  {
+    "id": "pertiwi-lestari",
+    "name": "Kawasan Industri Pertiwi Lestari",
+    "district_code": "321505",
+    "address": "Pertiwi Lestari Industrial Estate Blok A1 No. 1, Desa Wanajaya, Kecamatan Telukjambe Barat, Kabupaten Karawang",
+    "developer": "PT Pertiwi Lestari Mulai",
+    "lat": -6.3780,
+    "lng": 107.2580
+  },
+  {
+    "id": "kjie",
+    "name": "Karawang Jabar Industrial Estate (KJIE)",
+    "district_code": "321505",
+    "address": "Margamulya, Kecamatan Telukjambe Barat, Kabupaten Karawang",
+    "developer": "PT Karawang Jabar Industrial Estate",
+    "lat": -6.3600,
+    "lng": 107.2700
   }
 ]

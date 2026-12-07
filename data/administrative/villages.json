@@ -1,23 +1,2165 @@
 [
   {
-    "code": "3215011001",
+    "code": "3215012001",
     "district_code": "321501",
+    "name": "Ciptasari",
+    "type": "desa",
+    "postal_code": "41362"
+  },
+  {
+    "code": "3215012002",
+    "district_code": "321501",
+    "name": "Tamanmekar",
+    "type": "desa",
+    "postal_code": "41362"
+  },
+  {
+    "code": "3215012003",
+    "district_code": "321501",
+    "name": "Tamansari",
+    "type": "desa",
+    "postal_code": "41362"
+  },
+  {
+    "code": "3215012004",
+    "district_code": "321501",
+    "name": "Jatilaksana",
+    "type": "desa",
+    "postal_code": "41362"
+  },
+  {
+    "code": "3215012005",
+    "district_code": "321501",
+    "name": "Cintaasih",
+    "type": "desa",
+    "postal_code": "41362"
+  },
+  {
+    "code": "3215012006",
+    "district_code": "321501",
+    "name": "Kertasari",
+    "type": "desa",
+    "postal_code": "41362"
+  },
+  {
+    "code": "3215012007",
+    "district_code": "321501",
+    "name": "Mulangsari",
+    "type": "desa",
+    "postal_code": "41362"
+  },
+  {
+    "code": "3215012008",
+    "district_code": "321501",
+    "name": "Medalsari",
+    "type": "desa",
+    "postal_code": "41362"
+  },
+  {
+    "code": "3215022001",
+    "district_code": "321502",
+    "name": "Cigunungsari",
+    "type": "desa",
+    "postal_code": "41362"
+  },
+  {
+    "code": "3215022002",
+    "district_code": "321502",
+    "name": "Wargasetra",
+    "type": "desa",
+    "postal_code": "41362"
+  },
+  {
+    "code": "3215022003",
+    "district_code": "321502",
+    "name": "Mekarbuana",
+    "type": "desa",
+    "postal_code": "41362"
+  },
+  {
+    "code": "3215022004",
+    "district_code": "321502",
+    "name": "Cintalaksana",
+    "type": "desa",
+    "postal_code": "41362"
+  },
+  {
+    "code": "3215022005",
+    "district_code": "321502",
+    "name": "Cintawargi",
+    "type": "desa",
+    "postal_code": "41362"
+  },
+  {
+    "code": "3215022006",
+    "district_code": "321502",
+    "name": "Cintalanggeng",
+    "type": "desa",
+    "postal_code": "41362"
+  },
+  {
+    "code": "3215022007",
+    "district_code": "321502",
+    "name": "Kutalanggeng",
+    "type": "desa",
+    "postal_code": "41362"
+  },
+  {
+    "code": "3215022008",
+    "district_code": "321502",
+    "name": "Kutamaneuh",
+    "type": "desa",
+    "postal_code": "41362"
+  },
+  {
+    "code": "3215022009",
+    "district_code": "321502",
+    "name": "Cipurwasari",
+    "type": "desa",
+    "postal_code": "41362"
+  },
+  {
+    "code": "3215032001",
+    "district_code": "321503",
+    "name": "Kutapohaci",
+    "type": "desa",
+    "postal_code": "41363"
+  },
+  {
+    "code": "3215032002",
+    "district_code": "321503",
+    "name": "Parungmulya",
+    "type": "desa",
+    "postal_code": "41363"
+  },
+  {
+    "code": "3215032003",
+    "district_code": "321503",
+    "name": "Kutamekar",
+    "type": "desa",
+    "postal_code": "41363"
+  },
+  {
+    "code": "3215032004",
+    "district_code": "321503",
+    "name": "Kutanegara",
+    "type": "desa",
+    "postal_code": "41363"
+  },
+  {
+    "code": "3215032005",
+    "district_code": "321503",
+    "name": "Mulyasari",
+    "type": "desa",
+    "postal_code": "41363"
+  },
+  {
+    "code": "3215032006",
+    "district_code": "321503",
+    "name": "Mulyasejati",
+    "type": "desa",
+    "postal_code": "41363"
+  },
+  {
+    "code": "3215032007",
+    "district_code": "321503",
+    "name": "Tegallega",
+    "type": "desa",
+    "postal_code": "41363"
+  },
+  {
+    "code": "3215042001",
+    "district_code": "321504",
+    "name": "Telukjambe",
+    "type": "desa",
+    "postal_code": "41361"
+  },
+  {
+    "code": "3215042002",
+    "district_code": "321504",
+    "name": "Sukaharja",
+    "type": "desa",
+    "postal_code": "41361"
+  },
+  {
+    "code": "3215042003",
+    "district_code": "321504",
+    "name": "Sirnabaya",
+    "type": "desa",
+    "postal_code": "41361"
+  },
+  {
+    "code": "3215042004",
+    "district_code": "321504",
+    "name": "Puseurjaya",
+    "type": "desa",
+    "postal_code": "41361"
+  },
+  {
+    "code": "3215042005",
+    "district_code": "321504",
+    "name": "Sukaluyu",
+    "type": "desa",
+    "postal_code": "41361"
+  },
+  {
+    "code": "3215042006",
+    "district_code": "321504",
+    "name": "Wadas",
+    "type": "desa",
+    "postal_code": "41361"
+  },
+  {
+    "code": "3215042007",
+    "district_code": "321504",
+    "name": "Purwadana",
+    "type": "desa",
+    "postal_code": "41361"
+  },
+  {
+    "code": "3215042008",
+    "district_code": "321504",
+    "name": "Sukamakmur",
+    "type": "desa",
+    "postal_code": "41361"
+  },
+  {
+    "code": "3215042009",
+    "district_code": "321504",
+    "name": "Pinayungan",
+    "type": "desa",
+    "postal_code": "41361"
+  },
+  {
+    "code": "3215052001",
+    "district_code": "321505",
+    "name": "Margakaya",
+    "type": "desa",
+    "postal_code": "41361"
+  },
+  {
+    "code": "3215052002",
+    "district_code": "321505",
+    "name": "Margamulya",
+    "type": "desa",
+    "postal_code": "41361"
+  },
+  {
+    "code": "3215052003",
+    "district_code": "321505",
+    "name": "Kalangligar",
+    "type": "desa",
+    "postal_code": "41361"
+  },
+  {
+    "code": "3215052004",
+    "district_code": "321505",
+    "name": "Mekarmulya",
+    "type": "desa",
+    "postal_code": "41361"
+  },
+  {
+    "code": "3215052005",
+    "district_code": "321505",
+    "name": "Parungsari",
+    "type": "desa",
+    "postal_code": "41361"
+  },
+  {
+    "code": "3215052006",
+    "district_code": "321505",
+    "name": "Karangmulya",
+    "type": "desa",
+    "postal_code": "41361"
+  },
+  {
+    "code": "3215052007",
+    "district_code": "321505",
+    "name": "Wanasari",
+    "type": "desa",
+    "postal_code": "41361"
+  },
+  {
+    "code": "3215052008",
+    "district_code": "321505",
+    "name": "Wanakerta",
+    "type": "desa",
+    "postal_code": "41361"
+  },
+  {
+    "code": "3215052009",
+    "district_code": "321505",
+    "name": "Wanajaya",
+    "type": "desa",
+    "postal_code": "41361"
+  },
+  {
+    "code": "3215052010",
+    "district_code": "321505",
+    "name": "Mulyajaya",
+    "type": "desa",
+    "postal_code": "41361"
+  },
+  {
+    "code": "3215062001",
+    "district_code": "321506",
+    "name": "Duren",
+    "type": "desa",
+    "postal_code": "41371"
+  },
+  {
+    "code": "3215062002",
+    "district_code": "321506",
+    "name": "Pancawati",
+    "type": "desa",
+    "postal_code": "41371"
+  },
+  {
+    "code": "3215062003",
+    "district_code": "321506",
+    "name": "Walahar",
+    "type": "desa",
+    "postal_code": "41371"
+  },
+  {
+    "code": "3215062004",
+    "district_code": "321506",
+    "name": "Kiarapayung",
+    "type": "desa",
+    "postal_code": "41371"
+  },
+  {
+    "code": "3215062005",
+    "district_code": "321506",
+    "name": "Sumurkondang",
+    "type": "desa",
+    "postal_code": "41371"
+  },
+  {
+    "code": "3215062006",
+    "district_code": "321506",
+    "name": "Cibalongsari",
+    "type": "desa",
+    "postal_code": "41371"
+  },
+  {
+    "code": "3215062007",
+    "district_code": "321506",
+    "name": "Klari",
+    "type": "desa",
+    "postal_code": "41371"
+  },
+  {
+    "code": "3215062008",
+    "district_code": "321506",
+    "name": "Belendung",
+    "type": "desa",
+    "postal_code": "41371"
+  },
+  {
+    "code": "3215062009",
+    "district_code": "321506",
+    "name": "Anggadita",
+    "type": "desa",
+    "postal_code": "41371"
+  },
+  {
+    "code": "3215062010",
+    "district_code": "321506",
+    "name": "Gintungkerta",
+    "type": "desa",
+    "postal_code": "41371"
+  },
+  {
+    "code": "3215062011",
+    "district_code": "321506",
+    "name": "Curug",
+    "type": "desa",
+    "postal_code": "41371"
+  },
+  {
+    "code": "3215062012",
+    "district_code": "321506",
+    "name": "Karanganyar",
+    "type": "desa",
+    "postal_code": "41371"
+  },
+  {
+    "code": "3215062013",
+    "district_code": "321506",
+    "name": "Cimahi",
+    "type": "desa",
+    "postal_code": "41371"
+  },
+  {
+    "code": "3215072001",
+    "district_code": "321507",
+    "name": "Dawuan Timur",
+    "type": "desa",
+    "postal_code": "41373"
+  },
+  {
+    "code": "3215072002",
+    "district_code": "321507",
+    "name": "Kalihurip",
+    "type": "desa",
+    "postal_code": "41373"
+  },
+  {
+    "code": "3215072003",
+    "district_code": "321507",
+    "name": "Cikampek Kota",
+    "type": "desa",
+    "postal_code": "41373"
+  },
+  {
+    "code": "3215072004",
+    "district_code": "321507",
+    "name": "Dawuan Tengah",
+    "type": "desa",
+    "postal_code": "41373"
+  },
+  {
+    "code": "3215072005",
+    "district_code": "321507",
+    "name": "Cikampek Selatan",
+    "type": "desa",
+    "postal_code": "41373"
+  },
+  {
+    "code": "3215072006",
+    "district_code": "321507",
+    "name": "Cikampek Pusaka",
+    "type": "desa",
+    "postal_code": "41373"
+  },
+  {
+    "code": "3215072007",
+    "district_code": "321507",
+    "name": "Cikampek Barat",
+    "type": "desa",
+    "postal_code": "41373"
+  },
+  {
+    "code": "3215072008",
+    "district_code": "321507",
+    "name": "Cikampek Timur",
+    "type": "desa",
+    "postal_code": "41373"
+  },
+  {
+    "code": "3215072009",
+    "district_code": "321507",
+    "name": "Kamojing",
+    "type": "desa",
+    "postal_code": "41373"
+  },
+  {
+    "code": "3215072010",
+    "district_code": "321507",
+    "name": "Dawuan Barat",
+    "type": "desa",
+    "postal_code": "41373"
+  },
+  {
+    "code": "3215082001",
+    "district_code": "321508",
+    "name": "Darawolong",
+    "type": "desa",
+    "postal_code": "41371"
+  },
+  {
+    "code": "3215082002",
+    "district_code": "321508",
+    "name": "Tegalsari",
+    "type": "desa",
+    "postal_code": "41373"
+  },
+  {
+    "code": "3215082003",
+    "district_code": "321508",
+    "name": "Purwasari",
+    "type": "desa",
+    "postal_code": "41373"
+  },
+  {
+    "code": "3215082004",
+    "district_code": "321508",
+    "name": "Mekarjaya",
+    "type": "desa",
+    "postal_code": "41373"
+  },
+  {
+    "code": "3215082005",
+    "district_code": "321508",
+    "name": "Tamelang",
+    "type": "desa",
+    "postal_code": "41373"
+  },
+  {
+    "code": "3215082006",
+    "district_code": "321508",
+    "name": "Cengkong",
+    "type": "desa",
+    "postal_code": "41373"
+  },
+  {
+    "code": "3215082007",
+    "district_code": "321508",
+    "name": "Sukasari",
+    "type": "desa",
+    "postal_code": "41373"
+  },
+  {
+    "code": "3215082008",
+    "district_code": "321508",
+    "name": "Karangsari",
+    "type": "desa",
+    "postal_code": "41373"
+  },
+  {
+    "code": "3215092001",
+    "district_code": "321509",
+    "name": "Citarik",
+    "type": "desa",
+    "postal_code": "41372"
+  },
+  {
+    "code": "3215092002",
+    "district_code": "321509",
+    "name": "Karangsinom",
+    "type": "desa",
+    "postal_code": "41372"
+  },
+  {
+    "code": "3215092003",
+    "district_code": "321509",
+    "name": "Karangjaya",
+    "type": "desa",
+    "postal_code": "41372"
+  },
+  {
+    "code": "3215092004",
+    "district_code": "321509",
+    "name": "Parakan",
+    "type": "desa",
+    "postal_code": "41372"
+  },
+  {
+    "code": "3215092005",
+    "district_code": "321509",
+    "name": "Parakanmulya",
+    "type": "desa",
+    "postal_code": "41372"
+  },
+  {
+    "code": "3215092006",
+    "district_code": "321509",
+    "name": "Kamurang",
+    "type": "desa",
+    "postal_code": "41372"
+  },
+  {
+    "code": "3215092007",
+    "district_code": "321509",
+    "name": "Cipondoh",
+    "type": "desa",
+    "postal_code": "41372"
+  },
+  {
+    "code": "3215092008",
+    "district_code": "321509",
+    "name": "Kertawaluya",
+    "type": "desa",
+    "postal_code": "41372"
+  },
+  {
+    "code": "3215092009",
+    "district_code": "321509",
+    "name": "Bojongsari",
+    "type": "desa",
+    "postal_code": "41372"
+  },
+  {
+    "code": "3215092010",
+    "district_code": "321509",
+    "name": "Tirtasari",
+    "type": "desa",
+    "postal_code": "41372"
+  },
+  {
+    "code": "3215102001",
+    "district_code": "321510",
+    "name": "Mekarsari",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215102002",
+    "district_code": "321510",
+    "name": "Jatisari",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215102003",
+    "district_code": "321510",
+    "name": "Barugbug",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215102004",
+    "district_code": "321510",
+    "name": "Cikalongsari",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215102005",
+    "district_code": "321510",
+    "name": "Cirejag",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215102006",
+    "district_code": "321510",
+    "name": "Jatibaru",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215102007",
+    "district_code": "321510",
+    "name": "Jatiragas",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215102008",
+    "district_code": "321510",
+    "name": "Jatiwangi",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215102009",
+    "district_code": "321510",
+    "name": "Kalijati",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215102010",
+    "district_code": "321510",
+    "name": "Balonggandu",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215102011",
+    "district_code": "321510",
+    "name": "Pacing",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215102012",
+    "district_code": "321510",
+    "name": "Situdam",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215102013",
+    "district_code": "321510",
+    "name": "Sukamekar",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215102014",
+    "district_code": "321510",
+    "name": "Telarsari",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215112001",
+    "district_code": "321511",
+    "name": "Gembongan",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215112002",
+    "district_code": "321511",
+    "name": "Gempol",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215112003",
+    "district_code": "321511",
+    "name": "Gempol Kolot",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215112004",
+    "district_code": "321511",
+    "name": "Banyuasih",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215112005",
+    "district_code": "321511",
+    "name": "Kertaraharja",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215112006",
+    "district_code": "321511",
+    "name": "Tanjung",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215112007",
+    "district_code": "321511",
+    "name": "Jayamukti",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215112008",
+    "district_code": "321511",
+    "name": "Cicinde Utara",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215112009",
+    "district_code": "321511",
+    "name": "Cicinde Selatan",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215112010",
+    "district_code": "321511",
+    "name": "Mekarasih",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215112011",
+    "district_code": "321511",
+    "name": "Talunjaya",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215112012",
+    "district_code": "321511",
+    "name": "Pamekaran",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215122001",
+    "district_code": "321512",
+    "name": "Wancimekar",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215122002",
+    "district_code": "321512",
+    "name": "Pangulah Selatan",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215122003",
+    "district_code": "321512",
+    "name": "Pangulah Utara",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215122004",
+    "district_code": "321512",
+    "name": "Pangulah Baru",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215122005",
+    "district_code": "321512",
+    "name": "Pucung",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215122006",
+    "district_code": "321512",
+    "name": "Jomin Timur",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215122007",
+    "district_code": "321512",
+    "name": "Jomin Barat",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215122008",
+    "district_code": "321512",
+    "name": "Sarimulya",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215122009",
+    "district_code": "321512",
+    "name": "Cilkampek Utara",
+    "type": "desa",
+    "postal_code": "41374"
+  },
+  {
+    "code": "3215132001",
+    "district_code": "321513",
+    "name": "Mekarmaya",
+    "type": "desa",
+    "postal_code": "42386"
+  },
+  {
+    "code": "3215132002",
+    "district_code": "321513",
+    "name": "Cilamaya",
+    "type": "desa",
+    "postal_code": "42386"
+  },
+  {
+    "code": "3215132003",
+    "district_code": "321513",
+    "name": "Muara",
+    "type": "desa",
+    "postal_code": "42386"
+  },
+  {
+    "code": "3215132004",
+    "district_code": "321513",
+    "name": "Muarabaru",
+    "type": "desa",
+    "postal_code": "42386"
+  },
+  {
+    "code": "3215132005",
+    "district_code": "321513",
+    "name": "Sukatani",
+    "type": "desa",
+    "postal_code": "42386"
+  },
+  {
+    "code": "3215132006",
+    "district_code": "321513",
+    "name": "Tegalwaru",
+    "type": "desa",
+    "postal_code": "42386"
+  },
+  {
+    "code": "3215132007",
+    "district_code": "321513",
+    "name": "Tegalsari",
+    "type": "desa",
+    "postal_code": "42386"
+  },
+  {
+    "code": "3215132008",
+    "district_code": "321513",
+    "name": "Cikalong",
+    "type": "desa",
+    "postal_code": "42386"
+  },
+  {
+    "code": "3215132009",
+    "district_code": "321513",
+    "name": "Cikarang",
+    "type": "desa",
+    "postal_code": "42386"
+  },
+  {
+    "code": "3215132010",
+    "district_code": "321513",
+    "name": "Rawagempol Wetan",
+    "type": "desa",
+    "postal_code": "42386"
+  },
+  {
+    "code": "3215132011",
+    "district_code": "321513",
+    "name": "Rawagempol Kulon",
+    "type": "desa",
+    "postal_code": "42386"
+  },
+  {
+    "code": "3215132012",
+    "district_code": "321513",
+    "name": "Sukakerta",
+    "type": "desa",
+    "postal_code": "42386"
+  },
+  {
+    "code": "3215142001",
+    "district_code": "321514",
+    "name": "Sukamulya",
+    "type": "desa",
+    "postal_code": "41384"
+  },
+  {
+    "code": "3215142002",
+    "district_code": "321514",
+    "name": "Tegalurung",
+    "type": "desa",
+    "postal_code": "41384"
+  },
+  {
+    "code": "3215142003",
+    "district_code": "321514",
+    "name": "Langensari",
+    "type": "desa",
+    "postal_code": "41384"
+  },
+  {
+    "code": "3215142004",
+    "district_code": "321514",
+    "name": "Bayur Lor",
+    "type": "desa",
+    "postal_code": "41384"
+  },
+  {
+    "code": "3215142005",
+    "district_code": "321514",
+    "name": "Bayur Kidul",
+    "type": "desa",
+    "postal_code": "41384"
+  },
+  {
+    "code": "3215142006",
+    "district_code": "321514",
+    "name": "Kiara",
+    "type": "desa",
+    "postal_code": "41384"
+  },
+  {
+    "code": "3215142007",
+    "district_code": "321514",
+    "name": "Manggungjaya",
+    "type": "desa",
+    "postal_code": "41384"
+  },
+  {
+    "code": "3215142008",
+    "district_code": "321514",
+    "name": "Sumurgede",
+    "type": "desa",
+    "postal_code": "41384"
+  },
+  {
+    "code": "3215142009",
+    "district_code": "321514",
+    "name": "Muktijaya",
+    "type": "desa",
+    "postal_code": "41384"
+  },
+  {
+    "code": "3215142010",
+    "district_code": "321514",
+    "name": "Pasirukem",
+    "type": "desa",
+    "postal_code": "41384"
+  },
+  {
+    "code": "3215142011",
+    "district_code": "321514",
+    "name": "Pasirjaya",
+    "type": "desa",
+    "postal_code": "41384"
+  },
+  {
+    "code": "3215142012",
+    "district_code": "321514",
+    "name": "Sukajaya",
+    "type": "desa",
+    "postal_code": "41384"
+  },
+  {
+    "code": "3215152001",
+    "district_code": "321515",
+    "name": "Karyamukti",
+    "type": "desa",
+    "postal_code": "41383"
+  },
+  {
+    "code": "3215152002",
+    "district_code": "321515",
+    "name": "Ciwaringin",
+    "type": "desa",
+    "postal_code": "41383"
+  },
+  {
+    "code": "3215152003",
+    "district_code": "321515",
+    "name": "Waringinkarya",
+    "type": "desa",
+    "postal_code": "41383"
+  },
+  {
+    "code": "3215152004",
+    "district_code": "321515",
+    "name": "Kedawung",
+    "type": "desa",
+    "postal_code": "41383"
+  },
+  {
+    "code": "3215152005",
+    "district_code": "321515",
+    "name": "Karangtanjung",
+    "type": "desa",
+    "postal_code": "41383"
+  },
+  {
+    "code": "3215152006",
+    "district_code": "321515",
+    "name": "Pasirtanjung",
+    "type": "desa",
+    "postal_code": "41383"
+  },
+  {
+    "code": "3215152007",
+    "district_code": "321515",
+    "name": "Lemahabang",
+    "type": "desa",
+    "postal_code": "41383"
+  },
+  {
+    "code": "3215152008",
+    "district_code": "321515",
+    "name": "Lemahmukti",
+    "type": "desa",
+    "postal_code": "41383"
+  },
+  {
+    "code": "3215152009",
+    "district_code": "321515",
+    "name": "Pulojaya",
+    "type": "desa",
+    "postal_code": "41383"
+  },
+  {
+    "code": "3215152010",
+    "district_code": "321515",
+    "name": "Pulokalapa",
+    "type": "desa",
+    "postal_code": "41383"
+  },
+  {
+    "code": "3215152011",
+    "district_code": "321515",
+    "name": "Pulomulya",
+    "type": "desa",
+    "postal_code": "41383"
+  },
+  {
+    "code": "3215162001",
+    "district_code": "321516",
+    "name": "Telagamulya",
+    "type": "desa",
+    "postal_code": "41381"
+  },
+  {
+    "code": "3215162002",
+    "district_code": "321516",
+    "name": "Telagasari",
+    "type": "desa",
+    "postal_code": "41381"
+  },
+  {
+    "code": "3215162003",
+    "district_code": "321516",
+    "name": "Pasirtalaga",
+    "type": "desa",
+    "postal_code": "41381"
+  },
+  {
+    "code": "3215162004",
+    "district_code": "321516",
+    "name": "Cariumulya",
+    "type": "desa",
+    "postal_code": "41381"
+  },
+  {
+    "code": "3215162005",
+    "district_code": "321516",
+    "name": "Pasirmukti",
+    "type": "desa",
+    "postal_code": "41381"
+  },
+  {
+    "code": "3215162006",
+    "district_code": "321516",
+    "name": "Kalibuaya",
+    "type": "desa",
+    "postal_code": "41381"
+  },
+  {
+    "code": "3215162007",
+    "district_code": "321516",
+    "name": "Pasirkamuning",
+    "type": "desa",
+    "postal_code": "41381"
+  },
+  {
+    "code": "3215162008",
+    "district_code": "321516",
+    "name": "Kalijaya",
+    "type": "desa",
+    "postal_code": "41381"
+  },
+  {
+    "code": "3215162009",
+    "district_code": "321516",
+    "name": "Kalisari",
+    "type": "desa",
+    "postal_code": "41381"
+  },
+  {
+    "code": "3215162010",
+    "district_code": "321516",
+    "name": "Cadas Kertajaya",
+    "type": "desa",
+    "postal_code": "41381"
+  },
+  {
+    "code": "3215162011",
+    "district_code": "321516",
+    "name": "Cilewo",
+    "type": "desa",
+    "postal_code": "41381"
+  },
+  {
+    "code": "3215162012",
+    "district_code": "321516",
+    "name": "Ciwulan",
+    "type": "desa",
+    "postal_code": "41381"
+  },
+  {
+    "code": "3215162013",
+    "district_code": "321516",
+    "name": "Linggarsari",
+    "type": "desa",
+    "postal_code": "41381"
+  },
+  {
+    "code": "3215162014",
+    "district_code": "321516",
+    "name": "Pulosari",
+    "type": "desa",
+    "postal_code": "41381"
+  },
+  {
+    "code": "3215172001",
+    "district_code": "321517",
+    "name": "Majalaya",
+    "type": "desa",
+    "postal_code": "41371"
+  },
+  {
+    "code": "3215172002",
+    "district_code": "321517",
+    "name": "Ciranggon",
+    "type": "desa",
+    "postal_code": "41371"
+  },
+  {
+    "code": "3215172003",
+    "district_code": "321517",
+    "name": "Pasirjengkol",
+    "type": "desa",
+    "postal_code": "41371"
+  },
+  {
+    "code": "3215172004",
+    "district_code": "321517",
+    "name": "Sarijaya",
+    "type": "desa",
+    "postal_code": "41371"
+  },
+  {
+    "code": "3215172005",
+    "district_code": "321517",
+    "name": "Pasirmulya",
+    "type": "desa",
+    "postal_code": "41371"
+  },
+  {
+    "code": "3215172006",
+    "district_code": "321517",
+    "name": "Lemahmulya",
+    "type": "desa",
+    "postal_code": "41371"
+  },
+  {
+    "code": "3215172007",
+    "district_code": "321517",
+    "name": "Bangle",
+    "type": "desa",
+    "postal_code": "41371"
+  },
+  {
+    "code": "3215181001",
+    "district_code": "321518",
+    "name": "Karawang Wetan",
+    "type": "kelurahan",
+    "postal_code": "41314"
+  },
+  {
+    "code": "3215181002",
+    "district_code": "321518",
+    "name": "Adiarsa Timur",
+    "type": "kelurahan",
+    "postal_code": "41314"
+  },
+  {
+    "code": "3215181003",
+    "district_code": "321518",
+    "name": "Palumbonsari",
+    "type": "kelurahan",
+    "postal_code": "41314"
+  },
+  {
+    "code": "3215181004",
+    "district_code": "321518",
+    "name": "Plawad",
+    "type": "kelurahan",
+    "postal_code": "41314"
+  },
+  {
+    "code": "3215182001",
+    "district_code": "321518",
+    "name": "Margasari",
+    "type": "desa",
+    "postal_code": "41371"
+  },
+  {
+    "code": "3215182002",
+    "district_code": "321518",
+    "name": "Warungbambu",
+    "type": "desa",
+    "postal_code": "41371"
+  },
+  {
+    "code": "3215182003",
+    "district_code": "321518",
+    "name": "Kondangjaya",
+    "type": "desa",
+    "postal_code": "41371"
+  },
+  {
+    "code": "3215182004",
+    "district_code": "321518",
+    "name": "Tegal Sawah",
+    "type": "desa",
+    "postal_code": "41314"
+  },
+  {
+    "code": "3215191001",
+    "district_code": "321519",
     "name": "Karawang Kulon",
     "type": "kelurahan",
     "postal_code": "41311"
   },
   {
-    "code": "3215011002",
-    "district_code": "321501",
+    "code": "3215191002",
+    "district_code": "321519",
     "name": "Adiarsa Barat",
     "type": "kelurahan",
-    "postal_code": "41313"
+    "postal_code": "41311"
   },
   {
-    "code": "3215032001",
-    "district_code": "321503",
-    "name": "Sukaluyu",
+    "code": "3215191003",
+    "district_code": "321519",
+    "name": "Tanjungpura",
+    "type": "kelurahan",
+    "postal_code": "41316"
+  },
+  {
+    "code": "3215191004",
+    "district_code": "321519",
+    "name": "Tanjungmekar",
+    "type": "kelurahan",
+    "postal_code": "41311"
+  },
+  {
+    "code": "3215191005",
+    "district_code": "321519",
+    "name": "Tunggakjati",
+    "type": "kelurahan",
+    "postal_code": "41311"
+  },
+  {
+    "code": "3215191006",
+    "district_code": "321519",
+    "name": "Karawangpawitan",
+    "type": "kelurahan",
+    "postal_code": "41315"
+  },
+  {
+    "code": "3215191007",
+    "district_code": "321519",
+    "name": "Nagasari",
+    "type": "kelurahan",
+    "postal_code": "41312"
+  },
+  {
+    "code": "3215191008",
+    "district_code": "321519",
+    "name": "Mekarjati",
+    "type": "kelurahan",
+    "postal_code": "41311"
+  },
+  {
+    "code": "3215202001",
+    "district_code": "321520",
+    "name": "Sukamerta",
     "type": "desa",
-    "postal_code": "41361"
+    "postal_code": "41382"
+  },
+  {
+    "code": "3215202002",
+    "district_code": "321520",
+    "name": "Kutawargi",
+    "type": "desa",
+    "postal_code": "41382"
+  },
+  {
+    "code": "3215202003",
+    "district_code": "321520",
+    "name": "Panyingkiran",
+    "type": "desa",
+    "postal_code": "41382"
+  },
+  {
+    "code": "3215202004",
+    "district_code": "321520",
+    "name": "Pasirkaliki",
+    "type": "desa",
+    "postal_code": "41382"
+  },
+  {
+    "code": "3215202005",
+    "district_code": "321520",
+    "name": "Pasirawi",
+    "type": "desa",
+    "postal_code": "41382"
+  },
+  {
+    "code": "3215202006",
+    "district_code": "321520",
+    "name": "Balongsari",
+    "type": "desa",
+    "postal_code": "41382"
+  },
+  {
+    "code": "3215202007",
+    "district_code": "321520",
+    "name": "Mekarjaya",
+    "type": "desa",
+    "postal_code": "41382"
+  },
+  {
+    "code": "3215202008",
+    "district_code": "321520",
+    "name": "Sekarwangi",
+    "type": "desa",
+    "postal_code": "41382"
+  },
+  {
+    "code": "3215202009",
+    "district_code": "321520",
+    "name": "Purwamekar",
+    "type": "desa",
+    "postal_code": "41382"
+  },
+  {
+    "code": "3215202010",
+    "district_code": "321520",
+    "name": "Sukapura",
+    "type": "desa",
+    "postal_code": "41382"
+  },
+  {
+    "code": "3215202011",
+    "district_code": "321520",
+    "name": "Cibadak",
+    "type": "desa",
+    "postal_code": "41382"
+  },
+  {
+    "code": "3215202012",
+    "district_code": "321520",
+    "name": "Sukaraja",
+    "type": "desa",
+    "postal_code": "41382"
+  },
+  {
+    "code": "3215202013",
+    "district_code": "321520",
+    "name": "Gombongsari",
+    "type": "desa",
+    "postal_code": "41382"
+  },
+  {
+    "code": "3215212001",
+    "district_code": "321521",
+    "name": "Pancakarya",
+    "type": "desa",
+    "postal_code": "41385"
+  },
+  {
+    "code": "3215212002",
+    "district_code": "321521",
+    "name": "Dayeuhluhur",
+    "type": "desa",
+    "postal_code": "41385"
+  },
+  {
+    "code": "3215212003",
+    "district_code": "321521",
+    "name": "Lemahduhur",
+    "type": "desa",
+    "postal_code": "41385"
+  },
+  {
+    "code": "3215212004",
+    "district_code": "321521",
+    "name": "Lemahkarya",
+    "type": "desa",
+    "postal_code": "41385"
+  },
+  {
+    "code": "3215212005",
+    "district_code": "321521",
+    "name": "Lemahsubur",
+    "type": "desa",
+    "postal_code": "41385"
+  },
+  {
+    "code": "3215212006",
+    "district_code": "321521",
+    "name": "Lemahmakmur",
+    "type": "desa",
+    "postal_code": "41385"
+  },
+  {
+    "code": "3215212007",
+    "district_code": "321521",
+    "name": "Purwajaya",
+    "type": "desa",
+    "postal_code": "41385"
+  },
+  {
+    "code": "3215212008",
+    "district_code": "321521",
+    "name": "Tanjungjaya",
+    "type": "desa",
+    "postal_code": "41385"
+  },
+  {
+    "code": "3215212009",
+    "district_code": "321521",
+    "name": "Sumberjaya",
+    "type": "desa",
+    "postal_code": "41385"
+  },
+  {
+    "code": "3215212010",
+    "district_code": "321521",
+    "name": "Pagadungan",
+    "type": "desa",
+    "postal_code": "41385"
+  },
+  {
+    "code": "3215212011",
+    "district_code": "321521",
+    "name": "Tempuran",
+    "type": "desa",
+    "postal_code": "41385"
+  },
+  {
+    "code": "3215212012",
+    "district_code": "321521",
+    "name": "Cikuntul",
+    "type": "desa",
+    "postal_code": "41385"
+  },
+  {
+    "code": "3215212013",
+    "district_code": "321521",
+    "name": "Jayanegara",
+    "type": "desa",
+    "postal_code": "41385"
+  },
+  {
+    "code": "3215212014",
+    "district_code": "321521",
+    "name": "Ciparagejaya",
+    "type": "desa",
+    "postal_code": "41385"
+  },
+  {
+    "code": "3215222001",
+    "district_code": "321522",
+    "name": "Waluya",
+    "type": "desa",
+    "postal_code": "41358"
+  },
+  {
+    "code": "3215222002",
+    "district_code": "321522",
+    "name": "Mulyajaya",
+    "type": "desa",
+    "postal_code": "41358"
+  },
+  {
+    "code": "3215222003",
+    "district_code": "321522",
+    "name": "Kutakarya",
+    "type": "desa",
+    "postal_code": "41358"
+  },
+  {
+    "code": "3215222004",
+    "district_code": "321522",
+    "name": "Kutagandok",
+    "type": "desa",
+    "postal_code": "41358"
+  },
+  {
+    "code": "3215222005",
+    "district_code": "321522",
+    "name": "Kutamukti",
+    "type": "desa",
+    "postal_code": "41358"
+  },
+  {
+    "code": "3215222006",
+    "district_code": "321522",
+    "name": "Kutajaya",
+    "type": "desa",
+    "postal_code": "41358"
+  },
+  {
+    "code": "3215222007",
+    "district_code": "321522",
+    "name": "Sampalan",
+    "type": "desa",
+    "postal_code": "41358"
+  },
+  {
+    "code": "3215222008",
+    "district_code": "321522",
+    "name": "Sindangmulya",
+    "type": "desa",
+    "postal_code": "41358"
+  },
+  {
+    "code": "3215222009",
+    "district_code": "321522",
+    "name": "Sindangmukti",
+    "type": "desa",
+    "postal_code": "41358"
+  },
+  {
+    "code": "3215222010",
+    "district_code": "321522",
+    "name": "Kutaraja",
+    "type": "desa",
+    "postal_code": "41358"
+  },
+  {
+    "code": "3215222011",
+    "district_code": "321522",
+    "name": "Sindangsari",
+    "type": "desa",
+    "postal_code": "41358"
+  },
+  {
+    "code": "3215222012",
+    "district_code": "321522",
+    "name": "Sindangkarya",
+    "type": "desa",
+    "postal_code": "41358"
+  },
+  {
+    "code": "3215232001",
+    "district_code": "321523",
+    "name": "Rengasdengklok Selatan",
+    "type": "desa",
+    "postal_code": "41352"
+  },
+  {
+    "code": "3215232002",
+    "district_code": "321523",
+    "name": "Rengasdengklok Utara",
+    "type": "desa",
+    "postal_code": "41352"
+  },
+  {
+    "code": "3215232003",
+    "district_code": "321523",
+    "name": "Kertasari",
+    "type": "desa",
+    "postal_code": "41352"
+  },
+  {
+    "code": "3215232004",
+    "district_code": "321523",
+    "name": "Dewisari",
+    "type": "desa",
+    "postal_code": "41352"
+  },
+  {
+    "code": "3215232005",
+    "district_code": "321523",
+    "name": "Amansari",
+    "type": "desa",
+    "postal_code": "41352"
+  },
+  {
+    "code": "3215232006",
+    "district_code": "321523",
+    "name": "Karyasari",
+    "type": "desa",
+    "postal_code": "41352"
+  },
+  {
+    "code": "3215232007",
+    "district_code": "321523",
+    "name": "Dukuhkarya",
+    "type": "desa",
+    "postal_code": "41352"
+  },
+  {
+    "code": "3215232008",
+    "district_code": "321523",
+    "name": "Kalangsari",
+    "type": "desa",
+    "postal_code": "41352"
+  },
+  {
+    "code": "3215232009",
+    "district_code": "321523",
+    "name": "Kalangsurya",
+    "type": "desa",
+    "postal_code": "41352"
+  },
+  {
+    "code": "3215242001",
+    "district_code": "321524",
+    "name": "Jayamakmur",
+    "type": "desa",
+    "postal_code": "41352"
+  },
+  {
+    "code": "3215242002",
+    "district_code": "321524",
+    "name": "Kemiri",
+    "type": "desa",
+    "postal_code": "41352"
+  },
+  {
+    "code": "3215242003",
+    "district_code": "321524",
+    "name": "Makmurjaya",
+    "type": "desa",
+    "postal_code": "41352"
+  },
+  {
+    "code": "3215242004",
+    "district_code": "321524",
+    "name": "Kertajaya",
+    "type": "desa",
+    "postal_code": "41352"
+  },
+  {
+    "code": "3215242005",
+    "district_code": "321524",
+    "name": "Jayakerta",
+    "type": "desa",
+    "postal_code": "41352"
+  },
+  {
+    "code": "3215242006",
+    "district_code": "321524",
+    "name": "Medangasem",
+    "type": "desa",
+    "postal_code": "41352"
+  },
+  {
+    "code": "3215242007",
+    "district_code": "321524",
+    "name": "Ciptamarga",
+    "type": "desa",
+    "postal_code": "41352"
+  },
+  {
+    "code": "3215242008",
+    "district_code": "321524",
+    "name": "Kampungsawah",
+    "type": "desa",
+    "postal_code": "41352"
+  },
+  {
+    "code": "3215252001",
+    "district_code": "321525",
+    "name": "Payungsari",
+    "type": "desa",
+    "postal_code": "41353"
+  },
+  {
+    "code": "3215252002",
+    "district_code": "321525",
+    "name": "Karangjaya",
+    "type": "desa",
+    "postal_code": "41353"
+  },
+  {
+    "code": "3215252003",
+    "district_code": "321525",
+    "name": "Kertaraharja",
+    "type": "desa",
+    "postal_code": "41353"
+  },
+  {
+    "code": "3215252004",
+    "district_code": "321525",
+    "name": "Sungaibuntu",
+    "type": "desa",
+    "postal_code": "41353"
+  },
+  {
+    "code": "3215252005",
+    "district_code": "321525",
+    "name": "Dongkal",
+    "type": "desa",
+    "postal_code": "41353"
+  },
+  {
+    "code": "3215252006",
+    "district_code": "321525",
+    "name": "Kertamulya",
+    "type": "desa",
+    "postal_code": "41353"
+  },
+  {
+    "code": "3215252007",
+    "district_code": "321525",
+    "name": "Puspasari",
+    "type": "desa",
+    "postal_code": "41353"
+  },
+  {
+    "code": "3215252008",
+    "district_code": "321525",
+    "name": "Labanjaya",
+    "type": "desa",
+    "postal_code": "41353"
+  },
+  {
+    "code": "3215252009",
+    "district_code": "321525",
+    "name": "Jatimulya",
+    "type": "desa",
+    "postal_code": "41353"
+  },
+  {
+    "code": "3215252010",
+    "district_code": "321525",
+    "name": "Rangdumulya",
+    "type": "desa",
+    "postal_code": "41353"
+  },
+  {
+    "code": "3215252011",
+    "district_code": "321525",
+    "name": "Kendaljaya",
+    "type": "desa",
+    "postal_code": "41353"
+  },
+  {
+    "code": "3215252012",
+    "district_code": "321525",
+    "name": "Malangsari",
+    "type": "desa",
+    "postal_code": "41353"
+  },
+  {
+    "code": "3215262001",
+    "district_code": "321526",
+    "name": "Kertamukti",
+    "type": "desa",
+    "postal_code": "41353"
+  },
+  {
+    "code": "3215262002",
+    "district_code": "321526",
+    "name": "Rawasari",
+    "type": "desa",
+    "postal_code": "41353"
+  },
+  {
+    "code": "3215262003",
+    "district_code": "321526",
+    "name": "Pusakajaya Selatan",
+    "type": "desa",
+    "postal_code": "41353"
+  },
+  {
+    "code": "3215262004",
+    "district_code": "321526",
+    "name": "Cikande",
+    "type": "desa",
+    "postal_code": "41353"
+  },
+  {
+    "code": "3215262005",
+    "district_code": "321526",
+    "name": "Kosambibatu",
+    "type": "desa",
+    "postal_code": "41353"
+  },
+  {
+    "code": "3215262006",
+    "district_code": "321526",
+    "name": "Pusakajaya Utara",
+    "type": "desa",
+    "postal_code": "41353"
+  },
+  {
+    "code": "3215262007",
+    "district_code": "321526",
+    "name": "Sukaratu",
+    "type": "desa",
+    "postal_code": "41353"
+  },
+  {
+    "code": "3215262008",
+    "district_code": "321526",
+    "name": "Ciptamargi",
+    "type": "desa",
+    "postal_code": "41385"
+  },
+  {
+    "code": "3215262009",
+    "district_code": "321526",
+    "name": "Mekarpohaci",
+    "type": "desa",
+    "postal_code": "41385"
+  },
+  {
+    "code": "3215262010",
+    "district_code": "321526",
+    "name": "Tanjungsari",
+    "type": "desa",
+    "postal_code": "41385"
+  },
+  {
+    "code": "3215272001",
+    "district_code": "321527",
+    "name": "Pejaten",
+    "type": "desa",
+    "postal_code": "41356"
+  },
+  {
+    "code": "3215272002",
+    "district_code": "321527",
+    "name": "Cibuaya",
+    "type": "desa",
+    "postal_code": "41356"
+  },
+  {
+    "code": "3215272003",
+    "district_code": "321527",
+    "name": "Kertarahayu",
+    "type": "desa",
+    "postal_code": "41356"
+  },
+  {
+    "code": "3215272004",
+    "district_code": "321527",
+    "name": "Sukasari",
+    "type": "desa",
+    "postal_code": "41356"
+  },
+  {
+    "code": "3215272005",
+    "district_code": "321527",
+    "name": "Kedungjeruk",
+    "type": "desa",
+    "postal_code": "41356"
+  },
+  {
+    "code": "3215272006",
+    "district_code": "321527",
+    "name": "Kalidungjaya",
+    "type": "desa",
+    "postal_code": "41356"
+  },
+  {
+    "code": "3215272007",
+    "district_code": "321527",
+    "name": "Sedari",
+    "type": "desa",
+    "postal_code": "41356"
+  },
+  {
+    "code": "3215272008",
+    "district_code": "321527",
+    "name": "Cemarajaya",
+    "type": "desa",
+    "postal_code": "41356"
+  },
+  {
+    "code": "3215272009",
+    "district_code": "321527",
+    "name": "Jayamulya",
+    "type": "desa",
+    "postal_code": "41356"
+  },
+  {
+    "code": "3215272010",
+    "district_code": "321527",
+    "name": "Kedungjaya",
+    "type": "desa",
+    "postal_code": "41356"
+  },
+  {
+    "code": "3215272011",
+    "district_code": "321527",
+    "name": "Gebangjaya",
+    "type": "desa",
+    "postal_code": "41356"
+  },
+  {
+    "code": "3215282001",
+    "district_code": "321528",
+    "name": "Sabajaya",
+    "type": "desa",
+    "postal_code": "41357"
+  },
+  {
+    "code": "3215282002",
+    "district_code": "321528",
+    "name": "Pisangsambo",
+    "type": "desa",
+    "postal_code": "41357"
+  },
+  {
+    "code": "3215282003",
+    "district_code": "321528",
+    "name": "Gempolkarya",
+    "type": "desa",
+    "postal_code": "41357"
+  },
+  {
+    "code": "3215282004",
+    "district_code": "321528",
+    "name": "Medankarya",
+    "type": "desa",
+    "postal_code": "41357"
+  },
+  {
+    "code": "3215282005",
+    "district_code": "321528",
+    "name": "Tambaksumur",
+    "type": "desa",
+    "postal_code": "41357"
+  },
+  {
+    "code": "3215282006",
+    "district_code": "321528",
+    "name": "Tambaksari",
+    "type": "desa",
+    "postal_code": "41357"
+  },
+  {
+    "code": "3215282007",
+    "district_code": "321528",
+    "name": "Sumurlaban",
+    "type": "desa",
+    "postal_code": "41357"
+  },
+  {
+    "code": "3215282008",
+    "district_code": "321528",
+    "name": "Srijaya",
+    "type": "desa",
+    "postal_code": "41357"
+  },
+  {
+    "code": "3215282009",
+    "district_code": "321528",
+    "name": "Kutamakmur",
+    "type": "desa",
+    "postal_code": "41357"
+  },
+  {
+    "code": "3215282010",
+    "district_code": "321528",
+    "name": "Bolang",
+    "type": "desa",
+    "postal_code": "41357"
+  },
+  {
+    "code": "3215282011",
+    "district_code": "321528",
+    "name": "Srikamulyan",
+    "type": "desa",
+    "postal_code": "41357"
+  },
+  {
+    "code": "3215292001",
+    "district_code": "321529",
+    "name": "Batujaya",
+    "type": "desa",
+    "postal_code": "41354"
+  },
+  {
+    "code": "3215292002",
+    "district_code": "321529",
+    "name": "Telukambulu",
+    "type": "desa",
+    "postal_code": "41354"
+  },
+  {
+    "code": "3215292003",
+    "district_code": "321529",
+    "name": "Telukbango",
+    "type": "desa",
+    "postal_code": "41354"
+  },
+  {
+    "code": "3215292004",
+    "district_code": "321529",
+    "name": "Karyabhakti",
+    "type": "desa",
+    "postal_code": "41354"
+  },
+  {
+    "code": "3215292005",
+    "district_code": "321529",
+    "name": "Baturaden",
+    "type": "desa",
+    "postal_code": "41354"
+  },
+  {
+    "code": "3215292006",
+    "district_code": "321529",
+    "name": "Segaran",
+    "type": "desa",
+    "postal_code": "41354"
+  },
+  {
+    "code": "3215292007",
+    "district_code": "321529",
+    "name": "Segarjaya",
+    "type": "desa",
+    "postal_code": "41354"
+  },
+  {
+    "code": "3215292008",
+    "district_code": "321529",
+    "name": "Kutaampel",
+    "type": "desa",
+    "postal_code": "41354"
+  },
+  {
+    "code": "3215292009",
+    "district_code": "321529",
+    "name": "Karyamulya",
+    "type": "desa",
+    "postal_code": "41354"
+  },
+  {
+    "code": "3215292010",
+    "district_code": "321529",
+    "name": "Karyamakmur",
+    "type": "desa",
+    "postal_code": "41354"
+  },
+  {
+    "code": "3215302001",
+    "district_code": "321530",
+    "name": "Tanjungmekar",
+    "type": "desa",
+    "postal_code": "41355"
+  },
+  {
+    "code": "3215302002",
+    "district_code": "321530",
+    "name": "Telagajaya",
+    "type": "desa",
+    "postal_code": "41355"
+  },
+  {
+    "code": "3215302003",
+    "district_code": "321530",
+    "name": "Telukbuyung",
+    "type": "desa",
+    "postal_code": "41355"
+  },
+  {
+    "code": "3215302004",
+    "district_code": "321530",
+    "name": "Tanahbaru",
+    "type": "desa",
+    "postal_code": "41355"
+  },
+  {
+    "code": "3215302005",
+    "district_code": "321530",
+    "name": "Solokan",
+    "type": "desa",
+    "postal_code": "41355"
+  },
+  {
+    "code": "3215302006",
+    "district_code": "321530",
+    "name": "Tanjungbungin",
+    "type": "desa",
+    "postal_code": "41355"
+  },
+  {
+    "code": "3215302007",
+    "district_code": "321530",
+    "name": "Telukjaya",
+    "type": "desa",
+    "postal_code": "41355"
+  },
+  {
+    "code": "3215302008",
+    "district_code": "321530",
+    "name": "Tanjungpakis",
+    "type": "desa",
+    "postal_code": "41355"
   }
 ]

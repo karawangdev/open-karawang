@@ -1,0 +1,13 @@
+{
+  "routes": [
+    {
+      "routePath": "/api/v1/:route*",
+      "mountPath": "/api/v1",
+      "method": "",
+      "module": [
+        "api/v1/[[route]].js:onRequest"
+      ]
+    }
+  ],
+  "baseURL": "/"
+}
