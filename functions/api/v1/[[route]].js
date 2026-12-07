@@ -14,6 +14,13 @@ const DATA_MAP = {
   disasters: '/data/civic/disasters-2025.json',
   ikk: '/data/civic/lppd-ikk-2023.json',
   tourism: '/data/tourism/attractions.json',
+  hospitals: '/data/civic/hospitals.json',
+  'roads-condition': '/data/civic/roads-condition.json',
+  bridges: '/data/civic/bridges.json',
+  markets: '/data/economy/markets-pemda.json',
+  umkm: '/data/economy/umkm-by-district.json',
+  cooperatives: '/data/economy/cooperatives-2022.json',
+  'cultural-facilities': '/data/tourism/cultural-facilities.json',
 };
 
 const CORS_HEADERS = {

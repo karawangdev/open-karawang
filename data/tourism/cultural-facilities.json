@@ -1,0 +1,66 @@
+{
+  "source": "Satu Data Indonesia — Kabupaten Karawang (Sarana Seni & Budaya)",
+  "count": 6,
+  "data": [
+    {
+      "id": 1,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": 3215,
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "uraian_penyelenggaraan": "SARANA PENYELENGGARAAN SENI DAN BUDAYA",
+      "jumlah": "36.0",
+      "tahun": 2024
+    },
+    {
+      "id": 2,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": 3215,
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "uraian_penyelenggaraan": "JUMLAH PENYELENGGARAAN PERTUNJUKAN KEBUDAYAAN TRADISIONAL LOKAL SERTA FESTIVAL SENI DAN BUDAYA",
+      "jumlah": "25.0",
+      "tahun": 2024
+    },
+    {
+      "id": 3,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": 3215,
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "uraian_penyelenggaraan": "JUMLAH GRUP KESENIAN",
+      "jumlah": "998.0",
+      "tahun": 2024
+    },
+    {
+      "id": 4,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": 3215,
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "uraian_penyelenggaraan": "JUMLAH SANGGAR BUDAYA/SENI",
+      "jumlah": "61.0",
+      "tahun": 2024
+    },
+    {
+      "id": 5,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": 3215,
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "uraian_penyelenggaraan": "JUMLAH PELAKU BUDAYA",
+      "jumlah": "3.326",
+      "tahun": 2024
+    },
+    {
+      "id": 6,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": 3215,
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "uraian_penyelenggaraan": "JUMLAH SITUS SEJARAH DAN CAGAR BUDAYA YANG DIKELOLA DENGAN BAIK",
+      "jumlah": "38.0",
+      "tahun": 2024
+    }
+  ]
+}

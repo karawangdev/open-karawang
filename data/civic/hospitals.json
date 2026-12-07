@@ -1,0 +1,266 @@
+{
+  "source": "Satu Data Indonesia — Kabupaten Karawang (Rumah Sakit)",
+  "count": 26,
+  "data": [
+    {
+      "id": 1,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "bps_kode_kabupaten_kota": 3215,
+      "bps_nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "nama_rumah_sakit": "RS Umum Daerah Karawang",
+      "alamat": "Jl. Galuh Mas Raya No.1, Sukaharja, Teluk Jambe, Karawang",
+      "tahun": 2024
+    },
+    {
+      "id": 2,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "bps_kode_kabupaten_kota": 3215,
+      "bps_nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "nama_rumah_sakit": "RS Umum Bayukarta",
+      "alamat": "Jl. Kertabumi No.44 Karawang",
+      "tahun": 2024
+    },
+    {
+      "id": 3,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "bps_kode_kabupaten_kota": 3215,
+      "bps_nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "nama_rumah_sakit": "RS Umum Dewi Sri",
+      "alamat": "Jl. Arif Rahman Hakim No. 1 A Karawang",
+      "tahun": 2024
+    },
+    {
+      "id": 4,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "bps_kode_kabupaten_kota": 3215,
+      "bps_nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "nama_rumah_sakit": "RS Umum Karya Husada",
+      "alamat": "Jl. Jend. A.Yani No.98 Cikampek Karawang",
+      "tahun": 2024
+    },
+    {
+      "id": 5,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "bps_kode_kabupaten_kota": 3215,
+      "bps_nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "nama_rumah_sakit": "RS Umum Proklamasi",
+      "alamat": "Jl. Raya Proklamasi KM. 2 Rengasdengklok, Karawang",
+      "tahun": 2024
+    },
+    {
+      "id": 6,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "bps_kode_kabupaten_kota": 3215,
+      "bps_nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "nama_rumah_sakit": "RS Umum Islam Karawang",
+      "alamat": "Jl. Pangkal Perjuangan KM.2, Karawang",
+      "tahun": 2024
+    },
+    {
+      "id": 7,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "bps_kode_kabupaten_kota": 3215,
+      "bps_nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "nama_rumah_sakit": "RS Umum Saraswati",
+      "alamat": "Jl. Jend. Ahmad Yani No.27, Cikampek, Kab. Karawang",
+      "tahun": 2024
+    },
+    {
+      "id": 8,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "bps_kode_kabupaten_kota": 3215,
+      "bps_nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "nama_rumah_sakit": "RS Umum Delima Asih Sisma Medika",
+      "alamat": "Jl. Wirasaba No.54, Johar - Karawang",
+      "tahun": 2024
+    },
+    {
+      "id": 9,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "bps_kode_kabupaten_kota": 3215,
+      "bps_nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "nama_rumah_sakit": "RS Ibu dan Anak Dr. Djoko Pramono",
+      "alamat": "Jl. Panatayuda I No.35, Karawang",
+      "tahun": 2024
+    },
+    {
+      "id": 10,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "bps_kode_kabupaten_kota": 3215,
+      "bps_nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "nama_rumah_sakit": "RS Umum Citra Sari Husada",
+      "alamat": "Jl. Raya Kosambi -Telaga Sari Km.3 Klari, Karawang",
+      "tahun": 2024
+    },
+    {
+      "id": 11,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "bps_kode_kabupaten_kota": 3215,
+      "bps_nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "nama_rumah_sakit": "RS Umum Izza",
+      "alamat": "Jl. Berlian Raya Ciselang, Cikampek Utara, Kec. Kota Baru, Karawang, Jawa Barat 41374",
+      "tahun": 2024
+    },
+    {
+      "id": 12,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "bps_kode_kabupaten_kota": 3215,
+      "bps_nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "nama_rumah_sakit": "RS Umum Mandaya",
+      "alamat": "Jl. Arteri Tol Karawang Barat Teluk jambe Karawang",
+      "tahun": 2024
+    },
+    {
+      "id": 13,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "bps_kode_kabupaten_kota": 3215,
+      "bps_nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "nama_rumah_sakit": "RS Umum Daerah Jatisari Kabupaten Karawang",
+      "alamat": "Jl. Raya Jatisari Desa Jatisari Kec. Jatisari Kab. Karawang",
+      "tahun": 2024
+    },
+    {
+      "id": 14,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "bps_kode_kabupaten_kota": 3215,
+      "bps_nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "nama_rumah_sakit": "RS Umum Lira Medika",
+      "alamat": "Jl. Syech Quro No.14, Palumbonsari - Lamaran, Karawang",
+      "tahun": 2024
+    },
+    {
+      "id": 15,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "bps_kode_kabupaten_kota": 3215,
+      "bps_nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "nama_rumah_sakit": "RS Umum Fikri Medika",
+      "alamat": "Jl. Raya Kosambi - Telagasari KM 03 Klari Karawang",
+      "tahun": 2024
+    },
+    {
+      "id": 16,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "bps_kode_kabupaten_kota": 3215,
+      "bps_nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "nama_rumah_sakit": "RS Umum Puri Asih",
+      "alamat": "Jl. Raya Jatisari No. 3 Jatisari Karawang",
+      "tahun": 2024
+    },
+    {
+      "id": 17,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "bps_kode_kabupaten_kota": 3215,
+      "bps_nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "nama_rumah_sakit": "RS Umum Mitra Family",
+      "alamat": "Jl. Raya Galuh Mas RT/RW 002/005, Desa Sukaharja, Kecamatan Teluk Jambe Timur",
+      "tahun": 2024
+    },
+    {
+      "id": 18,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "bps_kode_kabupaten_kota": 3215,
+      "bps_nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "nama_rumah_sakit": "RS Umum Helsa",
+      "alamat": "Jln. Ir. H. Juanda No 123 Cikampek Karawang",
+      "tahun": 2024
+    },
+    {
+      "id": 19,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "bps_kode_kabupaten_kota": 3215,
+      "bps_nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "nama_rumah_sakit": "RS Umum SAN Medical Center",
+      "alamat": "Jl. A. Yani No 16, Dusun: Sentul, Desa: Cikampek Selatan, Kecamatan: Cikampek, Kabupaten: Karawang, Provinsi: Jawa Barat",
+      "tahun": 2024
+    },
+    {
+      "id": 20,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "bps_kode_kabupaten_kota": 3215,
+      "bps_nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "nama_rumah_sakit": "RS Umum Rosela",
+      "alamat": "Jl. Interchange Tol Karawang Barat No.3 Karawang Jawa barat",
+      "tahun": 2024
+    },
+    {
+      "id": 21,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "bps_kode_kabupaten_kota": 3215,
+      "bps_nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "nama_rumah_sakit": "RS Umum Sentral Medika",
+      "alamat": "Jl.Raya Cikalongsari No.42. Jatisari. Kab.Karawang",
+      "tahun": 2024
+    },
+    {
+      "id": 22,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "bps_kode_kabupaten_kota": 3215,
+      "bps_nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "nama_rumah_sakit": "RS Umum Amanda Mitra Keluarga",
+      "alamat": "Jl. Raya Buahaseum Desa Karya Mukti Kec. Lemahabang Wadas Kab. Karawang",
+      "tahun": 2024
+    },
+    {
+      "id": 23,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "bps_kode_kabupaten_kota": 3215,
+      "bps_nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "nama_rumah_sakit": "RS Hermina Karawang",
+      "alamat": "Jl. Tuparev Sukasari Kel. Karawang Wetan Kec. Karawang Timur Karawang",
+      "tahun": 2024
+    },
+    {
+      "id": 24,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "bps_kode_kabupaten_kota": 3215,
+      "bps_nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "nama_rumah_sakit": "RS Primaya Karawang",
+      "alamat": "Jl. Arteri Galuh Mas Kav. Komersial Galuh Mas Blok 10, Desa Puseurjaya Kec. Telukjambe Timur",
+      "tahun": 2024
+    },
+    {
+      "id": 25,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "bps_kode_kabupaten_kota": 3215,
+      "bps_nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "nama_rumah_sakit": "RS Permata Keluarga Karawang",
+      "alamat": "Jl. Raya Galuh Mas Blok VI A No. 1",
+      "tahun": 2024
+    },
+    {
+      "id": 26,
+      "kode_provinsi": 32,
+      "nama_provinsi": "JAWA BARAT",
+      "bps_kode_kabupaten_kota": 3215,
+      "bps_nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "nama_rumah_sakit": "RS Hastien",
+      "alamat": "Cikangkung Barat II RT.007 RW.002 Desa Rengasdengklok Utara, Kecamatan Rengasdengklok",
+      "tahun": 2024
+    }
+  ]
+}

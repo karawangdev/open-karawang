@@ -1,0 +1,94 @@
+{
+  "source": "Satu Data Indonesia — Kabupaten Karawang (Pasar Pemda)",
+  "count": 8,
+  "data": [
+    {
+      "id": 1,
+      "no": 1,
+      "kode_kabupaten": 3215,
+      "nama_kabupaten": "KARAWANG",
+      "kode_kecamatan": 3215050,
+      "nama_kecamatan_": "CIKAMPEK",
+      "jumlah_pasar_pemda": 3,
+      "satuan": "UNIT",
+      "tahun": 2020
+    },
+    {
+      "id": 2,
+      "no": 2,
+      "kode_kabupaten": 3215,
+      "nama_kabupaten": "KARAWANG",
+      "kode_kecamatan": 3215070,
+      "nama_kecamatan_": "JATISARI",
+      "jumlah_pasar_pemda": 2,
+      "satuan": "UNIT",
+      "tahun": 2020
+    },
+    {
+      "id": 3,
+      "no": 3,
+      "kode_kabupaten": 3215,
+      "nama_kabupaten": "KARAWANG",
+      "kode_kecamatan": 3215081,
+      "nama_kecamatan_": "CILAMAYA WETAN",
+      "jumlah_pasar_pemda": 1,
+      "satuan": "UNIT",
+      "tahun": 2020
+    },
+    {
+      "id": 4,
+      "no": 4,
+      "kode_kabupaten": 3215,
+      "nama_kabupaten": "KARAWANG",
+      "kode_kecamatan": 3215090,
+      "nama_kecamatan_": "LEMAHABANG",
+      "jumlah_pasar_pemda": 1,
+      "satuan": "UNIT",
+      "tahun": 2020
+    },
+    {
+      "id": 5,
+      "no": 5,
+      "kode_kabupaten": 3215,
+      "nama_kabupaten": "KARAWANG",
+      "kode_kecamatan": 3215112,
+      "nama_kecamatan_": "KARAWANG TIMUR",
+      "jumlah_pasar_pemda": 1,
+      "satuan": "UNIT",
+      "tahun": 2020
+    },
+    {
+      "id": 6,
+      "no": 6,
+      "kode_kabupaten": 3215,
+      "nama_kabupaten": "KARAWANG",
+      "kode_kecamatan": 3215113,
+      "nama_kecamatan_": "KARAWANG BARAT",
+      "jumlah_pasar_pemda": 2,
+      "satuan": "UNIT",
+      "tahun": 2020
+    },
+    {
+      "id": 7,
+      "no": 7,
+      "kode_kabupaten": 3215,
+      "nama_kabupaten": "KARAWANG",
+      "kode_kecamatan": 3215150,
+      "nama_kecamatan_": "RENGASDENGKLOK",
+      "jumlah_pasar_pemda": 2,
+      "satuan": "UNIT",
+      "tahun": 2020
+    },
+    {
+      "id": 8,
+      "no": 8,
+      "kode_kabupaten": 3215,
+      "nama_kabupaten": "KARAWANG",
+      "kode_kecamatan": 3215180,
+      "nama_kecamatan_": "TIRTAJAYA",
+      "jumlah_pasar_pemda": 1,
+      "satuan": "UNIT",
+      "tahun": 2020
+    }
+  ]
+}
