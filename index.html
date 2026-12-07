@@ -72,14 +72,44 @@
       font-size: 0.8rem;
       font-weight: 600;
     }
-    .nav-links { display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; }
+    .nav-links { display: flex; align-items: center; gap: 1rem; }
     .nav-links a {
       font-size: 0.875rem;
       font-weight: 500;
       color: var(--muted);
       text-decoration: none;
+      white-space: nowrap;
     }
     .nav-links a:hover { color: var(--text); }
+    .nav-toggle {
+      display: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 0.4rem 0.55rem;
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+    }
+    @media (max-width: 768px) {
+      .nav-toggle { display: inline-flex; }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: rgba(9, 9, 11, 0.98);
+        border-bottom: 1px solid var(--border);
+        padding: 1rem 1.5rem;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.75rem;
+      }
+      .nav-links.open { display: flex; }
+      .nav-links a { padding: 0.35rem 0; }
+    }
     .btn-gh {
       background: var(--emerald);
       color: #050507 !important;
@@ -221,7 +251,10 @@
         <span class="brand-mark">OK</span>
         <span>Open Karawang</span>
       </a>
-      <nav class="nav-links">
+      <button class="nav-toggle" type="button" aria-label="Menu" onclick="document.getElementById('nav-links').classList.toggle('open')">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <nav class="nav-links" id="nav-links">
         <a href="/datasets.html">Datasets</a>
         <a href="/docs.html">API Docs</a>
         <a href="/progress.html">Progress</a>
