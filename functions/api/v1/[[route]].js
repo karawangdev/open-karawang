@@ -130,7 +130,7 @@ export async function onRequest(context) {
       version: 'v1',
       auth_required: env.REQUIRE_API_KEY === 'true',
       endpoints: Object.keys(DATA_MAP).map((k) => `/api/v1/${k}`),
-      docs: 'https://open.karawangdev.com/docs.html',
+      docs: 'https://open.karawangdev.com/docs',
     });
   }
 

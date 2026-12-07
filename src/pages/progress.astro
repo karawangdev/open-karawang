@@ -1,0 +1,74 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { DATASETS } from '../data/catalog';
+
+const statsByCat = Array.from(new Set(DATASETS.map((d) => d.cat))).map((cat) => ({
+  cat,
+  count: DATASETS.filter((d) => d.cat === cat).length,
+}));
+---
+
+<BaseLayout
+  title="Progress &amp; Cakupan Data Karawang | Open Karawang"
+  description="Laporan progres kelengkapan dataset terbuka Kabupaten Karawang (administrasi, industri, ekonomi, sekolah, kesehatan, kebencanaan) serta integrasi API Key."
+  path="/progress"
+  activeNav="progress"
+  breadcrumbs={[{ name: 'Progress' }]}
+>
+  <main class="container" style="max-width: 960px;">
+    <span class="kicker">Data Coverage &amp; Roadmap</span>
+    <h1>Progress Open Karawang</h1>
+    <p class="lead">
+      Transparansi kelengkapan {DATASETS.length} data terbuka Kabupaten Karawang lintas {statsByCat.length} sektor serta integrasi API key member KarawangDev.
+    </p>
+
+    <div class="list">
+      <div class="card">
+        <div class="item-top"><strong>Administrasi (30 Kecamatan, 309 Desa &amp; GeoJSON)</strong><span class="mono pct">100%</span></div>
+        <div class="bar-bg"><div class="bar-fill" style="width:100%"></div></div>
+        <p class="note">Lengkap dengan kode wilayah BPS/Kemendagri, kode pos, dan poligon GeoJSON EPSG:4326.</p>
+      </div>
+
+      <div class="card">
+        <div class="item-top"><strong>Kawasan Industri &amp; Ekonomi Daerah</strong><span class="mono pct">90%</span></div>
+        <div class="bar-bg"><div class="bar-fill" style="width:90%"></div></div>
+        <p class="note">12 kawasan industri utama, statistik makro BPS 2025, fasilitas perdagangan, pasar Pemda, UMKM, dan KUD tersedia.</p>
+      </div>
+
+      <div class="card">
+        <div class="item-top"><strong>Pendidikan, Kesehatan, Infrastruktur &amp; Kebencanaan</strong><span class="mono pct">85%</span></div>
+        <div class="bar-bg"><div class="bar-fill" style="width:85%"></div></div>
+        <p class="note">475 direktori sekolah SIMDIK, Dapodik, 26 rumah sakit, 541 jembatan, kondisi jalan kabupaten, LPPD IKK, dan data bencana aktif di API.</p>
+      </div>
+
+      <div class="card">
+        <div class="item-top"><strong>API Key Terpadu Member KarawangDev (SHA-256 + Scope)</strong><span class="mono pct">100%</span></div>
+        <div class="bar-bg"><div class="bar-fill" style="width:100%"></div></div>
+        <p class="note">Terhubung ke D1 karawangdev-db dengan autentikasi scoped API key dari <a href="https://karawangdev.com/profile" style="color:var(--emerald-bright);text-decoration:none;">karawangdev.com/profile</a>.</p>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top: 2rem;">
+      <strong style="display:block; margin-bottom:0.75rem;">Distribusi {DATASETS.length} Dataset Aktif</strong>
+      <div class="cat-grid">
+        {statsByCat.map((item) => (
+          <div class="cat-box">
+            <span class="mono" style="color:var(--emerald-bright); font-size:1.15rem; font-weight:700;">{item.count}</span>
+            <span style="font-size:0.84rem; color:var(--muted);">{item.cat}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  </main>
+
+  <style>
+    .list { display: flex; flex-direction: column; gap: 1rem; }
+    .item-top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 0.65rem; }
+    .pct { color: var(--emerald-bright); font-weight: 700; }
+    .bar-bg { width: 100%; height: 8px; background: rgba(255,255,255,0.08); border-radius: 999px; overflow: hidden; }
+    .bar-fill { height: 100%; background: linear-gradient(90deg, var(--emerald), var(--emerald-bright)); border-radius: 999px; }
+    .note { font-size: 0.86rem; color: var(--muted); margin-top: 0.55rem; }
+    .cat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 0.75rem; }
+    .cat-box { background: #09090b; border: 1px solid var(--border); border-radius: 10px; padding: 0.75rem 0.9rem; display: flex; flex-direction: column; gap: 0.15rem; }
+  </style>
+</BaseLayout>

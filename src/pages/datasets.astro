@@ -1,0 +1,135 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { DATASETS, SITE_ORIGIN, inspectDatasetFile } from '../data/catalog';
+
+const categories = ['Semua', ...Array.from(new Set(DATASETS.map((d) => d.cat)))];
+const enriched = DATASETS.map((d) => ({
+  ...d,
+  meta: inspectDatasetFile(d.raw),
+}));
+
+const catalogSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'DataCatalog',
+  name: 'Katalog Dataset Open Karawang',
+  url: `${SITE_ORIGIN}/datasets`,
+  license: 'https://opensource.org/licenses/MIT',
+  provider: { '@type': 'Organization', name: 'KarawangDev', url: 'https://karawangdev.com/' },
+  dataset: enriched.map((d) => ({
+    '@type': 'Dataset',
+    name: d.title,
+    description: d.desc,
+    url: `${SITE_ORIGIN}/datasets/${d.slug}`,
+    distribution: {
+      '@type': 'DataDownload',
+      encodingFormat: d.format === 'GeoJSON' ? 'application/geo+json' : 'application/json',
+      contentUrl: `${SITE_ORIGIN}${d.raw}`,
+    },
+  })),
+};
+---
+
+<BaseLayout
+  title={`Katalog ${DATASETS.length} Dataset Karawang (JSON & GeoJSON) | Open Karawang`}
+  description="Jelajahi 22 dataset terbuka Kabupaten Karawang dalam format JSON, GeoJSON & REST API: 30 kecamatan, 309 desa, kawasan industri, sekolah, RS, UMKM, dan wisata."
+  path="/datasets"
+  activeNav="datasets"
+  breadcrumbs={[{ name: 'Datasets' }]}
+  structuredData={catalogSchema}
+>
+  <main class="container">
+    <span class="kicker">Open Data Catalog</span>
+    <h1>Katalog {DATASETS.length} Dataset Karawang</h1>
+    <p class="lead">
+      Semua dataset tersedia dalam format JSON / GeoJSON statis, halaman detail beserta tabel pratinjau, maupun REST API <span class="mono">/api/v1/*</span> dengan dukungan CORS.
+    </p>
+
+    <div class="filters" role="tablist" aria-label="Filter kategori dataset">
+      {categories.map((cat, idx) => (
+        <button
+          type="button"
+          class={`filter-btn ${idx === 0 ? 'active' : ''}`}
+          data-filter={cat}
+        >
+          {cat}
+        </button>
+      ))}
+    </div>
+
+    <div class="grid" id="catalog">
+      {enriched.map((d) => (
+        <article class="card dataset-card" data-category={d.cat}>
+          <div>
+            <div class="card-top">
+              <span class="badge">{d.cat}</span>
+              <span class="mono meta-pill">
+                {d.format} {d.meta.recordCount > 0 ? `· ${d.meta.recordCount} entri` : ''}
+              </span>
+            </div>
+            <h3>
+              <a href={`/datasets/${d.slug}`} class="title-link">{d.title}</a>
+            </h3>
+            <p class="card-desc">{d.desc}</p>
+          </div>
+          <div>
+            <div class="endpoint mono">GET {d.api}</div>
+            <div class="actions">
+              <a class="btn btn-primary" href={`/datasets/${d.slug}`}>Detail &amp; Preview</a>
+              <a class="btn" href={d.api} target="_blank" rel="noopener">API</a>
+              <a class="btn" href={d.raw} download>JSON</a>
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+  </main>
+
+  <script>
+    const buttons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.dataset-card');
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const selected = btn.getAttribute('data-filter') || 'Semua';
+        buttons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        cards.forEach((card) => {
+          const cat = card.getAttribute('data-category');
+          const visible = selected === 'Semua' || cat === selected;
+          (card as HTMLElement).style.display = visible ? 'flex' : 'none';
+        });
+      });
+    });
+  </script>
+
+  <style>
+    .filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
+    .filter-btn {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.76rem;
+      padding: 0.4rem 0.85rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .filter-btn:hover, .filter-btn.active {
+      border-color: var(--emerald);
+      background: var(--emerald-soft);
+      color: var(--emerald-bright);
+    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.15rem; }
+    .dataset-card { display: flex; flex-direction: column; justify-content: space-between; gap: 1rem; }
+    .card-top { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; }
+    .badge { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: var(--emerald-bright); background: var(--emerald-soft); padding: 0.2rem 0.55rem; border-radius: 6px; }
+    .meta-pill { font-size: 0.7rem; color: var(--muted); }
+    h3 { font-size: 1.05rem; margin-top: 0.55rem; }
+    .title-link { color: var(--text); text-decoration: none; }
+    .title-link:hover { color: var(--emerald-bright); }
+    .card-desc { font-size: 0.88rem; color: var(--muted); margin-top: 0.35rem; }
+    .endpoint { font-size: 0.75rem; color: #e4e4e7; background: #09090b; border: 1px solid var(--border); padding: 0.45rem 0.65rem; border-radius: 8px; overflow-x: auto; margin-bottom: 0.75rem; }
+    .actions { display: flex; gap: 0.45rem; flex-wrap: wrap; }
+    .actions .btn { padding: 0.4rem 0.72rem; font-size: 0.8rem; }
+  </style>
+</BaseLayout>

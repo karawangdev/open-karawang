@@ -1,0 +1,75 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { DATASETS, SITE_ORIGIN } from '../data/catalog';
+
+const docsSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebAPI',
+  name: 'Open Karawang Civic REST API v1',
+  description:
+    'REST API publik gratis untuk mengakses 22 dataset administratif, GeoJSON, kawasan industri, ekonomi, sekolah, kesehatan, kebencanaan, dan pariwisata Kabupaten Karawang.',
+  documentation: `${SITE_ORIGIN}/docs`,
+  provider: { '@type': 'Organization', name: 'KarawangDev', url: 'https://karawangdev.com/' },
+};
+---
+
+<BaseLayout
+  title="Dokumentasi REST API v1 — Open Karawang | KarawangDev"
+  description="Panduan 22 endpoint REST API v1 Open Karawang beserta contoh cURL, filter query, dan autentikasi X-API-Key untuk developer KarawangDev."
+  path="/docs"
+  activeNav="docs"
+  breadcrumbs={[{ name: 'API Docs' }]}
+  structuredData={docsSchema}
+>
+  <main class="container" style="max-width: 980px;">
+    <span class="kicker">REST API v1</span>
+    <h1>Dokumentasi Open Karawang API</h1>
+    <p class="lead">
+      Base URL: <span class="mono" style="color:var(--emerald-bright)">{SITE_ORIGIN}/api/v1</span> · CORS aktif untuk browser &amp; aplikasi client.
+    </p>
+
+    <div class="card" style="margin-bottom: 1.5rem;">
+      <strong>Contoh Request (cURL &amp; Fetch)</strong>
+      <pre style="margin-top:0.7rem;"><code>{`curl "${SITE_ORIGIN}/api/v1/districts?q=telukjambe&limit=5" \\
+  -H "X-API-Key: karawangdev_your_key"`}</code></pre>
+      <p class="hint">
+        Gunakan API Key scope <span class="mono">open-karawang:read</span> dari <a href="https://karawangdev.com/profile" style="color:var(--emerald-bright);text-decoration:none;">karawangdev.com/profile</a> lewat header <span class="mono">X-API-Key</span> atau <span class="mono">Authorization: Bearer</span>.
+      </p>
+    </div>
+
+    <h2>Daftar Lengkap {DATASETS.length} Endpoint</h2>
+    <div class="card table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Endpoint</th>
+            <th>Dataset</th>
+            <th>Format</th>
+            <th>Detail</th>
+          </tr>
+        </thead>
+        <tbody>
+          {DATASETS.map((d) => (
+            <tr>
+              <td class="mono"><a href={d.api} target="_blank" rel="noopener" class="ep-link">{d.api}</a></td>
+              <td>{d.title}</td>
+              <td class="mono" style="color:var(--muted);">{d.format}</td>
+              <td><a href={`/datasets/${d.slug}`} class="detail-link mono">Preview →</a></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <style>
+    h2 { font-size: 1.25rem; margin: 1.75rem 0 0.75rem; }
+    .hint { color: var(--muted); font-size: 0.86rem; margin-top: 0.75rem; }
+    .table-wrap { overflow-x: auto; padding: 0.5rem 1rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    th, td { text-align: left; padding: 0.65rem 0.75rem; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); font-weight: 600; }
+    .ep-link, .detail-link { color: var(--emerald-bright); text-decoration: none; font-size: 0.82rem; }
+    .ep-link:hover, .detail-link:hover { text-decoration: underline; }
+  </style>
+</BaseLayout>
