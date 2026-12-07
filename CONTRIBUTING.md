@@ -4,7 +4,7 @@ Terima kasih sudah tertarik berkontribusi di **Open Karawang**!
 
 ## Alur Kontribusi
 
-1. **Fork** repositori [Karawang-Dev/open-karawang](https://github.com/Karawang-Dev/open-karawang) dan buat branch baru.
+1. **Fork** repositori [karawangdev/open-karawang](https://github.com/karawangdev/open-karawang) dan buat branch baru.
 2. **Tambah / perbarui dataset** di folder `data/` sesuai kategori (`administrative/`, `industrial/`, `economy/`, `education/`, `civic/`, `tourism/`).
 3. Jika menambah dataset baru yang perlu diakses via REST API, daftarkan path-nya di `functions/api/v1/[[route]].js` dan cantumkan di `datasets.html`.
 4. **Validasi** seluruh dataset sebelum commit:

@@ -2,7 +2,7 @@
 
 **Tanggal Inisialisasi:** 3 Desember 2026
 **Status:** Blueprint & Discovery (Pre-Development)
-**Repositori:** https://github.com/Karawang-Dev/open-karawang
+**Repositori:** https://github.com/karawangdev/open-karawang
 
 ---
 

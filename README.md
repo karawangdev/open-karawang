@@ -4,9 +4,9 @@
 
 **Karawang Open Data & Civic API**
 
-[![Status](https://img.shields.io/badge/Status-v1.0%20Alpha-059669?style=for-the-badge)](https://github.com/Karawang-Dev/open-karawang)
-[![License](https://img.shields.io/badge/License-MIT-2563EB?style=for-the-badge)](https://github.com/Karawang-Dev/open-karawang)
-[![Maintained by](https://img.shields.io/badge/Maintained%20by-KarawangDev-181717?style=for-the-badge&logo=github)](https://github.com/Karawang-Dev)
+[![Status](https://img.shields.io/badge/Status-v1.0%20Alpha-059669?style=for-the-badge)](https://github.com/karawangdev/open-karawang)
+[![License](https://img.shields.io/badge/License-MIT-2563EB?style=for-the-badge)](https://github.com/karawangdev/open-karawang)
+[![Maintained by](https://img.shields.io/badge/Maintained%20by-KarawangDev-181717?style=for-the-badge&logo=github)](https://github.com/karawangdev)
 
 Repositori data terbuka terstruktur (`JSON`, `CSV`, `GeoJSON`, dan `REST API`) serta portal visualisasi publik untuk Kabupaten Karawang.
 
@@ -38,7 +38,7 @@ Data publik Kabupaten Karawang (batas wilayah, kawasan industri, fasilitas keseh
 Clone repositori, validasi dataset, dan jalankan portal web lokal:
 
 ```bash
-git clone https://github.com/Karawang-Dev/open-karawang.git
+git clone https://github.com/karawangdev/open-karawang.git
 cd open-karawang
 
 # Validasi seluruh skema dataset
@@ -81,6 +81,6 @@ open-karawang/
 
 <div align="center">
 
-Dikelola oleh komunitas **[KarawangDev](https://github.com/Karawang-Dev)**. Kontribusi data dan kode sangat terbuka melalui Pull Request.
+Dikelola oleh komunitas **[KarawangDev](https://github.com/karawangdev)**. Kontribusi data dan kode sangat terbuka melalui Pull Request.
 
 </div>
