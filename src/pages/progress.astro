@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { DATASETS } from '../data/catalog';
+import { DATASETS, DATASET_COUNTS } from '../data/catalog';
 
 const statsByCat = Array.from(new Set(DATASETS.map((d) => d.cat))).map((cat) => ({
   cat,
@@ -15,7 +15,7 @@ const statsByCat = Array.from(new Set(DATASETS.map((d) => d.cat))).map((cat) => 
   activeNav="progress"
   breadcrumbs={[{ name: 'Progress' }]}
 >
-  <main class="container" style="max-width: 960px;">
+  <main class="container" id="main" style="max-width: 960px;">
     <span class="kicker">Data Coverage &amp; Roadmap</span>
     <h1>Progress Open Karawang</h1>
     <p class="lead">
@@ -38,7 +38,7 @@ const statsByCat = Array.from(new Set(DATASETS.map((d) => d.cat))).map((cat) => 
       <div class="card">
         <div class="item-top"><strong>Pendidikan, Kesehatan, Infrastruktur &amp; Kebencanaan</strong><span class="mono pct">85%</span></div>
         <div class="bar-bg"><div class="bar-fill" style="width:85%"></div></div>
-        <p class="note">475 direktori sekolah SIMDIK, Dapodik, 26 rumah sakit, 541 jembatan, kondisi jalan kabupaten, LPPD IKK, dan data bencana aktif di API.</p>
+        <p class="note">{DATASET_COUNTS['schools-directory']} direktori sekolah SIMDIK, Dapodik, {DATASET_COUNTS.hospitals} rumah sakit, {DATASET_COUNTS.bridges} jembatan, kondisi jalan kabupaten, LPPD IKK, dan data bencana aktif di API.</p>
       </div>
 
       <div class="card">

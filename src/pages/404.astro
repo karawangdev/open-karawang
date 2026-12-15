@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Halaman Tidak Ditemukan (404) | Open Karawang"
+  description="Halaman yang Anda cari tidak ditemukan di Open Karawang. Jelajahi katalog dataset dan dokumentasi API."
+  path="/404"
+>
+  <main class="container" id="main" style="max-width: 720px; text-align: center; padding-top: 5rem;">
+    <span class="kicker">Error 404</span>
+    <h1 style="margin: 0 auto 0.85rem;">Halaman tidak ditemukan</h1>
+    <p class="lead" style="margin: 0 auto 1.75rem;">
+      URL yang Anda buka tidak tersedia. Mungkin tautannya salah atau dataset sudah dipindahkan.
+    </p>
+    <div style="display:flex; gap:0.65rem; justify-content:center; flex-wrap:wrap;">
+      <a class="btn btn-primary" href="/datasets">Jelajahi Datasets</a>
+      <a class="btn" href="/docs">Dokumentasi API</a>
+      <a class="btn" href="/">Beranda</a>
+    </div>
+  </main>
+</BaseLayout>

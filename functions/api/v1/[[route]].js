@@ -25,10 +25,71 @@ const DATA_MAP = {
 
 const CORS_HEADERS = {
   'Access-Control-Allow-Origin': '*',
-  'Access-Control-Allow-Methods': 'GET, OPTIONS',
+  'Access-Control-Allow-Methods': 'GET, HEAD, OPTIONS',
   'Access-Control-Allow-Headers': 'Content-Type, Authorization, X-API-Key',
   'Content-Type': 'application/json; charset=utf-8',
 };
+
+const DISTRICT_KEYS = [
+  'district',
+  'kecamatan',
+  'nama_kecamatan',
+  'nama_kecamatan_',
+  'bps_nama_kecamatan',
+  'kemendagri_nama_kecamatan',
+  'name',
+];
+
+const RATE_WINDOW_MS = 60_000;
+const RATE_BUCKETS = new Map();
+
+function checkRateLimit(bucketKey, limit) {
+  const now = Date.now();
+  let bucket = RATE_BUCKETS.get(bucketKey);
+  if (!bucket || now - bucket.start >= RATE_WINDOW_MS) {
+    bucket = { start: now, count: 0 };
+    RATE_BUCKETS.set(bucketKey, bucket);
+  }
+  bucket.count += 1;
+  // Batasi memori isolate jika trafik sangat ramai.
+  if (RATE_BUCKETS.size > 10_000) RATE_BUCKETS.clear();
+  return {
+    allowed: bucket.count <= limit,
+    remaining: Math.max(0, limit - bucket.count),
+    retryAfter: Math.max(1, Math.ceil((bucket.start + RATE_WINDOW_MS - now) / 1000)),
+  };
+}
+
+function districtMatches(item, needle) {
+  if (!item || typeof item !== 'object') return itemMatches(item, needle);
+  let hasKnownField = false;
+  for (const key of DISTRICT_KEYS) {
+    const value = item[key];
+    if (value === undefined || value === null) continue;
+    hasKnownField = true;
+    if (typeof value === 'string' && value.toLowerCase().includes(needle)) return true;
+  }
+  // Jika dataset tidak punya field kecamatan, fallback ke pencarian umum.
+  return hasKnownField ? false : itemMatches(item, needle);
+}
+
+function toCsv(items) {
+  if (!Array.isArray(items) || items.length === 0) return '';
+  const columns = Array.from(
+    new Set(items.flatMap((item) => (item && typeof item === 'object' ? Object.keys(item) : ['value'])))
+  );
+  const escape = (value) => {
+    if (value === null || value === undefined) return '';
+    const str = typeof value === 'object' ? JSON.stringify(value) : String(value);
+    return /[",\n\r]/.test(str) ? `"${str.replace(/"/g, '""')}"` : str;
+  };
+  const rows = items.map((item) =>
+    columns
+      .map((col) => escape(item && typeof item === 'object' ? item[col] : item))
+      .join(',')
+  );
+  return [columns.join(','), ...rows].join('\n');
+}
 
 function jsonResponse(data, status = 200, isPrivate = false) {
   return new Response(JSON.stringify(data), {
@@ -136,8 +197,29 @@ export async function onRequest(context) {
     return new Response(null, { status: 204, headers: CORS_HEADERS });
   }
 
-  if (request.method !== 'GET') {
+  if (request.method !== 'GET' && request.method !== 'HEAD') {
     return jsonResponse({ error: 'Method not allowed' }, 405, isAuthRequired);
+  }
+
+  const rateLimit = Number.parseInt(env.RATE_LIMIT_PER_MINUTE || '120', 10);
+  if (Number.isFinite(rateLimit) && rateLimit > 0) {
+    const clientKey = request.headers.get('CF-Connecting-IP') || request.headers.get('X-Forwarded-For') || 'unknown';
+    const gate = checkRateLimit(clientKey, rateLimit);
+    if (!gate.allowed) {
+      return new Response(
+        JSON.stringify({ error: 'Terlalu banyak permintaan. Coba lagi nanti.' }),
+        {
+          status: 429,
+          headers: {
+            ...CORS_HEADERS,
+            'Cache-Control': 'no-store',
+            'Retry-After': String(gate.retryAfter),
+            'X-RateLimit-Limit': String(rateLimit),
+            'X-RateLimit-Remaining': '0',
+          },
+        }
+      );
+    }
   }
 
   const auth = await verifyApiKey(request, env, waitUntil);
@@ -147,6 +229,7 @@ export async function onRequest(context) {
 
   const routeParts = params.route || [];
   const resource = routeParts[0];
+  const url = new URL(request.url);
 
   if (!resource) {
     return jsonResponse(
@@ -162,12 +245,37 @@ export async function onRequest(context) {
     );
   }
 
+  if (resource === 'meta') {
+    return jsonResponse(
+      {
+        status: 'ok',
+        resource: 'meta',
+        version: 'v1',
+        auth_required: isAuthRequired,
+        count: Object.keys(DATA_MAP).length,
+        data: {
+          base_url: `${url.origin}/api/v1`,
+          endpoints: Object.fromEntries(
+            Object.keys(DATA_MAP).map((key) => [key, `/api/v1/${key}`])
+          ),
+          parameters: {
+            q: 'Pencarian teks bebas di seluruh field',
+            district: 'Filter nama/kode kecamatan',
+            limit: 'Batasi jumlah baris (maks 5000)',
+            format: 'Set ke "csv" untuk unduhan CSV',
+          },
+        },
+      },
+      200,
+      isAuthRequired
+    );
+  }
+
   const dataPath = DATA_MAP[resource];
   if (!dataPath) {
     return jsonResponse({ error: `Endpoint '/api/v1/${resource}' tidak ditemukan.` }, 404, isAuthRequired);
   }
 
-  const url = new URL(request.url);
   const assetUrl = new URL(dataPath, url.origin);
   const assetRes = await env.ASSETS.fetch(assetUrl);
 
@@ -175,28 +283,64 @@ export async function onRequest(context) {
     return jsonResponse({ error: 'Dataset tidak tersedia.' }, 502, isAuthRequired);
   }
 
-  let payload = await assetRes.json();
+  let payload;
+  try {
+    payload = await assetRes.json();
+  } catch {
+    return jsonResponse({ error: 'Dataset tidak dapat dibaca.' }, 502, isAuthRequired);
+  }
+
   const q = (url.searchParams.get('q') || '').trim().toLowerCase();
   const district = (url.searchParams.get('district') || '').trim().toLowerCase();
   const parsedLimit = Number.parseInt(url.searchParams.get('limit') || '0', 10);
   const limitParam = Number.isFinite(parsedLimit) && parsedLimit > 0 ? Math.min(parsedLimit, 5000) : 0;
 
+  // Sebagian dataset dibungkus objek ({ source, count, data/schools/indicators: [...] }).
+  // Deteksi koleksi di dalamnya agar filter, limit, dan count tetap bekerja.
+  let collectionKey = null;
+  let collection = null;
   if (Array.isArray(payload)) {
+    collection = payload;
+  } else if (payload && typeof payload === 'object') {
+    for (const key of ['data', 'schools', 'indicators']) {
+      if (Array.isArray(payload[key])) {
+        collectionKey = key;
+        collection = payload[key];
+        break;
+      }
+    }
+  }
+
+  if (collection) {
     if (district || q) {
-      payload = payload.filter(
-        (item) => (!district || itemMatches(item, district)) && (!q || itemMatches(item, q))
+      collection = collection.filter(
+        (item) => (!district || districtMatches(item, district)) && (!q || itemMatches(item, q))
       );
     }
     if (limitParam > 0) {
-      payload = payload.slice(0, limitParam);
+      collection = collection.slice(0, limitParam);
     }
+    payload = collectionKey ? { ...payload, count: collection.length, [collectionKey]: collection } : collection;
+  }
+
+  const wantsCsv = (url.searchParams.get('format') || '').toLowerCase() === 'csv';
+  if (wantsCsv && collection) {
+    return new Response(toCsv(collection), {
+      status: 200,
+      headers: {
+        ...CORS_HEADERS,
+        'Content-Type': 'text/csv; charset=utf-8',
+        'Content-Disposition': `attachment; filename="open-karawang-${resource}.csv"`,
+        'Cache-Control': 'public, max-age=300',
+      },
+    });
   }
 
   return jsonResponse(
     {
       status: 'ok',
       resource,
-      count: Array.isArray(payload) ? payload.length : undefined,
+      count: collection ? collection.length : undefined,
       data: payload,
     },
     200,

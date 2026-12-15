@@ -325,6 +325,19 @@ export function inspectDatasetFile(rawPath: string): DatasetInspection {
     }
 
     if (parsed && typeof parsed === 'object') {
+      // Dataset berbungkus: { source, count, data/schools/indicators: [...] }
+      const collectionEntry = Object.entries(parsed).find(([, value]) => Array.isArray(value));
+      if (collectionEntry) {
+        const items = collectionEntry[1] as unknown[];
+        const sampleRows = items.slice(0, 6).map((item) =>
+          typeof item === 'object' && item !== null ? (item as Record<string, unknown>) : { value: item }
+        );
+        const columns = Array.from(
+          new Set(sampleRows.flatMap((row) => Object.keys(row)))
+        ).slice(0, 6);
+        return { recordCount: items.length, columns, sampleRows, fileSizeKb };
+      }
+
       const entries = Object.entries(parsed).slice(0, 6);
       const sampleRows = entries.map(([key, value]) => ({
         key,
@@ -343,3 +356,8 @@ export function inspectDatasetFile(rawPath: string): DatasetInspection {
 
   return { recordCount: 0, columns: [], sampleRows: [], fileSizeKb: 0 };
 }
+
+/** Jumlah entri aktual per dataset, dihitung sekali saat build. */
+export const DATASET_COUNTS: Record<string, number> = Object.fromEntries(
+  DATASETS.map((d) => [d.slug, inspectDatasetFile(d.raw).recordCount])
+);

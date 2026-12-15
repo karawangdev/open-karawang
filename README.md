@@ -44,11 +44,11 @@ cd open-karawang
 # Validasi seluruh skema dataset
 npm run validate
 
-# Jalankan portal web & peta interaktif lokal
+# Jalankan portal web lokal
 npm run dev
 ```
 
-Buka `http://localhost:3000/web/` di browser untuk melihat peta interaktif dan Data Explorer.
+Buka `http://localhost:4321/` di browser untuk melihat katalog dataset dan Data Explorer.
 
 ---
 
@@ -56,11 +56,12 @@ Buka `http://localhost:3000/web/` di browser untuk melihat peta interaktif dan D
 
 ```text
 open-karawang/
-├── api/        # Cloudflare Workers + Hono REST API
+├── api/        # Slot endpoint (REST API ada di functions/api/v1)
 ├── data/       # Dataset terkurasi (JSON, CSV, GeoJSON)
 ├── docs/       # Blueprint arsitektur, PRD, skema, dan roadmap
+├── functions/  # Cloudflare Pages Functions (REST API + middleware)
 ├── scripts/    # Skrip validasi skema & simplifikasi GeoJSON
-└── web/        # Portal visualisasi peta & Data Explorer
+└── src/        # Portal Astro (halaman, layout, katalog dataset)
 ```
 
 ---

@@ -1,7 +1,18 @@
 import type { APIRoute } from 'astro';
+import { statSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { DATASETS, SITE_ORIGIN } from '../data/catalog';
 
 export const prerender = true;
+
+function lastmodFor(rawPath: string, fallback: string): string {
+  try {
+    const abs = resolve(process.cwd(), rawPath.replace(/^\//, ''));
+    return new Date(statSync(abs).mtime).toISOString().slice(0, 10);
+  } catch {
+    return fallback;
+  }
+}
 
 export const GET: APIRoute = () => {
   const today = new Date().toISOString().slice(0, 10);
@@ -9,8 +20,11 @@ export const GET: APIRoute = () => {
   const staticPages = [
     { path: '/', priority: '1.0', freq: 'weekly', withImage: true },
     { path: '/datasets', priority: '0.9', freq: 'weekly', withImage: false },
+    { path: '/peta', priority: '0.8', freq: 'monthly', withImage: false },
+    { path: '/cari', priority: '0.8', freq: 'monthly', withImage: false },
     { path: '/docs', priority: '0.8', freq: 'monthly', withImage: false },
     { path: '/progress', priority: '0.7', freq: 'weekly', withImage: false },
+    { path: '/openapi.json', priority: '0.3', freq: 'monthly', withImage: false },
   ];
 
   const staticEntries = staticPages
@@ -35,7 +49,7 @@ export const GET: APIRoute = () => {
   const datasetEntries = DATASETS.map(
     (d) => `  <url>
     <loc>${SITE_ORIGIN}/datasets/${d.slug}</loc>
-    <lastmod>${today}</lastmod>
+    <lastmod>${lastmodFor(d.raw, today)}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>`

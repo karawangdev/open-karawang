@@ -31,13 +31,13 @@ const catalogSchema = {
 
 <BaseLayout
   title={`Katalog ${DATASETS.length} Dataset Karawang (JSON & GeoJSON) | Open Karawang`}
-  description="Jelajahi 22 dataset terbuka Kabupaten Karawang dalam format JSON, GeoJSON & REST API: 30 kecamatan, 309 desa, kawasan industri, sekolah, RS, UMKM, dan wisata."
+  description={`Jelajahi ${DATASETS.length} dataset terbuka Kabupaten Karawang dalam format JSON, GeoJSON & REST API: 30 kecamatan, 309 desa, kawasan industri, sekolah, RS, UMKM, dan wisata.`}
   path="/datasets"
   activeNav="datasets"
   breadcrumbs={[{ name: 'Datasets' }]}
   structuredData={catalogSchema}
 >
-  <main class="container">
+  <main class="container" id="main">
     <span class="kicker">Open Data Catalog</span>
     <h1>Katalog {DATASETS.length} Dataset Karawang</h1>
     <p class="lead">

@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { DATASETS, SITE_ORIGIN } from '../data/catalog';
+import { DATASETS, DATASET_COUNTS, SITE_ORIGIN } from '../data/catalog';
 
 const featuredSlugs = [
   'districts',
@@ -17,7 +17,7 @@ const featuredDatasets = DATASETS.filter((d) => featuredSlugs.includes(d.slug));
 const faqItems = [
   {
     q: 'Apa itu Open Karawang dan data apa saja yang tersedia?',
-    a: 'Open Karawang adalah portal data terbuka resmi dari komunitas IT KarawangDev. Tersedia 22 dataset JSON & GeoJSON (EPSG:4326) meliputi 30 kecamatan, 309 desa/kelurahan, 12 kawasan industri, statistik BPS, 475 sekolah, 26 rumah sakit, infrastruktur jalan/jembatan, UMKM, kebencanaan, dan pariwisata Karawang.',
+    a: `Open Karawang adalah portal data terbuka resmi dari komunitas IT KarawangDev. Tersedia ${DATASETS.length} dataset JSON & GeoJSON (EPSG:4326) meliputi 30 kecamatan, 309 desa/kelurahan, 12 kawasan industri, statistik BPS, ${DATASET_COUNTS['schools-directory']} sekolah, ${DATASET_COUNTS.hospitals} rumah sakit, infrastruktur jalan/jembatan, UMKM, kebencanaan, dan pariwisata Karawang.`,
   },
   {
     q: 'Apakah data kecamatan dan GeoJSON peta Karawang gratis dipakai?',
@@ -52,7 +52,7 @@ const homeSchemas = [
     '@type': 'DataCatalog',
     name: 'Open Karawang Open Data Catalog',
     description:
-      'Katalog 22 dataset terbuka Kabupaten Karawang meliputi administrasi (30 kecamatan, 309 desa, GeoJSON EPSG:4326), kawasan industri, statistik BPS, pendidikan, kesehatan, infrastruktur, kebencanaan, dan pariwisata.',
+      `Katalog ${DATASETS.length} dataset terbuka Kabupaten Karawang meliputi administrasi (30 kecamatan, 309 desa, GeoJSON EPSG:4326), kawasan industri, statistik BPS, pendidikan, kesehatan, infrastruktur, kebencanaan, dan pariwisata.`,
     url: `${SITE_ORIGIN}/datasets`,
     license: 'https://opensource.org/licenses/MIT',
     spatialCoverage: {
@@ -96,12 +96,13 @@ const homeSchemas = [
       </p>
       <div class="cta-row">
         <a class="btn btn-primary" href="/datasets">Jelajahi {DATASETS.length} Datasets</a>
+        <a class="btn" href="/peta">Peta Interaktif</a>
         <a class="btn" href="/docs">Dokumentasi API</a>
       </div>
     </div>
   </section>
 
-  <main class="container">
+  <main class="container" id="main">
     <div class="grid-3">
       <section class="card">
         <h2>Tujuan</h2>

@@ -1,0 +1,204 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const searchSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: 'Pencarian Data Karawang',
+  description:
+    'Cari desa, sekolah, rumah sakit, kawasan industri, dan destinasi wisata di Kabupaten Karawang dari seluruh dataset Open Karawang.',
+  url: 'https://open.karawangdev.com/cari',
+  isPartOf: { '@type': 'WebSite', name: 'Open Karawang', url: 'https://open.karawangdev.com/' },
+};
+---
+
+<BaseLayout
+  title="Pencarian Data Karawang — Desa, Sekolah, RS & Kawasan Industri | Open Karawang"
+  description="Cari lintas dataset Kabupaten Karawang: 309 desa, 475 sekolah, rumah sakit, kawasan industri, dan destinasi wisata dalam satu kotak pencarian."
+  path="/cari"
+  activeNav="cari"
+  breadcrumbs={[{ name: 'Cari' }]}
+  structuredData={searchSchema}
+>
+  <main class="container" id="main" style="max-width: 920px;">
+    <span class="kicker">Pencarian Lintas Dataset</span>
+    <h1>Cari Data Karawang</h1>
+    <p class="lead">
+      Satu kotak untuk mencari desa/kelurahan, sekolah, rumah sakit, kawasan industri, dan destinasi wisata dari seluruh dataset.
+    </p>
+
+    <div class="search-card card">
+      <label class="sr-label" for="search-input">Kata kunci</label>
+      <input
+        id="search-input"
+        type="search"
+        placeholder="Contoh: Cikampek, SD, rumah sakit, KIIC…"
+        autocomplete="off"
+        spellcheck="false"
+      />
+      <div class="chips" id="chips" role="group" aria-label="Filter kategori"></div>
+    </div>
+
+    <p class="meta mono" id="meta" aria-live="polite">Memuat indeks…</p>
+    <div id="results" class="results"></div>
+    <p class="hint" id="empty" hidden>
+      Tidak ada hasil. Coba kata kunci lain atau lihat <a href="/datasets">katalog dataset</a>.
+    </p>
+  </main>
+
+  <style>
+    .search-card { display: flex; flex-direction: column; gap: 0.9rem; padding: 1rem; }
+    .sr-label { position: absolute; left: -9999px; }
+    #search-input {
+      width: 100%;
+      font: inherit;
+      font-size: 1rem;
+      padding: 0.8rem 1rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #09090b;
+      color: var(--text);
+      outline: none;
+    }
+    #search-input:focus { border-color: var(--emerald); box-shadow: 0 0 0 3px var(--emerald-soft); }
+    .chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .chip {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      padding: 0.32rem 0.7rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .chip:hover, .chip.active { border-color: var(--emerald); color: var(--emerald-bright); background: var(--emerald-soft); }
+    .meta { font-size: 0.8rem; color: var(--muted); margin: 1.1rem 0 0.65rem; }
+    .results { display: flex; flex-direction: column; gap: 0.5rem; }
+    .result {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.75rem 0.9rem;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+      text-decoration: none;
+      color: inherit;
+    }
+    .result:hover { border-color: var(--border-hover); }
+    .result .label { font-weight: 600; font-size: 0.94rem; color: var(--text); }
+    .result .sub { display: block; font-size: 0.8rem; color: var(--muted); margin-top: 0.1rem; }
+    .result .tag { font-family: 'JetBrains Mono', monospace; font-size: 0.66rem; color: var(--emerald-bright); white-space: nowrap; }
+    .hint { color: var(--muted); font-size: 0.86rem; margin-top: 1rem; }
+    .hint a { color: var(--emerald-bright); }
+    @media (max-width: 620px) { .result { flex-direction: column; gap: 0.35rem; } }
+  </style>
+
+  <script>
+    interface Entry {
+      slug: string;
+      cat: string;
+      dataset: string;
+      label: string;
+      sub: string;
+      url: string;
+    }
+
+    const input = document.getElementById('search-input') as HTMLInputElement;
+    const chips = document.getElementById('chips') as HTMLDivElement;
+    const meta = document.getElementById('meta') as HTMLParagraphElement;
+    const results = document.getElementById('results') as HTMLDivElement;
+    const empty = document.getElementById('empty') as HTMLParagraphElement;
+
+    let entries: Entry[] = [];
+    let category = 'Semua';
+
+    const params = new URLSearchParams(location.search);
+    if (params.get('q')) input.value = params.get('q') as string;
+
+    function normalize(value: string) {
+      return value.toLowerCase();
+    }
+
+    function matches(entry: Entry, needle: string) {
+      if (category !== 'Semua' && entry.cat !== category) return false;
+      if (!needle) return true;
+      return normalize(`${entry.label} ${entry.sub} ${entry.dataset}`).includes(needle);
+    }
+
+    function render() {
+      const needle = normalize(input.value.trim());
+      const filtered = entries.filter((entry) => matches(entry, needle));
+      const shown = filtered.slice(0, 60);
+
+      results.replaceChildren();
+      for (const entry of shown) {
+        const link = document.createElement('a');
+        link.className = 'result';
+        link.href = entry.url;
+
+        const left = document.createElement('div');
+        const label = document.createElement('span');
+        label.className = 'label';
+        label.textContent = entry.label;
+        const sub = document.createElement('span');
+        sub.className = 'sub';
+        sub.textContent = entry.sub;
+        left.append(label, sub);
+
+        const tag = document.createElement('span');
+        tag.className = 'tag';
+        tag.textContent = entry.dataset;
+
+        link.append(left, tag);
+        results.append(link);
+      }
+
+      empty.hidden = filtered.length > 0;
+      meta.textContent = `${filtered.length.toLocaleString('id-ID')} hasil${
+        filtered.length > shown.length ? ` (menampilkan ${shown.length} teratas)` : ''
+      } · ${entries.length.toLocaleString('id-ID')} entri terindeks`;
+    }
+
+    function buildChips() {
+      const cats = ['Semua', ...Array.from(new Set(entries.map((entry) => entry.cat)))];
+      chips.replaceChildren();
+      for (const cat of cats) {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = `chip${cat === category ? ' active' : ''}`;
+        button.textContent = cat;
+        button.addEventListener('click', () => {
+          category = cat;
+          chips.querySelectorAll('.chip').forEach((chip) => chip.classList.remove('active'));
+          button.classList.add('active');
+          render();
+        });
+        chips.append(button);
+      }
+    }
+
+    let timer: number | undefined;
+    input.addEventListener('input', () => {
+      window.clearTimeout(timer);
+      timer = window.setTimeout(render, 120);
+    });
+
+    fetch('/search-index.json')
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
+      })
+      .then((data) => {
+        entries = data.entries || [];
+        buildChips();
+        render();
+      })
+      .catch(() => {
+        meta.textContent = 'Indeks pencarian tidak dapat dimuat.';
+        empty.hidden = false;
+      });
+  </script>
+</BaseLayout>

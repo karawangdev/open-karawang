@@ -13,8 +13,11 @@ export const GET: APIRoute = () => {
 > Portal data terbuka dan Civic REST API resmi dari komunitas IT KarawangDev untuk Kabupaten Karawang, Jawa Barat, Indonesia.
 
 - Website: ${SITE_ORIGIN}/
+- Peta Interaktif: ${SITE_ORIGIN}/peta
+- Pencarian Lintas Dataset: ${SITE_ORIGIN}/cari
 - Katalog Dataset: ${SITE_ORIGIN}/datasets
 - Dokumentasi API: ${SITE_ORIGIN}/docs
+- Spesifikasi OpenAPI: ${SITE_ORIGIN}/openapi.json
 - Progress Cakupan: ${SITE_ORIGIN}/progress
 - Sitemap: ${SITE_ORIGIN}/sitemap.xml
 - GitHub Repository: https://github.com/karawangdev/open-karawang (MIT License)

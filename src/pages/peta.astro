@@ -1,0 +1,197 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const mapSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: 'Peta Interaktif Karawang',
+  description:
+    'Peta interaktif batas wilayah, kawasan industri, dan sebaran sekolah di Kabupaten Karawang.',
+  url: 'https://open.karawangdev.com/peta',
+  isPartOf: { '@type': 'WebSite', name: 'Open Karawang', url: 'https://open.karawangdev.com/' },
+};
+---
+
+<BaseLayout
+  title="Peta Interaktif Karawang — Batas, Kawasan Industri & Sekolah | Open Karawang"
+  description="Peta interaktif Kabupaten Karawang: batas kabupaten dan 30 kecamatan, 12 kawasan industri, serta sebaran sekolah. Data GeoJSON EPSG:4326 siap pakai."
+  path="/peta"
+  activeNav="peta"
+  breadcrumbs={[{ name: 'Peta' }]}
+  structuredData={mapSchema}
+>
+  <main class="container map-page" id="main">
+    <span class="kicker">Peta Interaktif</span>
+    <h1>Peta Kabupaten Karawang</h1>
+    <p class="lead">
+      Jelajahi batas wilayah, kawasan industri, dan sebaran sekolah. Semua layer dimuat langsung dari dataset publik Open Karawang.
+    </p>
+
+    <div class="map-shell">
+      <aside class="map-panel" aria-label="Kontrol layer peta">
+        <h2>Layer</h2>
+        <label class="layer"><input type="checkbox" data-layer="boundary" checked /> Batas Kabupaten</label>
+        <label class="layer"><input type="checkbox" data-layer="districts" checked /> 30 Kecamatan</label>
+        <label class="layer"><input type="checkbox" data-layer="estates" checked /> Kawasan Industri</label>
+        <label class="layer"><input type="checkbox" data-layer="schools" /> Sebaran Sekolah</label>
+        <div class="legend">
+          <p><span class="dot district"></span> Kecamatan</p>
+          <p><span class="dot estate"></span> Kawasan industri</p>
+          <p><span class="dot school"></span> Sekolah</p>
+        </div>
+        <p class="map-hint">Klik poligon atau marker untuk melihat detail.</p>
+      </aside>
+      <div id="map" role="application" aria-label="Peta interaktif Kabupaten Karawang"></div>
+    </div>
+  </main>
+
+  <style>
+    .map-page { max-width: 1180px; }
+    .map-shell {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 1rem;
+      margin-top: 1.5rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.85rem;
+    }
+    .map-panel { padding: 0.5rem; }
+    .map-panel h2 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 0.6rem; }
+    .layer { display: flex; align-items: center; gap: 0.5rem; font-size: 0.88rem; padding: 0.3rem 0; cursor: pointer; }
+    .layer input { accent-color: var(--emerald); width: 15px; height: 15px; }
+    .legend { border-top: 1px solid var(--border); margin-top: 0.85rem; padding-top: 0.75rem; font-size: 0.8rem; color: var(--muted); display: flex; flex-direction: column; gap: 0.3rem; }
+    .legend p { display: flex; align-items: center; gap: 0.45rem; }
+    .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+    .dot.district { background: rgba(16,185,129,0.5); border: 1px solid #10b981; }
+    .dot.estate { background: #2563eb; }
+    .dot.school { background: #f59e0b; }
+    .map-hint { font-size: 0.75rem; color: var(--subtle); margin-top: 0.9rem; }
+    #map { width: 100%; height: 600px; border-radius: 10px; background: #0b0b0e; z-index: 0; }
+    .leaflet-popup-content-wrapper, .leaflet-popup-tip { background: #18181b; color: #f4f4f5; }
+    .leaflet-popup-content { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 0.85rem; }
+    @media (max-width: 820px) {
+      .map-shell { grid-template-columns: 1fr; }
+      #map { height: 68vh; }
+    }
+  </style>
+
+  <script>
+    import L from 'leaflet';
+    import 'leaflet/dist/leaflet.css';
+
+    const map = L.map('map', { zoomControl: true, scrollWheelZoom: true }).setView([-6.3, 107.3], 10);
+
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; OpenStreetMap contributors',
+      maxZoom: 18,
+    }).addTo(map);
+
+    const layers: Record<string, L.Layer> = {};
+    let boundaryBounded = false;
+
+    async function loadJson(path: string) {
+      const res = await fetch(path);
+      if (!res.ok) throw new Error(`Gagal memuat ${path}`);
+      return res.json();
+    }
+
+    function popup(title: string, lines: string[]) {
+      return `<strong>${title}</strong><br>${lines.filter(Boolean).join('<br>')}`;
+    }
+
+    async function buildBoundary() {
+      const geo = await loadJson('/data/administrative/geojson/karawang.geojson');
+      return L.geoJSON(geo, {
+        style: { color: '#10b981', weight: 2.5, fillColor: '#10b981', fillOpacity: 0.06 },
+      });
+    }
+
+    async function buildDistricts() {
+      const geo = await loadJson('/data/administrative/geojson/karawang-districts.geojson');
+      return L.geoJSON(geo, {
+        style: { color: 'rgba(16,185,129,0.6)', weight: 1, fillColor: '#10b981', fillOpacity: 0.12 },
+        onEachFeature: (feature, layer) => {
+          const p = feature.properties || {};
+          const name = p.NAMOBJ || p.KDCBPS || 'Kecamatan';
+          layer.bindPopup(popup(name, [`Kode BPS: ${p.KDBBPS || '-'}`]));
+          layer.on('mouseover', () => (layer as L.Path).setStyle({ fillOpacity: 0.28 }));
+          layer.on('mouseout', () => (layer as L.Path).setStyle({ fillOpacity: 0.12 }));
+        },
+      });
+    }
+
+    async function buildEstates() {
+      const data = await loadJson('/data/industrial/estates.json');
+      const group = L.layerGroup();
+      for (const e of data) {
+        if (typeof e.lat !== 'number' || typeof e.lng !== 'number') continue;
+        L.circleMarker([e.lat, e.lng], {
+          radius: 6,
+          color: '#2563eb',
+          fillColor: '#2563eb',
+          fillOpacity: 0.85,
+          weight: 1.5,
+        })
+          .bindPopup(popup(e.name, [e.developer, e.district, e.area_ha ? `${e.area_ha} ha` : '']))
+          .addTo(group);
+      }
+      return group;
+    }
+
+    async function buildSchools() {
+      const data = await loadJson('/data/education/schools-directory.json');
+      const group = L.layerGroup();
+      for (const s of data.schools || []) {
+        if (typeof s.lat !== 'number' || typeof s.lng !== 'number') continue;
+        L.circleMarker([s.lat, s.lng], {
+          radius: 3.5,
+          color: '#f59e0b',
+          fillColor: '#f59e0b',
+          fillOpacity: 0.8,
+          weight: 0.8,
+        })
+          .bindPopup(popup(s.name, [s.level, s.status, s.district]))
+          .addTo(group);
+      }
+      return group;
+    }
+
+    const builders: Record<string, () => Promise<L.Layer>> = {
+      boundary: buildBoundary,
+      districts: buildDistricts,
+      estates: buildEstates,
+      schools: buildSchools,
+    };
+
+    async function setLayer(name: string, enabled: boolean) {
+      if (enabled) {
+        if (!layers[name]) {
+          try {
+            layers[name] = await builders[name]();
+          } catch (err) {
+            console.error(err);
+            return;
+          }
+        }
+        layers[name].addTo(map);
+        if (name === 'boundary' && !boundaryBounded) {
+          const bounds = (layers.boundary as L.GeoJSON).getBounds();
+          if (bounds.isValid()) {
+            map.fitBounds(bounds, { padding: [20, 20] });
+            boundaryBounded = true;
+          }
+        }
+      } else if (layers[name]) {
+        map.removeLayer(layers[name]);
+      }
+    }
+
+    document.querySelectorAll<HTMLInputElement>('input[data-layer]').forEach((input) => {
+      const name = input.getAttribute('data-layer') as string;
+      if (input.checked) void setLayer(name, true);
+      input.addEventListener('change', () => void setLayer(name, input.checked));
+    });
+  </script>
+</BaseLayout>

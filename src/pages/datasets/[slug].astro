@@ -72,7 +72,7 @@ function formatCell(val: unknown): string {
   ]}
   structuredData={datasetSchema}
 >
-  <main class="container">
+  <main class="container" id="main">
     <div class="crumb mono">
       <a href="/">Open Karawang</a> / <a href="/datasets">Datasets</a> / <span>{dataset.slug}</span>
     </div>
@@ -107,7 +107,7 @@ function formatCell(val: unknown): string {
         <div class="card">
           <p class="label mono">REST API ENDPOINT</p>
           <p class="mono code-line">GET {SITE_ORIGIN}{dataset.api}</p>
-          <p class="hint">Mendukung parameter <span class="mono">?q=</span>, <span class="mono">?district=</span>, dan <span class="mono">?limit=</span>.</p>
+          <p class="hint">Mendukung parameter <span class="mono">?q=</span>, <span class="mono">?district=</span>, <span class="mono">?limit=</span>, dan <span class="mono">?format=csv</span>.</p>
         </div>
         <div class="card">
           <p class="label mono">SUMBER &amp; LISENSI</p>

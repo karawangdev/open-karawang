@@ -13,9 +13,12 @@ User-agent: cohere-ai
 User-agent: Diffbot
 User-agent: meta-externalagent
 Allow: /
+Allow: /peta
+Allow: /cari
 Allow: /datasets
 Allow: /docs
 Allow: /progress
+Allow: /openapi.json
 Allow: /data/
 Allow: /api/v1/
 Allow: /llms.txt

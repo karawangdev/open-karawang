@@ -6,8 +6,7 @@ const docsSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebAPI',
   name: 'Open Karawang Civic REST API v1',
-  description:
-    'REST API publik gratis untuk mengakses 22 dataset administratif, GeoJSON, kawasan industri, ekonomi, sekolah, kesehatan, kebencanaan, dan pariwisata Kabupaten Karawang.',
+  description: `REST API publik gratis untuk mengakses ${DATASETS.length} dataset administratif, GeoJSON, kawasan industri, ekonomi, sekolah, kesehatan, kebencanaan, dan pariwisata Kabupaten Karawang.`,
   documentation: `${SITE_ORIGIN}/docs`,
   provider: { '@type': 'Organization', name: 'KarawangDev', url: 'https://karawangdev.com/' },
 };
@@ -21,7 +20,7 @@ const docsSchema = {
   breadcrumbs={[{ name: 'API Docs' }]}
   structuredData={docsSchema}
 >
-  <main class="container" style="max-width: 980px;">
+  <main class="container" id="main" style="max-width: 980px;">
     <span class="kicker">REST API v1</span>
     <h1>Dokumentasi Open Karawang API</h1>
     <p class="lead">
@@ -33,9 +32,66 @@ const docsSchema = {
       <pre style="margin-top:0.7rem;"><code>{`curl "${SITE_ORIGIN}/api/v1/districts?q=telukjambe&limit=5" \\
   -H "X-API-Key: karawangdev_your_key"`}</code></pre>
       <p class="hint">
-        Gunakan API Key scope <span class="mono">open-karawang:read</span> dari <a href="https://karawangdev.com/profile" style="color:var(--emerald-bright);text-decoration:none;">karawangdev.com/profile</a> lewat header <span class="mono">X-API-Key</span> atau <span class="mono">Authorization: Bearer</span>.
+        Gunakan API Key scope <span class="mono">open-karawang:read</span> dari <a href="https://karawangdev.com/profile" style="color:var(--emerald-bright);text-decoration:none;">karawangdev.com/profile</a> lewat header <span class="mono">X-API-Key</span> atau <span class="mono">Authorization: Bearer</span>. Spesifikasi mesin tersedia di <a href="/openapi.json" style="color:var(--emerald-bright);text-decoration:none;">/openapi.json</a>.
       </p>
     </div>
+
+    <div class="card playground" style="margin-bottom: 1.5rem;">
+      <strong>API Playground</strong>
+      <p class="hint" style="margin-top: 0.35rem;">
+        Uji endpoint langsung dari browser. Isi API key bila server mewajibkannya.
+      </p>
+      <form id="pg-form" class="pg-form">
+        <label>
+          <span>Endpoint</span>
+          <select id="pg-endpoint">
+            {DATASETS.map((d) => (<option value={d.api}>{d.api}</option>))}
+          </select>
+        </label>
+        <label>
+          <span>q</span>
+          <input id="pg-q" type="text" placeholder="cikampek" />
+        </label>
+        <label>
+          <span>district</span>
+          <input id="pg-district" type="text" placeholder="Klari" />
+        </label>
+        <label>
+          <span>limit</span>
+          <input id="pg-limit" type="number" min="1" max="5000" placeholder="5" />
+        </label>
+        <label class="pg-key">
+          <span>X-API-Key</span>
+          <input id="pg-key" type="password" placeholder="opsional" autocomplete="off" />
+        </label>
+        <button class="btn btn-primary" type="submit">Kirim Request</button>
+      </form>
+      <p id="pg-status" class="hint" style="margin-top: 0.75rem;" aria-live="polite"></p>
+      <pre id="pg-output" style="margin-top: 0.6rem;"><code>// hasil request tampil di sini</code></pre>
+    </div>
+
+    <h2>Parameter Query</h2>
+    <div class="card table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Parameter</th>
+            <th>Fungsi</th>
+            <th>Contoh</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="mono">q</td><td>Pencarian teks di seluruh field</td><td class="mono">?q=klari</td></tr>
+          <tr><td class="mono">district</td><td>Filter nama/kode kecamatan</td><td class="mono">?district=Pagadungan</td></tr>
+          <tr><td class="mono">limit</td><td>Batasi jumlah baris (maks 5000)</td><td class="mono">?limit=50</td></tr>
+          <tr><td class="mono">format</td><td>Unduh sebagai CSV</td><td class="mono">?format=csv</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="hint">
+      Status endpoint tersedia di <span class="mono">/api/v1/meta</span>. Permintaan dibatasi ±120/menit per IP (dapat diatur lewat env
+      <span class="mono">RATE_LIMIT_PER_MINUTE</span>); respons 429 menyertakan header <span class="mono">Retry-After</span>.
+    </p>
 
     <h2>Daftar Lengkap {DATASETS.length} Endpoint</h2>
     <div class="card table-wrap">
@@ -71,5 +127,65 @@ const docsSchema = {
     th { color: var(--muted); font-weight: 600; }
     .ep-link, .detail-link { color: var(--emerald-bright); text-decoration: none; font-size: 0.82rem; }
     .ep-link:hover, .detail-link:hover { text-decoration: underline; }
+    .pg-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.7rem; margin-top: 1rem; align-items: end; }
+    .pg-form label { display: flex; flex-direction: column; gap: 0.3rem; font-size: 0.78rem; color: var(--muted); }
+    .pg-form input, .pg-form select {
+      font: inherit;
+      font-size: 0.85rem;
+      padding: 0.5rem 0.65rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #09090b;
+      color: var(--text);
+      width: 100%;
+    }
+    .pg-form input:focus, .pg-form select:focus { outline: none; border-color: var(--emerald); box-shadow: 0 0 0 3px var(--emerald-soft); }
+    .pg-form button { grid-column: 1 / -1; justify-self: start; }
+    #pg-output { max-height: 420px; overflow: auto; }
+    @media (max-width: 620px) { .pg-form { grid-template-columns: 1fr; } }
   </style>
+
+  <script>
+    const form = document.getElementById('pg-form') as HTMLFormElement | null;
+    const endpoint = document.getElementById('pg-endpoint') as HTMLSelectElement | null;
+    const qInput = document.getElementById('pg-q') as HTMLInputElement | null;
+    const districtInput = document.getElementById('pg-district') as HTMLInputElement | null;
+    const limitInput = document.getElementById('pg-limit') as HTMLInputElement | null;
+    const keyInput = document.getElementById('pg-key') as HTMLInputElement | null;
+    const statusEl = document.getElementById('pg-status') as HTMLParagraphElement | null;
+    const output = document.getElementById('pg-output') as HTMLPreElement | null;
+
+    form?.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      if (!endpoint || !output || !statusEl) return;
+
+      const url = new URL(endpoint.value, location.origin);
+      if (qInput?.value.trim()) url.searchParams.set('q', qInput.value.trim());
+      if (districtInput?.value.trim()) url.searchParams.set('district', districtInput.value.trim());
+      if (limitInput?.value) url.searchParams.set('limit', limitInput.value);
+
+      const headers: Record<string, string> = {};
+      if (keyInput?.value.trim()) headers['X-API-Key'] = keyInput.value.trim();
+
+      statusEl.textContent = 'Mengirim request…';
+      output.textContent = '';
+
+      const started = performance.now();
+      try {
+        const res = await fetch(url.toString(), { headers });
+        const elapsed = Math.round(performance.now() - started);
+        const text = await res.text();
+        let body = text;
+        try {
+          body = JSON.stringify(JSON.parse(text), null, 2);
+        } catch {
+          // biarkan teks apa adanya (mis. CSV)
+        }
+        statusEl.textContent = `HTTP ${res.status} · ${elapsed} ms · ${url.pathname}${url.search}`;
+        output.textContent = body;
+      } catch (error) {
+        statusEl.textContent = `Gagal: ${(error as Error).message}. Saat dev lokal, API Functions hanya aktif lewat "npm run preview" (wrangler).`;
+      }
+    });
+  </script>
 </BaseLayout>

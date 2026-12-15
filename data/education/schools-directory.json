@@ -54,8 +54,8 @@
       "address": "Dusun Subad",
       "village": "KOSAMBIBATU",
       "district": "Cilebar",
-      "lat": -5.443757,
-      "lng": 114.421127
+      "lat": null,
+      "lng": null
     },
     {
       "npsn": "69846961",
@@ -120,8 +120,8 @@
       "address": "PERUM BMI 2 BLOK C7 NO.63",
       "village": "DAWUAN BARAT",
       "district": "Cikampek",
-      "lat": -5.443757,
-      "lng": 114.421127
+      "lat": null,
+      "lng": null
     },
     {
       "npsn": "69847035",
@@ -164,8 +164,8 @@
       "address": "Dusun Rawaungu Rt.06/Rw.02",
       "village": "Kiarapayung",
       "district": "Klari",
-      "lat": 0.0,
-      "lng": 0.0
+      "lat": null,
+      "lng": null
     },
     {
       "npsn": "69922792",
@@ -175,8 +175,8 @@
       "address": "Dusun Banteng Ompong",
       "village": "Cikarang",
       "district": "Cilamaya Wetan",
-      "lat": -5.443757,
-      "lng": 114.421127
+      "lat": null,
+      "lng": null
     },
     {
       "npsn": "69847000",
@@ -307,8 +307,8 @@
       "address": "DUSUN POPONCOL RT. 02/03",
       "village": "DAWUAN TENGAH",
       "district": "Cikampek",
-      "lat": -5.443757,
-      "lng": 114.421127
+      "lat": null,
+      "lng": null
     },
     {
       "npsn": "69953456",
@@ -373,8 +373,8 @@
       "address": "Dusun Neglasari RT.015/RW.008",
       "village": "Sedari",
       "district": "Cibuaya",
-      "lat": 0.0,
-      "lng": 0.0
+      "lat": null,
+      "lng": null
     },
     {
       "npsn": "69921722",
@@ -450,8 +450,8 @@
       "address": "Perum Puri Cemara Blok C1 No. 2",
       "village": "Anggadita",
       "district": "Klari",
-      "lat": -5.429145,
-      "lng": 114.458227
+      "lat": null,
+      "lng": null
     },
     {
       "npsn": "69918055",
@@ -472,8 +472,8 @@
       "address": "Griya Kondang Asri 882/6 Rt.19/Rw.07",
       "village": "Kondangjaya",
       "district": "Karawang Timur",
-      "lat": 0.0,
-      "lng": 0.0
+      "lat": null,
+      "lng": null
     },
     {
       "npsn": "69846967",
@@ -670,8 +670,8 @@
       "address": "Perum Citra Kebun Mas Blok P 11 No. 8",
       "village": "Bengle",
       "district": "Majalaya",
-      "lat": -5.4438,
-      "lng": 114.4211
+      "lat": null,
+      "lng": null
     },
     {
       "npsn": "69904043",
@@ -714,8 +714,8 @@
       "address": "Babakan Renteng Krajan III RT 023/006",
       "village": "Lemahabang",
       "district": "Lemahabang",
-      "lat": 0.0,
-      "lng": 0.0
+      "lat": null,
+      "lng": null
     },
     {
       "npsn": "70028974",
@@ -725,8 +725,8 @@
       "address": "Jl. Siliwangi Kodim",
       "village": "Nagasari",
       "district": "Karawang Barat",
-      "lat": 107.3058,
-      "lng": -6.2973
+      "lat": -6.2973,
+      "lng": 107.3058
     },
     {
       "npsn": "70013613",
@@ -736,8 +736,8 @@
       "address": "Perum Klari Regency Blok F Nomor 6,7, dan 9",
       "village": "Klari",
       "district": "Klari",
-      "lat": 0.0,
-      "lng": 0.0
+      "lat": null,
+      "lng": null
     },
     {
       "npsn": "69953210",
@@ -835,8 +835,8 @@
       "address": "PERUMNAS ADIARSA JL CISOKAN RAYA NO. 01",
       "village": "Adiarsa Barat",
       "district": "Karawang Barat",
-      "lat": -5.4438,
-      "lng": 114.4211
+      "lat": null,
+      "lng": null
     },
     {
       "npsn": "20235966",
@@ -3046,8 +3046,8 @@
       "address": "Jl. Kartini Gg. Dederuk RT 001/011",
       "village": "Karangpawitan",
       "district": "Karawang Barat",
-      "lat": 0.0,
-      "lng": 0.0
+      "lat": null,
+      "lng": null
     },
     {
       "npsn": "70008494",
@@ -3134,8 +3134,8 @@
       "address": "Perum Taman Rancamanyar RT 002/007",
       "village": "Wancimekar",
       "district": "Kotabaru",
-      "lat": 0.0,
-      "lng": 0.0
+      "lat": null,
+      "lng": null
     },
     {
       "npsn": "70007900",
@@ -3145,8 +3145,8 @@
       "address": "Ruko Saung Indah Blok A2 No. 8-9",
       "village": "Kondangjaya",
       "district": "Karawang Timur",
-      "lat": 0.0,
-      "lng": 0.0
+      "lat": null,
+      "lng": null
     },
     {
       "npsn": "70005861",
@@ -3189,8 +3189,8 @@
       "address": "Krajan II RT 005/002",
       "village": "Kondangjaya",
       "district": "Karawang Timur",
-      "lat": 0.0,
-      "lng": 0.0
+      "lat": null,
+      "lng": null
     },
     {
       "npsn": "70041569",
@@ -3200,8 +3200,8 @@
       "address": "Dusun Kedungmundu RT 007 RW 002",
       "village": "Kutakarya",
       "district": "Kutawaluya",
-      "lat": 0.0,
-      "lng": 0.0
+      "lat": null,
+      "lng": null
     },
     {
       "npsn": "20237083",
@@ -3277,8 +3277,8 @@
       "address": "Perum Bumi Permata Indah Blok F5 No. 28",
       "village": "Pangulah Selatan",
       "district": "Kotabaru",
-      "lat": 0.0,
-      "lng": 0.0
+      "lat": null,
+      "lng": null
     },
     {
       "npsn": "70033405",
@@ -4443,8 +4443,8 @@
       "address": "Dusun Serang RT 012/006",
       "village": "Mekarjaya",
       "district": "Purwasari",
-      "lat": 0.0,
-      "lng": 0.0
+      "lat": null,
+      "lng": null
     },
     {
       "npsn": "20237174",
@@ -4718,8 +4718,8 @@
       "address": "Jl. Syech Quro No. 20 Johar Timur",
       "village": "Adiarsa Timur",
       "district": "Karawang Timur",
-      "lat": 0.0,
-      "lng": 0.0
+      "lat": null,
+      "lng": null
     },
     {
       "npsn": "20237317",
@@ -4872,8 +4872,8 @@
       "address": "Dusun Kedungmundu RT 007 RW 002",
       "village": "Kutakarya",
       "district": "Kutawaluya",
-      "lat": 0.0,
-      "lng": 0.0
+      "lat": null,
+      "lng": null
     },
     {
       "npsn": "70037370",
@@ -4894,8 +4894,8 @@
       "address": "Kp. Tamelang RT 015/007",
       "village": "Bengle",
       "district": "Majalaya",
-      "lat": 0.0,
-      "lng": 0.0
+      "lat": null,
+      "lng": null
     },
     {
       "npsn": "69873939",
