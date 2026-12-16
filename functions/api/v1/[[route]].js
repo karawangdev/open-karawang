@@ -20,6 +20,7 @@ const DATA_MAP = {
   markets: '/data/economy/markets-pemda.json',
   umkm: '/data/economy/umkm-by-district.json',
   cooperatives: '/data/economy/cooperatives-2022.json',
+  'investment-jobs': '/data/economy/investment-jobs.json',
   'cultural-facilities': '/data/tourism/cultural-facilities.json',
 };
 
