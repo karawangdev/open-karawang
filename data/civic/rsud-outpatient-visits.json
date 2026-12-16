@@ -1,0 +1,281 @@
+{
+  "source": "Open Data Karawang — Kunjungan Pasien Rawat Jalan RSUD Karawang",
+  "count": 25,
+  "data": [
+    {
+      "id": "1",
+      "kode_provinsi": "32",
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": "3215",
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "jenis_poliklinik": "PENYAKIT DALAM",
+      "jumlah": "10.063",
+      "satuan": "KUNJUNGAN",
+      "tahun": "2024"
+    },
+    {
+      "id": "2",
+      "kode_provinsi": "32",
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": "3215",
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "jenis_poliklinik": "ANAK",
+      "jumlah": "9.174",
+      "satuan": "KUNJUNGAN",
+      "tahun": "2024"
+    },
+    {
+      "id": "3",
+      "kode_provinsi": "32",
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": "3215",
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "jenis_poliklinik": "BEDAH UMUM",
+      "jumlah": "5.474",
+      "satuan": "KUNJUNGAN",
+      "tahun": "2024"
+    },
+    {
+      "id": "4",
+      "kode_provinsi": "32",
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": "3215",
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "jenis_poliklinik": "B.ORTHOPEDI",
+      "jumlah": "3.935",
+      "satuan": "KUNJUNGAN",
+      "tahun": "2024"
+    },
+    {
+      "id": "5",
+      "kode_provinsi": "32",
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": "3215",
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "jenis_poliklinik": "UROLOGI",
+      "jumlah": "5.6",
+      "satuan": "KUNJUNGAN",
+      "tahun": "2024"
+    },
+    {
+      "id": "6",
+      "kode_provinsi": "32",
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": "3215",
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "jenis_poliklinik": "B.SYARAF",
+      "jumlah": "1.183",
+      "satuan": "KUNJUNGAN",
+      "tahun": "2024"
+    },
+    {
+      "id": "7",
+      "kode_provinsi": "32",
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": "3215",
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "jenis_poliklinik": "GINEKOLOGI",
+      "jumlah": "1.603",
+      "satuan": "KUNJUNGAN",
+      "tahun": "2024"
+    },
+    {
+      "id": "8",
+      "kode_provinsi": "32",
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": "3215",
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "jenis_poliklinik": "T. H. T.",
+      "jumlah": "3.359",
+      "satuan": "KUNJUNGAN",
+      "tahun": "2024"
+    },
+    {
+      "id": "9",
+      "kode_provinsi": "32",
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": "3215",
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "jenis_poliklinik": "MATA",
+      "jumlah": "2.743",
+      "satuan": "KUNJUNGAN",
+      "tahun": "2024"
+    },
+    {
+      "id": "10",
+      "kode_provinsi": "32",
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": "3215",
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "jenis_poliklinik": "SYARAF",
+      "jumlah": "6.346",
+      "satuan": "KUNJUNGAN",
+      "tahun": "2024"
+    },
+    {
+      "id": "11",
+      "kode_provinsi": "32",
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": "3215",
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "jenis_poliklinik": "KULIT-KELAMIN",
+      "jumlah": "3.083",
+      "satuan": "KUNJUNGAN",
+      "tahun": "2024"
+    },
+    {
+      "id": "12",
+      "kode_provinsi": "32",
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": "3215",
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "jenis_poliklinik": "KARDIOLOGI",
+      "jumlah": "12.151",
+      "satuan": "KUNJUNGAN",
+      "tahun": "2024"
+    },
+    {
+      "id": "13",
+      "kode_provinsi": "32",
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": "3215",
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "jenis_poliklinik": "PARU",
+      "jumlah": "4.071",
+      "satuan": "KUNJUNGAN",
+      "tahun": "2024"
+    },
+    {
+      "id": "14",
+      "kode_provinsi": "32",
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": "3215",
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "jenis_poliklinik": "GIGI-MULUT",
+      "jumlah": "2.998",
+      "satuan": "KUNJUNGAN",
+      "tahun": "2024"
+    },
+    {
+      "id": "15",
+      "kode_provinsi": "32",
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": "3215",
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "jenis_poliklinik": "MCU/GCU",
+      "jumlah": "3.035",
+      "satuan": "KUNJUNGAN",
+      "tahun": "2024"
+    },
+    {
+      "id": "16",
+      "kode_provinsi": "32",
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": "3215",
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "jenis_poliklinik": "EKSEKUTIF",
+      "jumlah": "2.137",
+      "satuan": "KUNJUNGAN",
+      "tahun": "2024"
+    },
+    {
+      "id": "17",
+      "kode_provinsi": "32",
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": "3215",
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "jenis_poliklinik": "THALASEMIA",
+      "jumlah": "4.226",
+      "satuan": "KUNJUNGAN",
+      "tahun": "2024"
+    },
+    {
+      "id": "18",
+      "kode_provinsi": "32",
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": "3215",
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "jenis_poliklinik": "ALTERNATIF",
+      "jumlah": "11.538",
+      "satuan": "KUNJUNGAN",
+      "tahun": "2024"
+    },
+    {
+      "id": "19",
+      "kode_provinsi": "32",
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": "3215",
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "jenis_poliklinik": "JIWA",
+      "jumlah": "3.306",
+      "satuan": "KUNJUNGAN",
+      "tahun": "2024"
+    },
+    {
+      "id": "20",
+      "kode_provinsi": "32",
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": "3215",
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "jenis_poliklinik": "KECANTIKAN",
+      "jumlah": "1.0",
+      "satuan": "KUNJUNGAN",
+      "tahun": "2024"
+    },
+    {
+      "id": "21",
+      "kode_provinsi": "32",
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": "3215",
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "jenis_poliklinik": "KEBIDANAN",
+      "jumlah": "1.761",
+      "satuan": "KUNJUNGAN",
+      "tahun": "2024"
+    },
+    {
+      "id": "22",
+      "kode_provinsi": "32",
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": "3215",
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "jenis_poliklinik": "HEMATOLOGI",
+      "jumlah": "1.388",
+      "satuan": "KUNJUNGAN",
+      "tahun": "2024"
+    },
+    {
+      "id": "23",
+      "kode_provinsi": "32",
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": "3215",
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "jenis_poliklinik": "NYERI",
+      "jumlah": "169.0",
+      "satuan": "KUNJUNGAN",
+      "tahun": "2024"
+    },
+    {
+      "id": "24",
+      "kode_provinsi": "32",
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": "3215",
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "jenis_poliklinik": "B.ANAK",
+      "jumlah": "2.0",
+      "satuan": "KUNJUNGAN",
+      "tahun": "2024"
+    },
+    {
+      "id": "25",
+      "kode_provinsi": "32",
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": "3215",
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "jenis_poliklinik": "ONKOLOGI GINEKOLOGI",
+      "jumlah": "1.765",
+      "satuan": "KUNJUNGAN",
+      "tahun": "2024"
+    }
+  ]
+}

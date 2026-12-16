@@ -1,0 +1,30 @@
+{
+  "source": "Open Data Karawang — Rekapitulasi Kepesertaan Jamsostek Pekerja",
+  "count": 2,
+  "data": [
+    {
+      "id": "1",
+      "kode_provinsi": "32",
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": "3215",
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "uraian": "JAMSOSTEK",
+      "status_peserta": "PEKEERJA",
+      "jumlah": "343289",
+      "satuan": "ORANG",
+      "tahun": "2024"
+    },
+    {
+      "id": "2",
+      "kode_provinsi": "32",
+      "nama_provinsi": "JAWA BARAT",
+      "kode_kabupaten_kota": "3215",
+      "nama_kabupaten_kota": "KABUPATEN KARAWANG",
+      "uraian": "JAMSOSTEK",
+      "status_peserta": "PESERTA AKTIF",
+      "jumlah": "267329",
+      "satuan": "ORANG",
+      "tahun": "2024"
+    }
+  ]
+}

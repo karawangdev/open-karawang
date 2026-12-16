@@ -21,6 +21,15 @@ const DATA_MAP = {
   umkm: '/data/economy/umkm-by-district.json',
   cooperatives: '/data/economy/cooperatives-2022.json',
   'investment-jobs': '/data/economy/investment-jobs.json',
+  'sd-negeri': '/data/education/sd-negeri-by-district.json',
+  'rsud-outpatient': '/data/civic/rsud-outpatient-visits.json',
+  sanitation: '/data/civic/sanitation-by-district.json',
+  'housing-quality': '/data/civic/housing-quality.json',
+  'waste-management': '/data/civic/waste-management.json',
+  'market-traders': '/data/economy/market-traders.json',
+  'umkm-by-type': '/data/economy/umkm-by-type.json',
+  jamsostek: '/data/economy/jamsostek-workers.json',
+  'industrial-companies': '/data/industrial/companies-by-classification.json',
   'cultural-facilities': '/data/tourism/cultural-facilities.json',
 };
 
