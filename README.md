@@ -26,10 +26,18 @@ Data publik Kabupaten Karawang (batas wilayah, kawasan industri, fasilitas keseh
 
 | Kategori | Cakupan | Format | Status |
 | :--- | :--- | :--- | :--- |
-| **Administrasi** | 30 Kecamatan, 309 Desa/Kelurahan, Kode Pos | `JSON`, `GeoJSON` | Sampel Awal |
-| **Kawasan Industri** | KIIC, Suryacipta, KIM, KNIC, & Perusahaan | `JSON`, `CSV` | Sampel Awal |
-| **Fasilitas Publik** | RS, Puskesmas, Sekolah, Stasiun KRL/KAI | `JSON` | Terjadwal |
-| **Kebencanaan** | Titik Rawan Banjir DAS Citarum & Cibeet | `GeoJSON` | Terjadwal |
+| **Administrasi** | 30 kecamatan, 309 desa/kelurahan, kode pos, batas wilayah | `JSON`, `GeoJSON` | Lengkap |
+| **Industri** | 12 kawasan industri & 177 klasifikasi perusahaan | `JSON` | Tersedia |
+| **Ekonomi & Ketenagakerjaan** | Statistik BPS, pasar & pedagang, UMKM, koperasi, investasi PMA/PMDN, Jamsostek | `JSON` | Tersedia |
+| **Pendidikan** | 475 sekolah + direktori, SD negeri per kecamatan, Dapodik, rekap sekolah | `JSON` | Tersedia |
+| **Kesehatan** | 26 rumah sakit, fasilitas & tenaga kesehatan, kunjungan rawat jalan RSUD | `JSON` | Tersedia |
+| **Infrastruktur** | Kondisi jalan kabupaten & 541 jembatan per kecamatan | `JSON` | Tersedia |
+| **Perumahan & Lingkungan** | Rumah layak huni, sanitasi, pengelolaan sampah | `JSON` | Tersedia |
+| **Pariwisata** | Destinasi wisata & sarana seni budaya | `JSON` | Tersedia |
+| **Pemerintahan** | 81 Indikator Kinerja Kunci LPPD 2023 | `JSON` | Tersedia |
+| **Kebencanaan** | Catatan kejadian bencana 2025 (banjir, longsor, angin kencang) | `JSON` | Sebagian — titik rawan banjir GeoJSON & stasiun KAI belum |
+
+> Seluruh dataset JSON juga dapat diunduh sebagai CSV melalui parameter `?format=csv` di REST API. Katalog lengkap seluruh dataset tersedia di halaman Katalog portal (`/datasets`).
 
 ---
 
@@ -56,10 +64,12 @@ Buka `http://localhost:4321/` di browser untuk melihat katalog dataset dan Data 
 
 ```text
 open-karawang/
+├── .github/    # Workflow CI, deploy Cloudflare Pages, & notifikasi rilis
 ├── api/        # Slot endpoint (REST API ada di functions/api/v1)
 ├── data/       # Dataset terkurasi (JSON, CSV, GeoJSON)
 ├── docs/       # Blueprint arsitektur, PRD, skema, dan roadmap
 ├── functions/  # Cloudflare Pages Functions (REST API + middleware)
+├── public/     # Aset statis portal (favicon, gambar, dll)
 ├── scripts/    # Skrip validasi skema & simplifikasi GeoJSON
 └── src/        # Portal Astro (halaman, layout, katalog dataset)
 ```
