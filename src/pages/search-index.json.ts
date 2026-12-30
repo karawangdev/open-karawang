@@ -35,6 +35,21 @@ const SOURCES: Record<string, Source> = {
   tourism: {
     pick: (r) => ({ label: String(r.name), sub: `Wisata ${r.category}` }),
   },
+  'market-traders': {
+    pick: (r) => ({
+      label: `${r.nama_pasar} — ${r.jenis_padagang}`,
+      sub: `${r.jumlah} ${r.satuan} · ${r.tahun}`,
+    }),
+  },
+  'rsud-outpatient': {
+    pick: (r) => ({ label: String(r.jenis_poliklinik), sub: `${r.jumlah} ${r.satuan} · ${r.tahun}` }),
+  },
+  'industrial-companies': {
+    pick: (r) => ({ label: String(r.klasifikasi_industri), sub: `${r.jumlah} ${r.satuan} · ${r.tahun}` }),
+  },
+  'investment-jobs': {
+    pick: (r) => ({ label: String(r.jenis_penanaman_modal), sub: `${r.jumlah} ${r.satuan} · ${r.tahun}` }),
+  },
 };
 
 function collectionOf(parsed: unknown): Row[] {
